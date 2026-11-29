@@ -207,6 +207,32 @@ class TVmazeTests(unittest.TestCase):
         self.assertEqual(update_catalogs.tmdb_for_tvmaze(Search(), show)["id"], 7)
         self.assertIsNone(update_catalogs.tmdb_for_tvmaze(Search(), {**show, "name": "Crime Scene"}))
 
+    def test_a_schedule_show_tmdb_mislabels_as_scripted_crime_goes_to_review_only(self):
+        # Britain's Hotel Murders: TMDB genre Crime, type Scripted, no Documentary genre (29 Nov).
+        hotel = {**SHOW, "id": 296071, "name": "Britain's Hotel Murders", "first_air_date": "2025-07-07",
+                 "last_air_date": "2025-07-07", "genres": [{"id": 80, "name": "Crime"}], "genre_ids": [80],
+                 "networks": [{"id": 99, "name": "5"}],
+                 "overview": "Uncovering some of the most notorious killings in hotel rooms across the UK - "
+                             "victims checked in but, tragically, never left alive."}
+
+        class Find(FakeTMDB):
+            def get(self, path, query=None):
+                return {"tv_results": [hotel]} if path.startswith("/find/") else {"total_pages": 1, "results": []}
+
+            def detail(self, tmdb_id):
+                return hotel
+
+        editorial = {**self.EDITORIAL, "categories": {"on-duty": {}, "police-investigations": {}, "true-crime": {}}}
+        self.assertIsNone(update_catalogs.confidence(hotel, true_crime=True))
+        tvmaze = {85764: {"tvmazeId": 85764, "name": "Britain's Hotel Murders", "imdb": None, "tvdb": 465564}}
+        fresh, review, _, _ = update_catalogs.discover(Find(), editorial, {"candidates": []}, {}, set(), set(), tvmaze)
+        self.assertEqual([(c["tmdbId"], c["category"], c["eligibleForAuto"]) for c in review["candidates"]],
+                         [(296071, "true-crime", False)])
+        self.assertEqual(fresh, {"on-duty": [], "police-investigations": [], "true-crime": []})
+        # Without the TVmaze confirmation the same TMDB record is still rejected.
+        _, plain, _, _ = update_catalogs.discover(Find(), editorial, {"candidates": []}, {}, set(), set(), {})
+        self.assertEqual(plain["candidates"], [])
+
     def test_a_declined_schedule_show_stays_out(self):
         found = {**SHOW, "id": 468040, "genre_ids": [99]}
 

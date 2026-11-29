@@ -158,12 +158,15 @@ def confidence(tv, true_crime=False):
     return {"score":score,"category":category,
             "autoEligible":not review_only and specific and context and score>=8 and first>=months_ago(6)}
 
-def no_genre_signals(tv):
-    """A UK show with no TMDB genre and crime wording: always a review candidate, never added automatically."""
+def no_genre_signals(tv, factual=False):
+    """A UK show with no TMDB genre and crime wording: always a review candidate, never added automatically.
+
+    factual=True is for shows TVmaze lists as non-scripted: TMDB sometimes tags those as Crime,
+    Talk or Scripted (Britain's Hotel Murders, Crimewatch Live), so their TMDB genres are ignored."""
     title=tv.get("name") or ""
     full=(title+" "+(tv.get("overview") or "")).lower()
     first=date_or_none(tv.get("first_air_date"))
-    if ("GB" not in tv.get("origin_country",[]) or tv.get("genres") or not first or first>TODAY or
+    if ("GB" not in tv.get("origin_country",[]) or (tv.get("genres") and not factual) or not first or first>TODAY or
         NEGATIVE.search(full) or any(x in full for x in OFFSHORE_MARKERS) or not NO_GENRE_WORDS.search(full)):
         return None
     police=STRONG_TITLE.search(title) or POLICE_CONTEXT.search(tv.get("overview") or "")
@@ -330,6 +333,7 @@ def discover(tmdb, editorial, previous, seeded, already, seen_ids=frozenset(), t
     # UK TV schedule from TVmaze: catches shows TMDB's discover lists miss. Each is mapped to
     # TMDB and then judged by the same rules; shows TMDB does not have are listed separately.
     not_on_tmdb=[]
+    from_tvmaze=set()
     for show in (tvmaze or {}).values():
         found=tmdb_for_tvmaze(tmdb,show)
         if found is None:
@@ -337,6 +341,7 @@ def discover(tmdb, editorial, previous, seeded, already, seen_ids=frozenset(), t
             continue
         if not found.get("genre_ids"):no_genre.add(found["id"])
         matches.setdefault(found["id"],found)
+        from_tvmaze.add(found["id"])
     previous_by_id={int(x["tmdbId"]):x for x in previous.get("candidates",[]) if isinstance(x.get("tmdbId"),int)}
     for tmdb_id,meta in list(previous_by_id.items()):
         if meta.get("status")=="pending" and tmdb_id not in matches and meta.get("lastSeen"):
@@ -364,7 +369,8 @@ def discover(tmdb, editorial, previous, seeded, already, seen_ids=frozenset(), t
         if error:
             error_count+=1
             continue
-        signals=confidence(show,true_crime) or (no_genre_signals(show) if id in no_genre else None)
+        signals=(confidence(show,true_crime) or
+                 (no_genre_signals(show,factual=id in from_tvmaze) if id in no_genre or id in from_tvmaze else None))
         if not signals or not eligible(show): continue
         normalized=title_key(show.get("name"))
         if normalized in name_seen: continue
