@@ -1,4 +1,41 @@
 {
   "schema": 1,
-  "candidates": []
+  "candidates": [
+    {
+      "tmdbId": 44561,
+      "name": "Brit Cops",
+      "category": "on-duty",
+      "score": 9,
+      "firstAir": "2008-08-18",
+      "lastAir": "2026-11-25",
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "observations": 1,
+      "status": "pending",
+      "eligibleForAuto": false,
+      "needsArtwork": false,
+      "network": "Sky One, Bravo, Channel One",
+      "episodes": 52,
+      "seasons": 5,
+      "overview": "Brit Cops is a British reality television series following the work of police officers in the UK. It was first broadcast on Bravo. Since the closing of Bravo on 1 January 2011, older episodes were shown on Channel One until the channel…"
+    },
+    {
+      "tmdbId": 76475,
+      "name": "Stacey Dooley Investigates",
+      "category": "true-crime",
+      "score": 2,
+      "firstAir": "2009-10-01",
+      "lastAir": "2026-10-27",
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "observations": 1,
+      "status": "pending",
+      "eligibleForAuto": false,
+      "needsArtwork": false,
+      "network": "BBC Three",
+      "episodes": 38,
+      "seasons": 12,
+      "overview": "Stacey Dooley investigates current affairs issues affecting young people around the world."
+    }
+  ]
 }
