@@ -145,5 +145,82 @@ class TrueCrimeRoutingTests(unittest.TestCase):
         self.assertEqual([c["tmdbId"] for c in review["candidates"]], [999001])
 
 
+def tvmaze_episode(id, name, summary, type="Documentary", genres=(), imdb=None, network="Channel 5"):
+    return {"show": {"id": id, "name": name, "type": type, "genres": list(genres), "summary": f"<p>{summary}</p>",
+                     "premiered": "2025-09-15", "network": {"name": network, "country": {"code": "GB"}},
+                     "externals": {"imdb": imdb, "thetvdb": None}, "url": f"https://www.tvmaze.com/shows/{id}"}}
+
+
+class TVmazeTests(unittest.TestCase):
+    EDITORIAL = {"firstAiredWithinYears": 5, "excludedTmdbIds": [],
+                 "categories": {"on-duty": {}, "police-investigations": {}}}
+
+    def test_the_schedule_keeps_uk_police_factual_shows_and_drops_drama_and_other_shows(self):
+        day = [tvmaze_episode(1, "Traffic Cops: Elite Squad One", "Officers chase down speeding drivers.", imdb="tt1"),
+               tvmaze_episode(2, "Death in Paradise", "A detective solves a murder.", type="Scripted", genres=["Drama"]),
+               tvmaze_episode(3, "MasterChef: The Professionals", "Chefs cook for the judges.", type="Reality")]
+        shows = update_catalogs.tvmaze_schedule(days=1, get=lambda path: day, pause=0)
+        self.assertEqual(list(shows), [1])
+        self.assertEqual(shows[1]["imdb"], "tt1")
+
+    def test_a_tvmaze_outage_returns_nothing_and_never_raises(self):
+        def down(path):
+            raise OSError("TVmaze down")
+        self.assertEqual(update_catalogs.tvmaze_schedule(days=60, get=down, pause=0), {})
+
+    def test_a_schedule_show_on_tmdb_is_judged_by_the_normal_rules_and_queued(self):
+        found = {**SHOW, "id": 468040, "name": "Traffic Cops: Elite Squad One", "genre_ids": [99]}
+
+        class Find(FakeTMDB):
+            def get(self, path, query=None):
+                if path == "/find/tt42457939":
+                    return {"tv_results": [found]}
+                return {"total_pages": 1, "results": []}
+
+            def detail(self, tmdb_id):
+                return found
+
+        tvmaze = {87146: {"tvmazeId": 87146, "name": "Traffic Cops: Elite Squad One", "imdb": "tt42457939", "tvdb": None}}
+        _, review, _, _ = update_catalogs.discover(Find(), self.EDITORIAL, {"candidates": []}, {}, set(), set(), tvmaze)
+        self.assertEqual([c["tmdbId"] for c in review["candidates"]], [468040])
+        self.assertEqual(review["notOnTmdb"], [])
+
+    def test_a_schedule_show_tmdb_does_not_have_is_listed_separately(self):
+        class Empty(FakeTMDB):
+            def get(self, path, query=None):
+                return {"tv_results": []} if path.startswith("/find/") else {"total_pages": 1, "results": []}
+
+        tvmaze = {1: {"tvmazeId": 1, "name": "Armed Response", "imdb": None, "tvdb": None, "lastAired": "2026-11-20"}}
+        _, review, _, _ = update_catalogs.discover(Empty(), self.EDITORIAL, {"candidates": []}, {}, set(), set(), tvmaze)
+        self.assertEqual(review["candidates"], [])
+        self.assertEqual([s["name"] for s in review["notOnTmdb"]], ["Armed Response"])
+
+    def test_a_schedule_show_with_no_ids_is_matched_by_exact_title_and_year_only(self):
+        class Search(FakeTMDB):
+            def get(self, path, query=None):
+                assert path == "/search/tv", path
+                return {"results": [{"id": 5, "name": "Crime Scene Raw: Extra", "first_air_date": "2026-08-30"},
+                                    {"id": 6, "name": "Crime Scene Raw", "first_air_date": "2019-01-01"},
+                                    {"id": 7, "name": "Crime Scene Raw", "first_air_date": "2026-08-30"}]}
+
+        show = {"name": "Crime Scene Raw", "premiered": "2026-08-30", "imdb": None, "tvdb": None}
+        self.assertEqual(update_catalogs.tmdb_for_tvmaze(Search(), show)["id"], 7)
+        self.assertIsNone(update_catalogs.tmdb_for_tvmaze(Search(), {**show, "name": "Crime Scene"}))
+
+    def test_a_declined_schedule_show_stays_out(self):
+        found = {**SHOW, "id": 468040, "genre_ids": [99]}
+
+        class Find(FakeTMDB):
+            def get(self, path, query=None):
+                return {"tv_results": [found]} if path.startswith("/find/") else {"total_pages": 1, "results": []}
+
+            def detail(self, tmdb_id):
+                return found
+
+        tvmaze = {87146: {"tvmazeId": 87146, "name": "x", "imdb": "tt42457939", "tvdb": None}}
+        _, review, _, _ = update_catalogs.discover(Find(), self.EDITORIAL, {"candidates": []}, {}, set(), {468040}, tvmaze)
+        self.assertEqual(review["candidates"], [])
+
+
 if __name__ == "__main__":
     unittest.main()

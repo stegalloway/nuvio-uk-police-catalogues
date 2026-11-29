@@ -19,6 +19,8 @@ REVIEW = ROOT / "data" / "review-queue.json"
 # Every show ever put in the review queue. A show is queued once, so it never
 # comes back after it has been shown (failsafe, 30 October 2026).
 SEEN = ROOT / "data" / "review-seen.json"
+TVMAZE_URL = "https://api.tvmaze.com"
+TVMAZE_DAYS = 60  # UK schedule look-back; the seen list stops repeats, so the overlap is harmless
 DOCS = ROOT / "docs"
 PAGE_SIZE = 20
 BASE_URL = "https://api.themoviedb.org/3"
@@ -198,7 +200,86 @@ def to_meta(tv):
         "background":("https://image.tmdb.org/t/p/w1280/"+backdrop.lstrip("/")) if backdrop else poster
     }
 
-def discover(tmdb, editorial, previous, seeded, already, seen_ids=frozenset()):
+def looks_relevant(name, overview, genre_ids, true_crime):
+    name=name or ""
+    overview=overview or ""
+    return bool(STRONG_TITLE.search(name) or
+        (POLICE_CONTEXT.search(overview) and re.search(r"detectiv|crime|murder|999|police|interceptor|custody|forensic|manhunt",name,re.I)) or
+        (true_crime and TRUE_CRIME_TITLE.search(name) and TRUE_CRIME_CONTEXT.search(overview)) or
+        (true_crime and 80 in (genre_ids or [])))
+
+def tvmaze_get(path, attempts=3):
+    req=urllib.request.Request(TVMAZE_URL+path,headers={"User-Agent":"Nuvio-UK-Police-Catalogues/1.0","Accept":"application/json"})
+    for attempt in range(attempts):
+        try:
+            with urllib.request.urlopen(req,timeout=25) as r:
+                return json.load(r)
+        except urllib.error.HTTPError as exc:
+            if exc.code not in (429,500,502,503,504) or attempt==attempts-1:raise
+        except (TimeoutError,urllib.error.URLError):
+            if attempt==attempts-1:raise
+        time.sleep(5*(attempt+1))
+
+def tvmaze_schedule(days=TVMAZE_DAYS, get=tvmaze_get, pause=0.6, true_crime=True):
+    """Non-scripted UK shows with police or crime wording that aired in the last `days` days.
+
+    Fails safe: a TVmaze outage returns what was read so far (possibly nothing) and the scan
+    carries on with TMDB alone."""
+    shows={}
+    failures=0
+    for back in range(days):
+        day=(TODAY-dt.timedelta(days=back)).isoformat()
+        for path in (f"/schedule?country=GB&date={day}",f"/schedule/web?date={day}&country=GB"):
+            try:
+                episodes=get(path)
+            except Exception as exc:
+                failures+=1
+                if failures>=5:
+                    print("TVMAZE_UNAVAILABLE",type(exc).__name__,"after",len(shows),"shows")
+                    return shows
+                continue
+            finally:
+                if pause:time.sleep(pause)
+            for ep in episodes or []:
+                s=ep.get("show") or (ep.get("_embedded") or {}).get("show") or {}
+                if not isinstance(s.get("id"),int) or s.get("type")=="Scripted" or "Drama" in (s.get("genres") or []):continue
+                summary=re.sub(r"<[^>]+>","",s.get("summary") or "")
+                if not looks_relevant(s.get("name"),summary,None,true_crime):continue
+                channel=s.get("network") or s.get("webChannel") or {}
+                old=shows.get(s["id"])
+                shows[s["id"]]={"tvmazeId":s["id"],"name":s.get("name"),"network":channel.get("name"),
+                                "premiered":s.get("premiered"),"lastAired":max(day,(old or {}).get("lastAired","")),
+                                "imdb":(s.get("externals") or {}).get("imdb"),"tvdb":(s.get("externals") or {}).get("thetvdb"),
+                                "overview":summary[:240],"url":s.get("url")}
+    print("TVMAZE_SHOWS",len(shows))
+    return shows
+
+def tmdb_for_tvmaze(tmdb, show):
+    """The TMDB TV result for a TVmaze show, by IMDb then TheTVDB ID; None when TMDB lacks it."""
+    for source,value in (("imdb_id",show.get("imdb")),("tvdb_id",show.get("tvdb"))):
+        if not value:continue
+        try:
+            found=tmdb.get(f"/find/{value}",{"external_source":source}).get("tv_results") or []
+        except Exception:
+            continue
+        if found and isinstance(found[0].get("id"),int):
+            return found[0]
+    # No usable ID: accept a TMDB search result only on an exact title and premiere-year match.
+    if show.get("name"):
+        query={"query":show["name"]}
+        year=(show.get("premiered") or "")[:4]
+        if year:query["first_air_date_year"]=year
+        try:
+            results=tmdb.get("/search/tv",query).get("results") or []
+        except Exception:
+            return None
+        for item in results:
+            if (title_key(item.get("name"))==title_key(show["name"]) and isinstance(item.get("id"),int)
+                    and (not year or (item.get("first_air_date") or "")[:4]==year)):
+                return item
+    return None
+
+def discover(tmdb, editorial, previous, seeded, already, seen_ids=frozenset(), tvmaze=None):
     """Scan recent and historic UK TV documentary premieres. Double-confirm auto additions."""
     past=years_ago(editorial["firstAiredWithinYears"])
     query={"with_origin_country":"GB","with_genres":"99|10764",
@@ -239,18 +320,23 @@ def discover(tmdb, editorial, previous, seeded, already, seen_ids=frozenset()):
     matches={}
     for page in pages:
         for item in page.get("results",[]):
-            name=item.get("name") or ""
-            overview=item.get("overview") or ""
-            potential=(STRONG_TITLE.search(name) or
-                (POLICE_CONTEXT.search(overview) and re.search(r"detectiv|crime|murder|999|police|interceptor|custody|forensic|manhunt",name,re.I)) or
-                (true_crime and TRUE_CRIME_TITLE.search(name) and TRUE_CRIME_CONTEXT.search(overview)) or
-                (true_crime and 80 in (item.get("genre_ids") or [])))
+            potential=looks_relevant(item.get("name"),item.get("overview"),item.get("genre_ids"),true_crime)
             if potential and isinstance(item.get("id"),int):
                 matches[item["id"]]=item
     for page in wide_pages:
         for item in page.get("results",[]):
             if item.get("id") in no_genre:
                 matches.setdefault(item["id"],item)
+    # UK TV schedule from TVmaze: catches shows TMDB's discover lists miss. Each is mapped to
+    # TMDB and then judged by the same rules; shows TMDB does not have are listed separately.
+    not_on_tmdb=[]
+    for show in (tvmaze or {}).values():
+        found=tmdb_for_tvmaze(tmdb,show)
+        if found is None:
+            not_on_tmdb.append(show)
+            continue
+        if not found.get("genre_ids"):no_genre.add(found["id"])
+        matches.setdefault(found["id"],found)
     previous_by_id={int(x["tmdbId"]):x for x in previous.get("candidates",[]) if isinstance(x.get("tmdbId"),int)}
     for tmdb_id,meta in list(previous_by_id.items()):
         if meta.get("status")=="pending" and tmdb_id not in matches and meta.get("lastSeen"):
@@ -300,7 +386,8 @@ def discover(tmdb, editorial, previous, seeded, already, seen_ids=frozenset()):
                        "needsArtwork":not poster_ok,**review_details(show)})
     if error_count:raise RuntimeError(f"TMDB candidate lookups failed for {error_count} titles; keeping last published catalogues intact")
     review.sort(key=lambda x:(x["score"],x["firstAir"] or "",x["name"] or ""),reverse=True)
-    return new,{"schema":1,"candidates":review[:250]},len(pages)+len(wide_pages),len(matches)
+    not_on_tmdb.sort(key=lambda x:(x.get("lastAired") or "",x.get("name") or ""),reverse=True)
+    return new,{"schema":1,"candidates":review[:250],"notOnTmdb":not_on_tmdb[:100]},len(pages)+len(wide_pages),len(matches)
 
 def render_outputs(tmdb, editorial, discovered, fresh, review, scan_pages, scan_candidates, write=True):
     current={}
@@ -382,7 +469,8 @@ def run():
     review=previous_review
     scan_pages=scan_candidates=0
     if not options.bootstrap:
-        fresh,review,scan_pages,scan_candidates=discover(tmdb,editorial,previous_review,original_ids,set(ids),seen_ids)
+        tvmaze=tvmaze_schedule(true_crime="true-crime" in editorial["categories"])
+        fresh,review,scan_pages,scan_candidates=discover(tmdb,editorial,previous_review,original_ids,set(ids),seen_ids,tvmaze)
         seen_ids|={c["tmdbId"] for c in review["candidates"]}
         if not options.dry_run:
             save_json(SEEN,{"schema":1,"tmdbIds":sorted(seen_ids)})
