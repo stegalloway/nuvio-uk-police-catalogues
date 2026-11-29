@@ -1,6 +1,21 @@
 {
   "metas": [
     {
+      "id": "tt0144084",
+      "type": "movie",
+      "name": "American Psycho",
+      "poster": "https://image.tmdb.org/t/p/w500/9uGHEgsiUXjCNq8wdq4r49YL8A1.jpg",
+      "posterShape": "poster",
+      "description": "A wealthy New York investment banking executive hides his alternate psychopathic ego from his co-workers and friends as he escalates deeper into his illogical, gratuitous fantasies.",
+      "genres": [
+        "Thriller",
+        "Drama",
+        "Crime"
+      ],
+      "releaseInfo": "2000",
+      "imdb_id": "tt0144084"
+    },
+    {
       "id": "tt0332452",
       "type": "movie",
       "name": "Troy",
@@ -45,6 +60,20 @@
       "imdb_id": "tt1730768"
     },
     {
+      "id": "tt10794054",
+      "type": "movie",
+      "name": "The Weight",
+      "poster": "https://image.tmdb.org/t/p/w500/8i5iZV50CoEtmDCFM7RSxCkpE8h.jpg",
+      "posterShape": "poster",
+      "description": "When Samuel is torn from his daughter and sent to a brutal prison, Warden Clancy offers him a high-stakes proposition: smuggle gold out of a remote mine with a dangerous crew of prisoners and he’ll win his freedom.",
+      "genres": [
+        "Drama",
+        "Thriller"
+      ],
+      "releaseInfo": "2026",
+      "imdb_id": "tt10794054"
+    },
+    {
       "id": "tt31349844",
       "type": "movie",
       "name": "Runner",
@@ -75,6 +104,20 @@
       "imdb_id": "tt8579674"
     },
     {
+      "id": "tt12731980",
+      "type": "movie",
+      "name": "Old Henry",
+      "poster": "https://image.tmdb.org/t/p/w500/eE1SL0QoDsvAMqQly56IkRtlN1W.jpg",
+      "posterShape": "poster",
+      "description": "A widowed farmer and his son warily take in a mysterious, injured man with a satchel of cash. When a posse of men claiming to be the law come for the money, the farmer must decide who to trust. Defending a siege of his homestead, the farmer reveals a talent for gun-slinging that surprises everyone calling his true identity into question.",
+      "genres": [
+        "Western",
+        "Drama"
+      ],
+      "releaseInfo": "2021",
+      "imdb_id": "tt12731980"
+    },
+    {
       "id": "tt15574124",
       "type": "movie",
       "name": "Peaky Blinders: The Immortal Man",
@@ -102,20 +145,6 @@
       ],
       "releaseInfo": "2026",
       "imdb_id": "tt29028515"
-    },
-    {
-      "id": "tt5726616",
-      "type": "movie",
-      "name": "Call Me by Your Name",
-      "poster": "https://image.tmdb.org/t/p/w500/gXiE0WveDnT0n5J4sW9TMxXF4oT.jpg",
-      "posterShape": "poster",
-      "description": "In the summer of 1983, a 17-year-old Elio spends his days in his family's villa in Italy. One day Oliver, a graduate student, arrives to assist Elio's father, a professor of Greco-Roman culture. Soon, Elio and Oliver discover a summer that will alter their lives forever.",
-      "genres": [
-        "Romance",
-        "Drama"
-      ],
-      "releaseInfo": "2017",
-      "imdb_id": "tt5726616"
     },
     {
       "id": "tt33296751",
