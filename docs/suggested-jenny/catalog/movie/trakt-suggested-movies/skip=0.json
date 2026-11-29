@@ -134,20 +134,6 @@
       "imdb_id": "tt3515878"
     },
     {
-      "id": "tt9213874",
-      "type": "movie",
-      "name": "Breeder",
-      "poster": "https://image.tmdb.org/t/p/w500/alsb3UC17kxIcytLWvwkmL0STgU.jpg",
-      "posterShape": "poster",
-      "description": "An eccentric poodle breeder lures a broke college student to her remote ranch with a promise of research funding. But, as he soon learns, there’s a catch.",
-      "genres": [
-        "Horror",
-        "Thriller"
-      ],
-      "releaseInfo": "2026",
-      "imdb_id": "tt9213874"
-    },
-    {
       "id": "tt10374610",
       "type": "movie",
       "name": "The Long Walk",
@@ -161,6 +147,20 @@
       ],
       "releaseInfo": "2025",
       "imdb_id": "tt10374610"
+    },
+    {
+      "id": "tt9213874",
+      "type": "movie",
+      "name": "Breeder",
+      "poster": "https://image.tmdb.org/t/p/w500/alsb3UC17kxIcytLWvwkmL0STgU.jpg",
+      "posterShape": "poster",
+      "description": "An eccentric poodle breeder lures a broke college student to her remote ranch with a promise of research funding. But, as he soon learns, there’s a catch.",
+      "genres": [
+        "Horror",
+        "Thriller"
+      ],
+      "releaseInfo": "2026",
+      "imdb_id": "tt9213874"
     },
     {
       "id": "tt8004664",
