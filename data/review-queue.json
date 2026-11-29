@@ -1,43 +1,6 @@
 {
   "schema": 1,
-  "candidates": [
-    {
-      "tmdbId": 125484,
-      "name": "Killer in My Village",
-      "category": "true-crime",
-      "score": 9,
-      "firstAir": "2013-03-04",
-      "lastAir": "2025-11-26",
-      "firstSeen": "2026-11-29",
-      "lastSeen": "2026-11-29",
-      "observations": 2,
-      "status": "pending",
-      "eligibleForAuto": false,
-      "needsArtwork": false,
-      "network": "",
-      "episodes": 84,
-      "seasons": 9,
-      "overview": "Documentary series shedding light on shocking crimes that have taken place in small towns and villages across Britain, from execution murders by complete strangers to crimes of passion."
-    },
-    {
-      "tmdbId": 296071,
-      "name": "Britain's Hotel Murders",
-      "category": "true-crime",
-      "score": 1,
-      "firstAir": "2025-07-07",
-      "lastAir": "2025-07-07",
-      "firstSeen": "2026-11-29",
-      "lastSeen": "2026-11-29",
-      "observations": 1,
-      "status": "pending",
-      "eligibleForAuto": false,
-      "needsArtwork": false,
-      "network": "",
-      "episodes": 8,
-      "seasons": 1,
-      "overview": "Uncovering some of the most notorious killings in hotel rooms across the UK – victims checked in but, tragically, never left alive."
-    }
-  ],
+  "candidates": [],
   "notOnTmdb": [
     {
       "tvmazeId": 96050,
