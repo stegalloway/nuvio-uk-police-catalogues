@@ -1,4 +1,58 @@
 {
   "schema": 1,
-  "candidates": []
+  "candidates": [
+    {
+      "tmdbId": 125484,
+      "name": "Killer in My Village",
+      "category": "true-crime",
+      "score": 9,
+      "firstAir": "2013-03-04",
+      "lastAir": "2025-11-26",
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
+      "observations": 1,
+      "status": "pending",
+      "eligibleForAuto": false,
+      "needsArtwork": false,
+      "network": "",
+      "episodes": 84,
+      "seasons": 9,
+      "overview": "Documentary series shedding light on shocking crimes that have taken place in small towns and villages across Britain, from execution murders by complete strangers to crimes of passion."
+    }
+  ],
+  "notOnTmdb": [
+    {
+      "tvmazeId": 96050,
+      "name": "Don't Forget Me: The Disappearance of Amy Fitzpatrick",
+      "network": "Sky Documentaries",
+      "premiered": "2026-11-29",
+      "lastAired": "2026-11-29",
+      "imdb": null,
+      "tvdb": null,
+      "overview": "Series investigating the disappearance of a 15-year-old girl living in Spain's Costa del Sol, and the family divisions and unanswered questions that have surrounded her case ever since. Don't Forget Me: The Disappearance of Amy Fitzpatrick ",
+      "url": "https://www.tvmaze.com/shows/96050/dont-forget-me-the-disappearance-of-amy-fitzpatrick"
+    },
+    {
+      "tvmazeId": 95589,
+      "name": "Murder Next Door",
+      "network": "Sky Crime",
+      "premiered": "2026-11-08",
+      "lastAired": "2026-11-22",
+      "imdb": null,
+      "tvdb": null,
+      "overview": "Learn about some of the most unsuspecting murderers in the country and their horrific crimes, giving chilling insights into when some people become a deadly threat to their neighbours.",
+      "url": "https://www.tvmaze.com/shows/95589/murder-next-door"
+    },
+    {
+      "tvmazeId": 95336,
+      "name": "The Golden State Killer: Unmasking a Monster",
+      "network": "Sky Crime",
+      "premiered": "2026-10-27",
+      "lastAired": "2026-11-03",
+      "imdb": null,
+      "tvdb": null,
+      "overview": "Re-examining the crimes of Joseph DeAngelo, aka the Golden State Killer, asking whether his reign of terror began years earlier and looking at how many victims may remain unidentified. ",
+      "url": "https://www.tvmaze.com/shows/95336/the-golden-state-killer-unmasking-a-monster"
+    }
+  ]
 }
