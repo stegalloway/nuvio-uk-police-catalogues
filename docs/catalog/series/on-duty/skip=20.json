@@ -1,6 +1,20 @@
 {
   "metas": [
     {
+      "id": "tmdb:256170",
+      "type": "series",
+      "name": "Football Cops",
+      "poster": "https://image.tmdb.org/t/p/w500/1ugz2oeTN75MJfZfZGu9bCxMJ4g.jpg",
+      "posterShape": "poster",
+      "description": "Behind the scenes with the cops working to stop trouble at matches, from England games to the Premier League and below.",
+      "releaseInfo": "2024",
+      "genres": [
+        "Documentary",
+        "Reality"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/pYhYy7HRoT3K78WZtWf29F10SoC.jpg"
+    },
+    {
       "id": "tmdb:256705",
       "type": "series",
       "name": "Police Raid: Minute by Minute",

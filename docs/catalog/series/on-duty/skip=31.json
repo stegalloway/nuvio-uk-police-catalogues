@@ -1,6 +1,19 @@
 {
   "metas": [
     {
+      "id": "tt12264592",
+      "type": "series",
+      "name": "999 Police: Hour of Duty",
+      "poster": "https://image.tmdb.org/t/p/w500/5uiyspo4ot3gqp7SglioxEj38we.jpg",
+      "posterShape": "poster",
+      "description": "Real-time documentary following police officers on duty between 9pm and 10pm.",
+      "releaseInfo": "2020",
+      "genres": [
+        "Documentary"
+      ],
+      "background": "https://image.tmdb.org/t/p/w500/5uiyspo4ot3gqp7SglioxEj38we.jpg"
+    },
+    {
       "id": "tmdb:88749",
       "type": "series",
       "name": "Police Code Zero: Officer Under Attack",

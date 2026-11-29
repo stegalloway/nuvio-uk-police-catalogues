@@ -1,6 +1,20 @@
 {
   "metas": [
     {
+      "id": "tt22183904",
+      "type": "series",
+      "name": "Hotel Custody",
+      "poster": "https://image.tmdb.org/t/p/w500/iCThWmeyyAjv9DQlulUwxAAGsIc.jpg",
+      "posterShape": "poster",
+      "description": "Explores the day-to-day workings of a modern and busy custody suite, the ‘gateway’ for anyone entering the criminal justice system. From first-time lawbreakers to repeat offenders, from drink drivers to armed robbers, shedding light on the faces and stories behind the people that soon become just another crime statistic.",
+      "releaseInfo": "2022",
+      "genres": [
+        "Documentary",
+        "Crime"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/krM10WIhfOKI0JVVSzGq1qQXC9P.jpg"
+    },
+    {
       "id": "tmdb:203526",
       "type": "series",
       "name": "Police: Elite Raid Squad",

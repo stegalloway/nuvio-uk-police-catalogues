@@ -1,6 +1,19 @@
 {
   "metas": [
     {
+      "id": "tmdb:44561",
+      "type": "series",
+      "name": "Brit Cops",
+      "poster": "https://image.tmdb.org/t/p/w500/i4IFxDdLC8R25OCySYAdfF5jCBa.jpg",
+      "posterShape": "poster",
+      "description": "Brit Cops is a British reality television series following the work of police officers in the UK. It was first broadcast on Bravo. Since the closing of Bravo on 1 January 2011, older episodes were shown on Channel One until the channel closed down on 1 February 2011 and Series 5 is continuing on Sky Livingit. For the sixth series the show changed its name to Cop Squad. Each series focuses on different UK police forces.\n\nRichard Bacon narrates Series 1, 2 and 3, Simon Allix narrates Series 4, Daniel Abineri narrates Series 5 and Robert Glenister narrates Series 6.\n\nThe show was produced by Steadfast Television until they went into administration in 2010, Series 6 was produced by October Films.\n\nIt has replaced Street Crime UK on Bravo and has had the following series:",
+      "releaseInfo": "2008",
+      "genres": [
+        "Documentary"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/bX557BPgXdvGkhrb0fuXG1qXW0e.jpg"
+    },
+    {
       "id": "tt42457939",
       "type": "series",
       "name": "Traffic Cops: Pursuit Squad One",
@@ -262,20 +275,6 @@
         "Crime"
       ],
       "background": "https://image.tmdb.org/t/p/w1280/nKhVX7362uSlZaZCTqwf4ZBt0Uy.jpg"
-    },
-    {
-      "id": "tmdb:256170",
-      "type": "series",
-      "name": "Football Cops",
-      "poster": "https://image.tmdb.org/t/p/w500/1ugz2oeTN75MJfZfZGu9bCxMJ4g.jpg",
-      "posterShape": "poster",
-      "description": "Behind the scenes with the cops working to stop trouble at matches, from England games to the Premier League and below.",
-      "releaseInfo": "2024",
-      "genres": [
-        "Documentary",
-        "Reality"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/pYhYy7HRoT3K78WZtWf29F10SoC.jpg"
     }
   ]
 }
