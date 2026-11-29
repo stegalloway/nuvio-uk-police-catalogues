@@ -43,6 +43,20 @@
       "imdb_id": "tt32559610"
     },
     {
+      "id": "tt1936532",
+      "type": "series",
+      "name": "Major Crimes",
+      "poster": "https://image.tmdb.org/t/p/w500/fZ502JXujnxVtprmigTO2jA205P.jpg",
+      "posterShape": "poster",
+      "description": "Major Crimes explores how the American justice system approaches the art of the deals as law enforcement officers and prosecutors work together to score a conviction. Los Angeles Police Captain Sharon Raydor heads up a special squad within the LAPD that deals with high-profile or particularly sensitive crimes.",
+      "genres": [
+        "Crime",
+        "Drama"
+      ],
+      "releaseInfo": "2012",
+      "imdb_id": "tt1936532"
+    },
+    {
       "id": "tt27954448",
       "type": "series",
       "name": "Law & Order Toronto: Criminal Intent",
@@ -275,21 +289,6 @@
       ],
       "releaseInfo": "1997",
       "imdb_id": "tt0118437"
-    },
-    {
-      "id": "tt5722298",
-      "type": "series",
-      "name": "Private Eyes",
-      "poster": "https://image.tmdb.org/t/p/w500/yPt9IuY2D8g6Lpwh8O8wCDixzt9.jpg",
-      "posterShape": "poster",
-      "description": "Ex-pro hockey player Matt Shade irrevocably changes his life when he teams up with fierce P.I. Angie Everett to form an unlikely investigative powerhouse.",
-      "genres": [
-        "Crime",
-        "Drama",
-        "Comedy"
-      ],
-      "releaseInfo": "2016",
-      "imdb_id": "tt5722298"
     }
   ]
 }
