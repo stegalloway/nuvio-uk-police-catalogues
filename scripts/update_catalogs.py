@@ -210,6 +210,17 @@ def discover(tmdb, editorial, previous, seeded, already, seen_ids=frozenset()):
     if count>1:
         with concurrent.futures.ThreadPoolExecutor(max_workers=5) as pool:
             pages.extend(pool.map(lambda n:tmdb.get("/discover/tv",{**query,"page":n}),range(2,count+1)))
+    # Returning series: a show first aired before the window still makes new episodes.
+    # Filter on recent air dates so a new run is queued even when its first air date is old.
+    returning={"with_origin_country":"GB","with_genres":"99|10764",
+               "air_date.gte":months_ago(3).isoformat(),"air_date.lte":TODAY.isoformat(),
+               "sort_by":"first_air_date.desc","include_adult":"false"}
+    returning_first=tmdb.get("/discover/tv",{**returning,"page":1})
+    returning_count=min(int(returning_first.get("total_pages",0)),20)
+    pages.append(returning_first)
+    if returning_count>1:
+        with concurrent.futures.ThreadPoolExecutor(max_workers=5) as pool:
+            pages.extend(pool.map(lambda n:tmdb.get("/discover/tv",{**returning,"page":n}),range(2,returning_count+1)))
     true_crime="true-crime" in editorial["categories"]
     # The same years with no genre filter, for shows TMDB lists without one.
     no_genre=set()

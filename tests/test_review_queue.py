@@ -124,6 +124,26 @@ class TrueCrimeRoutingTests(unittest.TestCase):
         self.assertIsNone(update_catalogs.confidence({**case, "genres": [{"id": 99, "name": "Documentary"}]},
                                                      true_crime=True))
 
+    def test_a_returning_series_with_an_old_first_air_date_is_found_by_recent_air_dates(self):
+        # The Detectives: Fighting Organised Crime first aired in 2021, outside the five-year
+        # first-air window, but still airs new series. Only the recent-air query can find it.
+        returning = {**SHOW, "id": 999001, "name": "Police: Returning Unit", "first_air_date": "2019-03-15",
+                     "last_air_date": update_catalogs.months_ago(1).isoformat()}
+
+        class Returning(FakeTMDB):
+            def get(self, path, query=None):
+                if query and "air_date.gte" in query:
+                    return {"total_pages": 1, "results": [returning]}
+                return {"total_pages": 1, "results": []}
+
+            def detail(self, tmdb_id):
+                return returning
+
+        editorial = {"firstAiredWithinYears": 5, "excludedTmdbIds": [],
+                     "categories": {"on-duty": {}, "police-investigations": {}}}
+        _, review, _, _ = update_catalogs.discover(Returning(), editorial, {"candidates": []}, {}, set())
+        self.assertEqual([c["tmdbId"] for c in review["candidates"]], [999001])
+
 
 if __name__ == "__main__":
     unittest.main()
