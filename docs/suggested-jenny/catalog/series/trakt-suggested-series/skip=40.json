@@ -224,20 +224,6 @@
       "imdb_id": "tt35629774"
     },
     {
-      "id": "tt20782578",
-      "type": "series",
-      "name": "Mind Over Murder",
-      "poster": "https://image.tmdb.org/t/p/w500/qDhVWwcRCXSFJuIOfLyvj1buTzY.jpg",
-      "posterShape": "poster",
-      "description": "Chronicles the bizarre and psychologically complex story of six individuals who were convicted for the 1985 murder of a beloved 68- year-old grandmother, Helen Wilson, in Beatrice, Nebraska.",
-      "genres": [
-        "Documentary",
-        "Crime"
-      ],
-      "releaseInfo": "2022",
-      "imdb_id": "tt20782578"
-    },
-    {
       "id": "tt37438628",
       "type": "series",
       "name": "Conversations with a Killer: The Son of Sam Tapes",
@@ -279,6 +265,21 @@
       ],
       "releaseInfo": "2021",
       "imdb_id": "tt13651632"
+    },
+    {
+      "id": "tt13365348",
+      "type": "series",
+      "name": "Archive 81",
+      "poster": "https://image.tmdb.org/t/p/w500/l1jeSEm6a88GFcLzlHQr60D0dOi.jpg",
+      "posterShape": "poster",
+      "description": "An archivist takes a job restoring damaged videotapes and gets pulled into the vortex of a mystery involving the missing director and a demonic cult.",
+      "genres": [
+        "Drama",
+        "Mystery",
+        "Sci-Fi & Fantasy"
+      ],
+      "releaseInfo": "2022",
+      "imdb_id": "tt13365348"
     }
   ]
 }
