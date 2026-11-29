@@ -237,20 +237,6 @@
       "imdb_id": "tt6964748"
     },
     {
-      "id": "tt8014982",
-      "type": "series",
-      "name": "The Body",
-      "poster": "https://image.tmdb.org/t/p/w500/195kCuy2RqGaEAZDDpGTx7gBUBZ.jpg",
-      "posterShape": "poster",
-      "description": "On Halloween night, an all-girls dance squad tumbles into Catholic guilt, unholy desires and ghostly visions when an initiation goes to hell.",
-      "genres": [
-        "Mystery",
-        "Drama"
-      ],
-      "releaseInfo": "2026",
-      "imdb_id": "tt8014982"
-    },
-    {
       "id": "tt3647998",
       "type": "series",
       "name": "Taboo",
@@ -291,6 +277,20 @@
       ],
       "releaseInfo": "2016",
       "imdb_id": "tt5722298"
+    },
+    {
+      "id": "tt1936532",
+      "type": "series",
+      "name": "Major Crimes",
+      "poster": "https://image.tmdb.org/t/p/w500/fZ502JXujnxVtprmigTO2jA205P.jpg",
+      "posterShape": "poster",
+      "description": "Major Crimes explores how the American justice system approaches the art of the deals as law enforcement officers and prosecutors work together to score a conviction. Los Angeles Police Captain Sharon Raydor heads up a special squad within the LAPD that deals with high-profile or particularly sensitive crimes.",
+      "genres": [
+        "Crime",
+        "Drama"
+      ],
+      "releaseInfo": "2012",
+      "imdb_id": "tt1936532"
     }
   ]
 }
