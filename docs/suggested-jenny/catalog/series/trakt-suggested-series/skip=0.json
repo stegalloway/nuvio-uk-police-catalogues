@@ -199,6 +199,20 @@
       "imdb_id": "tt31842126"
     },
     {
+      "id": "tt11600174",
+      "type": "series",
+      "name": "The Pharmacist",
+      "poster": "https://image.tmdb.org/t/p/w500/kbh8VyM5SVG0P3ingHK8xOlArSw.jpg",
+      "posterShape": "poster",
+      "description": "After his son's tragic death, a Louisiana pharmacist goes to extremes to expose the rampant corruption behind the opioid addiction crisis.",
+      "genres": [
+        "Documentary",
+        "Crime"
+      ],
+      "releaseInfo": "2020",
+      "imdb_id": "tt11600174"
+    },
+    {
       "id": "tt19244304",
       "type": "series",
       "name": "IT: Welcome to Derry",
@@ -211,21 +225,6 @@
       ],
       "releaseInfo": "2025",
       "imdb_id": "tt19244304"
-    },
-    {
-      "id": "tt37439438",
-      "type": "series",
-      "name": "Amy Bradley Is Missing",
-      "poster": "https://image.tmdb.org/t/p/w500/bS7hWmAGEFXbgSYyKqX0uapxWO7.jpg",
-      "posterShape": "poster",
-      "description": "This true-crime series investigates the 1998 disappearance of a 23-year-old woman from a Caribbean cruise and her family's tireless search for answers.",
-      "genres": [
-        "Documentary",
-        "Crime",
-        "Mystery"
-      ],
-      "releaseInfo": "2025",
-      "imdb_id": "tt37439438"
     },
     {
       "id": "tt10574558",
