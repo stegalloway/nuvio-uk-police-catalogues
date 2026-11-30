@@ -171,21 +171,6 @@
       "imdb_id": "tt20198774"
     },
     {
-      "id": "tt4459134",
-      "type": "movie",
-      "name": "Frank and Penelope",
-      "poster": "https://image.tmdb.org/t/p/w500/5NpXoAi3nEQkEgLO09nmotPfyNa.jpg",
-      "posterShape": "poster",
-      "description": "A tale of love and violence when a man on his emotional last legs finds a savior seductively dancing in a run-down strip club. And a life most certainly headed off a cliff suddenly becomes redirected - as everything is now worth dying for.",
-      "genres": [
-        "Thriller",
-        "Horror",
-        "Crime"
-      ],
-      "releaseInfo": "2022",
-      "imdb_id": "tt4459134"
-    },
-    {
       "id": "tt24807110",
       "type": "movie",
       "name": "Don't Move",
@@ -281,6 +266,20 @@
       ],
       "releaseInfo": "2026",
       "imdb_id": "tt39143902"
+    },
+    {
+      "id": "tt37676033",
+      "type": "movie",
+      "name": "V/H/S/Halloween",
+      "poster": "https://image.tmdb.org/t/p/w500/bvMKSZtN8KAdtlKoYbEi1Zhyaou.jpg",
+      "posterShape": "poster",
+      "description": "A collection of Halloween-themed videotapes unleashes a series of twisted, blood-soaked tales, turning trick-or-treat into a struggle for survival.",
+      "genres": [
+        "Horror",
+        "Thriller"
+      ],
+      "releaseInfo": "2025",
+      "imdb_id": "tt37676033"
     }
   ]
 }
