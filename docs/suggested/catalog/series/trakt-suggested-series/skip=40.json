@@ -1,6 +1,21 @@
 {
   "metas": [
     {
+      "id": "tt4258440",
+      "type": "series",
+      "name": "River",
+      "poster": "https://image.tmdb.org/t/p/w500/fhiVcu9RA3MEVQtMowwQUsHJfJR.jpg",
+      "posterShape": "poster",
+      "description": "Respected police officer John River, a gifted cop with a troubled mind, struggles to come to terms with the recent loss of a colleague, and chases a suspect across London - with tragic consequences. Now at odds with the authorities, River ends up in a precarious position as he seeks to bring closure to the mother of murdered teenager, who blames him for failing to keep his promise.",
+      "genres": [
+        "Crime",
+        "Drama",
+        "Mystery"
+      ],
+      "releaseInfo": "2015",
+      "imdb_id": "tt4258440"
+    },
+    {
       "id": "tt37972251",
       "type": "series",
       "name": "WAR",
@@ -41,20 +56,6 @@
       ],
       "releaseInfo": "2025",
       "imdb_id": "tt32559610"
-    },
-    {
-      "id": "tt1936532",
-      "type": "series",
-      "name": "Major Crimes",
-      "poster": "https://image.tmdb.org/t/p/w500/fZ502JXujnxVtprmigTO2jA205P.jpg",
-      "posterShape": "poster",
-      "description": "Major Crimes explores how the American justice system approaches the art of the deals as law enforcement officers and prosecutors work together to score a conviction. Los Angeles Police Captain Sharon Raydor heads up a special squad within the LAPD that deals with high-profile or particularly sensitive crimes.",
-      "genres": [
-        "Crime",
-        "Drama"
-      ],
-      "releaseInfo": "2012",
-      "imdb_id": "tt1936532"
     },
     {
       "id": "tt27954448",
@@ -178,6 +179,21 @@
       "imdb_id": "tt5164196"
     },
     {
+      "id": "tt2393813",
+      "type": "series",
+      "name": "Graceland",
+      "poster": "https://image.tmdb.org/t/p/w500/oX3Hp4snTJH1chqnC8La0MkJJlZ.jpg",
+      "posterShape": "poster",
+      "description": "In Southern California, a beachfront property was seized and turned into a residence for undercover cops. They are all top agents of the DEA, FBI, and Customs and they are living in this house unofficially known as \"Graceland\". Coming of a new graduating at the top of his class, FBI rookie, Mike Warren, could make the life of a legendary FBI agent Paul Briggs and the others, more complicated or it could reveal the truth. It is based upon actual events.",
+      "genres": [
+        "Crime",
+        "Drama",
+        "Action & Adventure"
+      ],
+      "releaseInfo": "2013",
+      "imdb_id": "tt2393813"
+    },
+    {
       "id": "tt6794990",
       "type": "series",
       "name": "Absentia",
@@ -277,19 +293,6 @@
       ],
       "releaseInfo": "2017",
       "imdb_id": "tt3647998"
-    },
-    {
-      "id": "tt0118437",
-      "type": "series",
-      "name": "The Practice",
-      "poster": "https://image.tmdb.org/t/p/w500/7OKZSUIWhjFP0F2s478zTrAYwDB.jpg",
-      "posterShape": "poster",
-      "description": "A provocative legal drama focused on young associates at a bare-bones Boston firm and their scrappy boss, Bobby Donnell. The show's forte is its storylines about “people who walk a moral tightrope.”",
-      "genres": [
-        "Drama"
-      ],
-      "releaseInfo": "1997",
-      "imdb_id": "tt0118437"
     }
   ]
 }
