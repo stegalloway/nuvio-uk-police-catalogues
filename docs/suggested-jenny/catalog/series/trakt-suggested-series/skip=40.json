@@ -183,20 +183,6 @@
       "imdb_id": "tt1831804"
     },
     {
-      "id": "tt35590630",
-      "type": "series",
-      "name": "American Murder: Gabby Petito",
-      "poster": "https://image.tmdb.org/t/p/w500/83PrIV5PH124m1sR4UIubm7E9sO.jpg",
-      "posterShape": "poster",
-      "description": "What happened in the final days of Gabby Petito's life? In this gripping true-crime series, her loved ones reveal the untold story of her tragic murder.",
-      "genres": [
-        "Documentary",
-        "Crime"
-      ],
-      "releaseInfo": "2025",
-      "imdb_id": "tt35590630"
-    },
-    {
       "id": "tt14865290",
       "type": "series",
       "name": "Heist",
@@ -209,6 +195,20 @@
       ],
       "releaseInfo": "2021",
       "imdb_id": "tt14865290"
+    },
+    {
+      "id": "tt35590630",
+      "type": "series",
+      "name": "American Murder: Gabby Petito",
+      "poster": "https://image.tmdb.org/t/p/w500/83PrIV5PH124m1sR4UIubm7E9sO.jpg",
+      "posterShape": "poster",
+      "description": "What happened in the final days of Gabby Petito's life? In this gripping true-crime series, her loved ones reveal the untold story of her tragic murder.",
+      "genres": [
+        "Documentary",
+        "Crime"
+      ],
+      "releaseInfo": "2025",
+      "imdb_id": "tt35590630"
     },
     {
       "id": "tt35629774",
@@ -239,20 +239,6 @@
       "imdb_id": "tt20782578"
     },
     {
-      "id": "tt8014982",
-      "type": "series",
-      "name": "The Body",
-      "poster": "https://image.tmdb.org/t/p/w500/195kCuy2RqGaEAZDDpGTx7gBUBZ.jpg",
-      "posterShape": "poster",
-      "description": "On Halloween night, an all-girls dance squad tumbles into Catholic guilt, unholy desires and ghostly visions when an initiation goes to hell.",
-      "genres": [
-        "Mystery",
-        "Drama"
-      ],
-      "releaseInfo": "2026",
-      "imdb_id": "tt8014982"
-    },
-    {
       "id": "tt37438628",
       "type": "series",
       "name": "Conversations with a Killer: The Son of Sam Tapes",
@@ -265,6 +251,20 @@
       ],
       "releaseInfo": "2025",
       "imdb_id": "tt37438628"
+    },
+    {
+      "id": "tt8014982",
+      "type": "series",
+      "name": "The Body",
+      "poster": "https://image.tmdb.org/t/p/w500/195kCuy2RqGaEAZDDpGTx7gBUBZ.jpg",
+      "posterShape": "poster",
+      "description": "On Halloween night, an all-girls dance squad tumbles into Catholic guilt, unholy desires and ghostly visions when an initiation goes to hell.",
+      "genres": [
+        "Mystery",
+        "Drama"
+      ],
+      "releaseInfo": "2026",
+      "imdb_id": "tt8014982"
     },
     {
       "id": "tt11141900",
