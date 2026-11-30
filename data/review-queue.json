@@ -1,25 +1,6 @@
 {
   "schema": 1,
-  "candidates": [
-    {
-      "tmdbId": 344108,
-      "name": "Don't Forget Me: The Disappearance of Amy Fitzpatrick",
-      "category": "true-crime",
-      "score": 8,
-      "firstAir": "2026-11-29",
-      "lastAir": "2026-11-29",
-      "firstSeen": "2026-11-30",
-      "lastSeen": "2026-11-30",
-      "observations": 2,
-      "status": "pending",
-      "eligibleForAuto": true,
-      "needsArtwork": false,
-      "network": "Sky Documentaries",
-      "episodes": 3,
-      "seasons": 1,
-      "overview": "Amy Fitzpatrick vanished on New Year's Day 2008. As theories swirl about her disappearance and suspects emerge, this three-part documentary asks, who is telling the truth?"
-    }
-  ],
+  "candidates": [],
   "notOnTmdb": [
     {
       "tvmazeId": 95589,
