@@ -1,19 +1,20 @@
 {
   "metas": [
     {
-      "id": "tt1958961",
+      "id": "tt17632862",
       "type": "series",
-      "name": "Lilyhammer",
-      "poster": "https://image.tmdb.org/t/p/w500/o5I2D5oeIEafpyFw30v11AwkhnB.jpg",
+      "name": "The Brothers Sun",
+      "poster": "https://image.tmdb.org/t/p/w500/aTPMj3Bqb0WfHsIv8zUOROSjb7S.jpg",
       "posterShape": "poster",
-      "description": "After Frank The Fixer Tagliano testifies against his Mafia boss in New York, he enters the Witness Protection Program and makes an unusual demand: he wants to be set up with a new life in the Norwegian small town of Lillehammer or as he calls it, Lilyhammer.",
+      "description": "When a mysterious enemy targets his family, a Taipei triad member heads to Los Angeles to protect his strong-willed mother and oblivious younger brother.",
       "genres": [
         "Drama",
-        "Comedy",
-        "Crime"
+        "Action & Adventure",
+        "Crime",
+        "Comedy"
       ],
-      "releaseInfo": "2012",
-      "imdb_id": "tt1958961"
+      "releaseInfo": "2024",
+      "imdb_id": "tt17632862"
     },
     {
       "id": "tt13018148",
@@ -28,6 +29,21 @@
       ],
       "releaseInfo": "2022",
       "imdb_id": "tt13018148"
+    },
+    {
+      "id": "tt1958961",
+      "type": "series",
+      "name": "Lilyhammer",
+      "poster": "https://image.tmdb.org/t/p/w500/o5I2D5oeIEafpyFw30v11AwkhnB.jpg",
+      "posterShape": "poster",
+      "description": "After Frank The Fixer Tagliano testifies against his Mafia boss in New York, he enters the Witness Protection Program and makes an unusual demand: he wants to be set up with a new life in the Norwegian small town of Lillehammer or as he calls it, Lilyhammer.",
+      "genres": [
+        "Drama",
+        "Comedy",
+        "Crime"
+      ],
+      "releaseInfo": "2012",
+      "imdb_id": "tt1958961"
     },
     {
       "id": "tt5611024",
@@ -274,20 +290,6 @@
       ],
       "releaseInfo": "2022",
       "imdb_id": "tt16030542"
-    },
-    {
-      "id": "tt2356777",
-      "type": "series",
-      "name": "True Detective",
-      "poster": "https://image.tmdb.org/t/p/w500/cuV2O5ZyDLHSOWzg3nLVljp1ubw.jpg",
-      "posterShape": "poster",
-      "description": "An American anthology police detective series utilizing multiple timelines in which investigations seem to unearth personal and professional secrets of those involved, both within or outside the law.",
-      "genres": [
-        "Drama",
-        "Mystery"
-      ],
-      "releaseInfo": "2014",
-      "imdb_id": "tt2356777"
     }
   ]
 }
