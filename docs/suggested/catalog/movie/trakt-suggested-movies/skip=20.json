@@ -61,20 +61,6 @@
       "imdb_id": "tt31434639"
     },
     {
-      "id": "tt0209144",
-      "type": "movie",
-      "name": "Memento",
-      "poster": "https://image.tmdb.org/t/p/w500/nzlv62aC0octS5AklAiWpXLX9Z0.jpg",
-      "posterShape": "poster",
-      "description": "Leonard Shelby is tracking down the man who raped and murdered his wife. The difficulty of locating his wife's killer, however, is compounded by the fact that he suffers from a rare, untreatable form of short-term memory loss. Although he can recall details of life before his accident, Leonard cannot remember what happened fifteen minutes ago, where he's going, or why.",
-      "genres": [
-        "Mystery",
-        "Thriller"
-      ],
-      "releaseInfo": "2000",
-      "imdb_id": "tt0209144"
-    },
-    {
       "id": "tt10872600",
       "type": "movie",
       "name": "Spider-Man: No Way Home",
@@ -88,21 +74,6 @@
       ],
       "releaseInfo": "2021",
       "imdb_id": "tt10872600"
-    },
-    {
-      "id": "tt7181546",
-      "type": "movie",
-      "name": "Ballerina",
-      "poster": "https://image.tmdb.org/t/p/w500/2VUmvqsHb6cEtdfscEA6fqqVzLg.jpg",
-      "posterShape": "poster",
-      "description": "Taking place during the events of John Wick: Chapter 3 – Parabellum, Eve Macarro begins her training in the assassin traditions of the Ruska Roma.",
-      "genres": [
-        "Action",
-        "Thriller",
-        "Crime"
-      ],
-      "releaseInfo": "2025",
-      "imdb_id": "tt7181546"
     },
     {
       "id": "tt19864802",
@@ -297,6 +268,35 @@
       ],
       "releaseInfo": "2025",
       "imdb_id": "tt30144839"
+    },
+    {
+      "id": "tt0332452",
+      "type": "movie",
+      "name": "Troy",
+      "poster": "https://image.tmdb.org/t/p/w500/a07wLy4ONfpsjnBqMwhlWTJTcm.jpg",
+      "posterShape": "poster",
+      "description": "In year 1250 B.C. during the late Bronze age, two emerging nations begin to clash. Paris, the Trojan prince, convinces Helen, Queen of Sparta, to leave her husband Menelaus, and sail with him back to Troy. After Menelaus finds out that his wife was taken by the Trojans, he asks his brother Agamemnon to help him get her back. Agamemnon sees this as an opportunity for power. They set off with 1,000 ships holding 50,000 Greeks to Troy.",
+      "genres": [
+        "Action",
+        "Adventure"
+      ],
+      "releaseInfo": "2004",
+      "imdb_id": "tt0332452"
+    },
+    {
+      "id": "tt1730768",
+      "type": "movie",
+      "name": "The Zookeeper's Wife",
+      "poster": "https://image.tmdb.org/t/p/w500/50KGpMiIvSkF4WHOgp0gM6r6sMU.jpg",
+      "posterShape": "poster",
+      "description": "The account of keepers of the Warsaw Zoo, Jan and Antonina Zabinski, who helped save hundreds of people and animals during the Nazi invasion.",
+      "genres": [
+        "Drama",
+        "History",
+        "War"
+      ],
+      "releaseInfo": "2017",
+      "imdb_id": "tt1730768"
     }
   ]
 }

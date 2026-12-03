@@ -1,35 +1,6 @@
 {
   "metas": [
     {
-      "id": "tt0332452",
-      "type": "movie",
-      "name": "Troy",
-      "poster": "https://image.tmdb.org/t/p/w500/a07wLy4ONfpsjnBqMwhlWTJTcm.jpg",
-      "posterShape": "poster",
-      "description": "In year 1250 B.C. during the late Bronze age, two emerging nations begin to clash. Paris, the Trojan prince, convinces Helen, Queen of Sparta, to leave her husband Menelaus, and sail with him back to Troy. After Menelaus finds out that his wife was taken by the Trojans, he asks his brother Agamemnon to help him get her back. Agamemnon sees this as an opportunity for power. They set off with 1,000 ships holding 50,000 Greeks to Troy.",
-      "genres": [
-        "Action",
-        "Adventure"
-      ],
-      "releaseInfo": "2004",
-      "imdb_id": "tt0332452"
-    },
-    {
-      "id": "tt1730768",
-      "type": "movie",
-      "name": "The Zookeeper's Wife",
-      "poster": "https://image.tmdb.org/t/p/w500/50KGpMiIvSkF4WHOgp0gM6r6sMU.jpg",
-      "posterShape": "poster",
-      "description": "The account of keepers of the Warsaw Zoo, Jan and Antonina Zabinski, who helped save hundreds of people and animals during the Nazi invasion.",
-      "genres": [
-        "Drama",
-        "History",
-        "War"
-      ],
-      "releaseInfo": "2017",
-      "imdb_id": "tt1730768"
-    },
-    {
       "id": "tt15799564",
       "type": "movie",
       "name": "Wild Horse Nine",
@@ -130,20 +101,6 @@
       ],
       "releaseInfo": "2026",
       "imdb_id": "tt29028515"
-    },
-    {
-      "id": "tt5726616",
-      "type": "movie",
-      "name": "Call Me by Your Name",
-      "poster": "https://image.tmdb.org/t/p/w500/gXiE0WveDnT0n5J4sW9TMxXF4oT.jpg",
-      "posterShape": "poster",
-      "description": "In the summer of 1983, a 17-year-old Elio spends his days in his family's villa in Italy. One day Oliver, a graduate student, arrives to assist Elio's father, a professor of Greco-Roman culture. Soon, Elio and Oliver discover a summer that will alter their lives forever.",
-      "genres": [
-        "Romance",
-        "Drama"
-      ],
-      "releaseInfo": "2017",
-      "imdb_id": "tt5726616"
     },
     {
       "id": "tt33296751",
