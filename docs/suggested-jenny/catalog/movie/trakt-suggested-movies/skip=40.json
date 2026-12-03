@@ -238,6 +238,19 @@
       "imdb_id": "tt34793095"
     },
     {
+      "id": "tt0093855",
+      "type": "movie",
+      "name": "A Return to Salem's Lot",
+      "poster": "https://image.tmdb.org/t/p/w500/sc3jWWodUIaofc176PlYUQzUslj.jpg",
+      "posterShape": "poster",
+      "description": "Anthropologist Joe Weber takes his son on a trip to the New England town of Salem's Lot, unaware of its vampire population. When the inhabitants reveal their secret, they seek Weber to write a bible for them.",
+      "genres": [
+        "Horror"
+      ],
+      "releaseInfo": "1987",
+      "imdb_id": "tt0093855"
+    },
+    {
       "id": "tt0070047",
       "type": "movie",
       "name": "The Exorcist",
@@ -263,21 +276,6 @@
       ],
       "releaseInfo": "2022",
       "imdb_id": "tt15474916"
-    },
-    {
-      "id": "tt10548174",
-      "type": "movie",
-      "name": "28 Years Later",
-      "poster": "https://image.tmdb.org/t/p/w500/n5FygjEppOvac6yEaowi26nTyw3.jpg",
-      "posterShape": "poster",
-      "description": "Twenty-eight years after the Rage virus outbreak, a heavily-defended island survives connected to the mainland by a single causeway. When one of the group leaves the island into the dark heart of the mainland, he discovers secrets, wonders, and horrors that have mutated not only the infected but other survivors as well.",
-      "genres": [
-        "Horror",
-        "Thriller",
-        "Science Fiction"
-      ],
-      "releaseInfo": "2025",
-      "imdb_id": "tt10548174"
     }
   ]
 }
