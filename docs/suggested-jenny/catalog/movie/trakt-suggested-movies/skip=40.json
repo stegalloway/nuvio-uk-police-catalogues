@@ -71,20 +71,6 @@
       "imdb_id": "tt10665342"
     },
     {
-      "id": "tt11140488",
-      "type": "movie",
-      "name": "The Wolf of Snow Hollow",
-      "poster": "https://image.tmdb.org/t/p/w500/nXeTSXR5ryFwxrlpmD9hhXJTAuc.jpg",
-      "posterShape": "poster",
-      "description": "Terror grips a small mountain town as bodies are discovered after each full moon. Losing sleep, raising a teenage daughter, and caring for his ailing father, officer Marshall struggles to remind himself there's no such thing as werewolves.",
-      "genres": [
-        "Horror",
-        "Thriller"
-      ],
-      "releaseInfo": "2020",
-      "imdb_id": "tt11140488"
-    },
-    {
       "id": "tt20198774",
       "type": "movie",
       "name": "Play Dead",
@@ -276,6 +262,21 @@
       ],
       "releaseInfo": "2022",
       "imdb_id": "tt15474916"
+    },
+    {
+      "id": "tt10548174",
+      "type": "movie",
+      "name": "28 Years Later",
+      "poster": "https://image.tmdb.org/t/p/w500/n5FygjEppOvac6yEaowi26nTyw3.jpg",
+      "posterShape": "poster",
+      "description": "Twenty-eight years after the Rage virus outbreak, a heavily-defended island survives connected to the mainland by a single causeway. When one of the group leaves the island into the dark heart of the mainland, he discovers secrets, wonders, and horrors that have mutated not only the infected but other survivors as well.",
+      "genres": [
+        "Horror",
+        "Thriller",
+        "Science Fiction"
+      ],
+      "releaseInfo": "2025",
+      "imdb_id": "tt10548174"
     }
   ]
 }
