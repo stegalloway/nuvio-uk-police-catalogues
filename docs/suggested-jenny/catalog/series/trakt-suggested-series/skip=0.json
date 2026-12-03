@@ -213,21 +213,6 @@
       "imdb_id": "tt19244304"
     },
     {
-      "id": "tt37439438",
-      "type": "series",
-      "name": "Amy Bradley Is Missing",
-      "poster": "https://image.tmdb.org/t/p/w500/bS7hWmAGEFXbgSYyKqX0uapxWO7.jpg",
-      "posterShape": "poster",
-      "description": "This true-crime series investigates the 1998 disappearance of a 23-year-old woman from a Caribbean cruise and her family's tireless search for answers.",
-      "genres": [
-        "Documentary",
-        "Crime",
-        "Mystery"
-      ],
-      "releaseInfo": "2025",
-      "imdb_id": "tt37439438"
-    },
-    {
       "id": "tt8014982",
       "type": "series",
       "name": "The Body",
@@ -283,6 +268,21 @@
       ],
       "releaseInfo": "2023",
       "imdb_id": "tt15567174"
+    },
+    {
+      "id": "tt31458276",
+      "type": "series",
+      "name": "Grotesquerie",
+      "poster": "https://image.tmdb.org/t/p/w500/oskgLp7inXPU9NgfL2NWRW0KK2e.jpg",
+      "posterShape": "poster",
+      "description": "A series of heinous crimes have unsettled a small community, and Detective Lois Tryon feels they are eerily personal, as if someone—or something—is taunting her.",
+      "genres": [
+        "Drama",
+        "Mystery",
+        "Crime"
+      ],
+      "releaseInfo": "2024",
+      "imdb_id": "tt31458276"
     }
   ]
 }
