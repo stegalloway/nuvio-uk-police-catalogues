@@ -1,18 +1,33 @@
 {
   "metas": [
     {
-      "id": "tt14371860",
+      "id": "tt12298506",
       "type": "movie",
-      "name": "Apartment 7A",
-      "poster": "https://image.tmdb.org/t/p/w500/uipHKJHY1nNEQyprXjfNzH0GIOF.jpg",
+      "name": "Black Box",
+      "poster": "https://image.tmdb.org/t/p/w500/ldlpTitpSTBINwgifzlRRXveXUF.jpg",
       "posterShape": "poster",
-      "description": "A struggling young dancer finds herself drawn in by dark forces when a peculiar, well-connected older couple promise her a shot at fame.",
+      "description": "After losing his wife and his memory in a car accident, a single father undergoes an experimental treatment that causes him to question who he really is.",
       "genres": [
         "Horror",
-        "Thriller"
+        "Science Fiction"
       ],
-      "releaseInfo": "2024",
-      "imdb_id": "tt14371860"
+      "releaseInfo": "2020",
+      "imdb_id": "tt12298506"
+    },
+    {
+      "id": "tt1051906",
+      "type": "movie",
+      "name": "The Invisible Man",
+      "poster": "https://image.tmdb.org/t/p/w500/5EufsDwXdY2CVttYOk2WtYhgKpa.jpg",
+      "posterShape": "poster",
+      "description": "When Cecilia's abusive ex takes his own life and leaves her his fortune, she suspects his death was a hoax. As a series of coincidences turn lethal, Cecilia works to prove that she is being hunted by someone nobody can see.",
+      "genres": [
+        "Thriller",
+        "Science Fiction",
+        "Horror"
+      ],
+      "releaseInfo": "2020",
+      "imdb_id": "tt1051906"
     },
     {
       "id": "tt32612507",
@@ -239,6 +254,20 @@
       "imdb_id": "tt34793095"
     },
     {
+      "id": "tt10515988",
+      "type": "movie",
+      "name": "Paranormal Activity: Next of Kin",
+      "poster": "https://image.tmdb.org/t/p/w500/wRy3SwJFE55iL2bfKqECzP2qyrd.jpg",
+      "posterShape": "poster",
+      "description": "Margot is a documentary filmmaker looking to meet her long-lost mother and extended family in a secluded Amish community. She and her film crew soon realize the family that welcomes them into their home might be hiding a sinister secret.",
+      "genres": [
+        "Horror",
+        "Mystery"
+      ],
+      "releaseInfo": "2021",
+      "imdb_id": "tt10515988"
+    },
+    {
       "id": "tt0070047",
       "type": "movie",
       "name": "The Exorcist",
@@ -250,35 +279,6 @@
       ],
       "releaseInfo": "1973",
       "imdb_id": "tt0070047"
-    },
-    {
-      "id": "tt15474916",
-      "type": "movie",
-      "name": "Smile",
-      "poster": "https://image.tmdb.org/t/p/w500/aPqcQwu4VGEewPhagWNncDbJ9Xp.jpg",
-      "posterShape": "poster",
-      "description": "After witnessing a bizarre, traumatic incident involving a patient, Dr. Rose Cotter starts experiencing frightening occurrences that she can't explain.",
-      "genres": [
-        "Horror",
-        "Mystery"
-      ],
-      "releaseInfo": "2022",
-      "imdb_id": "tt15474916"
-    },
-    {
-      "id": "tt10548174",
-      "type": "movie",
-      "name": "28 Years Later",
-      "poster": "https://image.tmdb.org/t/p/w500/n5FygjEppOvac6yEaowi26nTyw3.jpg",
-      "posterShape": "poster",
-      "description": "Twenty-eight years after the Rage virus outbreak, a heavily-defended island survives connected to the mainland by a single causeway. When one of the group leaves the island into the dark heart of the mainland, he discovers secrets, wonders, and horrors that have mutated not only the infected but other survivors as well.",
-      "genres": [
-        "Horror",
-        "Thriller",
-        "Science Fiction"
-      ],
-      "releaseInfo": "2025",
-      "imdb_id": "tt10548174"
     }
   ]
 }
