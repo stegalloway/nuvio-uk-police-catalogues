@@ -93,6 +93,21 @@
       "imdb_id": "tt11242218"
     },
     {
+      "id": "tt10374610",
+      "type": "movie",
+      "name": "The Long Walk",
+      "poster": "https://image.tmdb.org/t/p/w500/wobVTa99eW0ht6c1rNNzLkazPtR.jpg",
+      "posterShape": "poster",
+      "description": "In a dystopian America, fifty teenage boys take part in a deadly annual walking contest, forced to maintain a minimum pace or be executed, until only one survivor remains.",
+      "genres": [
+        "Science Fiction",
+        "Thriller",
+        "Horror"
+      ],
+      "releaseInfo": "2025",
+      "imdb_id": "tt10374610"
+    },
+    {
       "id": "tt22898462",
       "type": "movie",
       "name": "The Conjuring: Last Rites",
@@ -117,21 +132,6 @@
       ],
       "releaseInfo": "2026",
       "imdb_id": "tt3515878"
-    },
-    {
-      "id": "tt10374610",
-      "type": "movie",
-      "name": "The Long Walk",
-      "poster": "https://image.tmdb.org/t/p/w500/wobVTa99eW0ht6c1rNNzLkazPtR.jpg",
-      "posterShape": "poster",
-      "description": "In a dystopian America, fifty teenage boys take part in a deadly annual walking contest, forced to maintain a minimum pace or be executed, until only one survivor remains.",
-      "genres": [
-        "Science Fiction",
-        "Thriller",
-        "Horror"
-      ],
-      "releaseInfo": "2025",
-      "imdb_id": "tt10374610"
     },
     {
       "id": "tt34890576",
@@ -244,20 +244,6 @@
       "imdb_id": "tt9100018"
     },
     {
-      "id": "tt13778486",
-      "type": "movie",
-      "name": "Succubus",
-      "poster": "https://image.tmdb.org/t/p/w500/7AfBMebJS8mEtSV5ymdxEPpgvXb.jpg",
-      "posterShape": "poster",
-      "description": "A new father going through a marital separation joins a dating app and matches with a beautiful but mysterious young woman... whose powers of seduction and manipulation entangle him in a mystery more horrifying than he could have ever imagined.",
-      "genres": [
-        "Horror",
-        "Thriller"
-      ],
-      "releaseInfo": "2024",
-      "imdb_id": "tt13778486"
-    },
-    {
       "id": "tt32268156",
       "type": "movie",
       "name": "The Last House",
@@ -270,6 +256,20 @@
       ],
       "releaseInfo": "2026",
       "imdb_id": "tt32268156"
+    },
+    {
+      "id": "tt13778486",
+      "type": "movie",
+      "name": "Succubus",
+      "poster": "https://image.tmdb.org/t/p/w500/7AfBMebJS8mEtSV5ymdxEPpgvXb.jpg",
+      "posterShape": "poster",
+      "description": "A new father going through a marital separation joins a dating app and matches with a beautiful but mysterious young woman... whose powers of seduction and manipulation entangle him in a mystery more horrifying than he could have ever imagined.",
+      "genres": [
+        "Horror",
+        "Thriller"
+      ],
+      "releaseInfo": "2024",
+      "imdb_id": "tt13778486"
     }
   ]
 }
