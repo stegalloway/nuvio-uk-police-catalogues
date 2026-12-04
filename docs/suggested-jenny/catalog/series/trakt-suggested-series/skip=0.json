@@ -128,6 +128,20 @@
       "imdb_id": "tt4301160"
     },
     {
+      "id": "tt8045494",
+      "type": "series",
+      "name": "The Murders at Starved Rock",
+      "poster": "https://image.tmdb.org/t/p/w500/xjCTvdaI9U6isyHUZybGtzLgE0Y.jpg",
+      "posterShape": "poster",
+      "description": "This documentary series explores the 1960 brutal murders of three women in Starved Rock State Park in LaSalle County, Illinois, and the decades of questions and doubts that have haunted the son of the prosecutor in the case, as the man found guilty seeks to clear his name after sixty years in prison.",
+      "genres": [
+        "Crime",
+        "Documentary"
+      ],
+      "releaseInfo": "2021",
+      "imdb_id": "tt8045494"
+    },
+    {
       "id": "tt22646714",
       "type": "series",
       "name": "Killer Sally",
@@ -268,21 +282,6 @@
       ],
       "releaseInfo": "2023",
       "imdb_id": "tt15567174"
-    },
-    {
-      "id": "tt31458276",
-      "type": "series",
-      "name": "Grotesquerie",
-      "poster": "https://image.tmdb.org/t/p/w500/oskgLp7inXPU9NgfL2NWRW0KK2e.jpg",
-      "posterShape": "poster",
-      "description": "A series of heinous crimes have unsettled a small community, and Detective Lois Tryon feels they are eerily personal, as if someone—or something—is taunting her.",
-      "genres": [
-        "Drama",
-        "Mystery",
-        "Crime"
-      ],
-      "releaseInfo": "2024",
-      "imdb_id": "tt31458276"
     }
   ]
 }
