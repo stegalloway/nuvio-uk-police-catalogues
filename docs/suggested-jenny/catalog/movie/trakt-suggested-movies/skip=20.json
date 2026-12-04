@@ -54,6 +54,19 @@
       "imdb_id": "tt10963926"
     },
     {
+      "id": "tt10638522",
+      "type": "movie",
+      "name": "Talk to Me",
+      "poster": "https://image.tmdb.org/t/p/w500/kdPMUMJzyYAc4roD52qavX0nLIC.jpg",
+      "posterShape": "poster",
+      "description": "When a group of friends discover how to conjure spirits using an embalmed hand, they become hooked on the new thrill, until one of them goes too far and unleashes terrifying supernatural forces.",
+      "genres": [
+        "Horror"
+      ],
+      "releaseInfo": "2023",
+      "imdb_id": "tt10638522"
+    },
+    {
       "id": "tt50389959",
       "type": "movie",
       "name": "A Story of Derry",
@@ -67,19 +80,6 @@
       ],
       "releaseInfo": "2026",
       "imdb_id": "tt50389959"
-    },
-    {
-      "id": "tt10638522",
-      "type": "movie",
-      "name": "Talk to Me",
-      "poster": "https://image.tmdb.org/t/p/w500/kdPMUMJzyYAc4roD52qavX0nLIC.jpg",
-      "posterShape": "poster",
-      "description": "When a group of friends discover how to conjure spirits using an embalmed hand, they become hooked on the new thrill, until one of them goes too far and unleashes terrifying supernatural forces.",
-      "genres": [
-        "Horror"
-      ],
-      "releaseInfo": "2023",
-      "imdb_id": "tt10638522"
     },
     {
       "id": "tt7069210",
