@@ -31,20 +31,6 @@
       "imdb_id": "tt15398776"
     },
     {
-      "id": "tt31434639",
-      "type": "movie",
-      "name": "Warfare",
-      "poster": "https://image.tmdb.org/t/p/w500/l39TlELomwysfsr37vrvCV6rmaQ.jpg",
-      "posterShape": "poster",
-      "description": "A platoon of Navy SEALs embarks on a dangerous mission in Ramadi, Iraq, with the chaos and brotherhood of war retold through their memories of the event.",
-      "genres": [
-        "War",
-        "Action"
-      ],
-      "releaseInfo": "2025",
-      "imdb_id": "tt31434639"
-    },
-    {
       "id": "tt0373469",
       "type": "movie",
       "name": "Kiss Kiss Bang Bang",
@@ -59,6 +45,20 @@
       ],
       "releaseInfo": "2005",
       "imdb_id": "tt0373469"
+    },
+    {
+      "id": "tt31434639",
+      "type": "movie",
+      "name": "Warfare",
+      "poster": "https://image.tmdb.org/t/p/w500/l39TlELomwysfsr37vrvCV6rmaQ.jpg",
+      "posterShape": "poster",
+      "description": "A platoon of Navy SEALs embarks on a dangerous mission in Ramadi, Iraq, with the chaos and brotherhood of war retold through their memories of the event.",
+      "genres": [
+        "War",
+        "Action"
+      ],
+      "releaseInfo": "2025",
+      "imdb_id": "tt31434639"
     },
     {
       "id": "tt10872600",
@@ -134,21 +134,6 @@
       ],
       "releaseInfo": "2016",
       "imdb_id": "tt2119532"
-    },
-    {
-      "id": "tt6924650",
-      "type": "movie",
-      "name": "Midway",
-      "poster": "https://image.tmdb.org/t/p/w500/hj8pyoNnynGeJTAbl7jcLZO8Uhx.jpg",
-      "posterShape": "poster",
-      "description": "The story of the Battle of Midway, and the leaders and soldiers who used their instincts, fortitude and bravery to overcome massive odds.",
-      "genres": [
-        "War",
-        "History",
-        "Action"
-      ],
-      "releaseInfo": "2019",
-      "imdb_id": "tt6924650"
     },
     {
       "id": "tt1392170",
@@ -282,6 +267,21 @@
       ],
       "releaseInfo": "2026",
       "imdb_id": "tt15799564"
+    },
+    {
+      "id": "tt6924650",
+      "type": "movie",
+      "name": "Midway",
+      "poster": "https://image.tmdb.org/t/p/w500/hj8pyoNnynGeJTAbl7jcLZO8Uhx.jpg",
+      "posterShape": "poster",
+      "description": "The story of the Battle of Midway, and the leaders and soldiers who used their instincts, fortitude and bravery to overcome massive odds.",
+      "genres": [
+        "War",
+        "History",
+        "Action"
+      ],
+      "releaseInfo": "2019",
+      "imdb_id": "tt6924650"
     },
     {
       "id": "tt10794054",
