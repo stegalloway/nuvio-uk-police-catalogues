@@ -191,21 +191,6 @@
       "imdb_id": "tt0780504"
     },
     {
-      "id": "tt3315342",
-      "type": "movie",
-      "name": "Logan",
-      "poster": "https://image.tmdb.org/t/p/w500/fnbjcRDYn6YviCcePDnGdyAkYsB.jpg",
-      "posterShape": "poster",
-      "description": "In the near future, a weary Logan cares for an ailing Professor X in a hideout on the Mexican border. But Logan's attempts to hide from the world and his legacy are upended when a young mutant arrives, pursued by dark forces.",
-      "genres": [
-        "Action",
-        "Drama",
-        "Science Fiction"
-      ],
-      "releaseInfo": "2017",
-      "imdb_id": "tt3315342"
-    },
-    {
       "id": "tt5013056",
       "type": "movie",
       "name": "Dunkirk",
@@ -294,6 +279,21 @@
       ],
       "releaseInfo": "2025",
       "imdb_id": "tt11539996"
+    },
+    {
+      "id": "tt5950044",
+      "type": "movie",
+      "name": "Superman",
+      "poster": "https://image.tmdb.org/t/p/w500/ombsmhYUqR4qqOLOxAyr5V8hbyv.jpg",
+      "posterShape": "poster",
+      "description": "Superman, a journalist in Metropolis, embarks on a journey to reconcile his Kryptonian heritage with his human upbringing as Clark Kent.",
+      "genres": [
+        "Science Fiction",
+        "Adventure",
+        "Action"
+      ],
+      "releaseInfo": "2025",
+      "imdb_id": "tt5950044"
     }
   ]
 }
