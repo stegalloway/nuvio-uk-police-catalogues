@@ -132,7 +132,11 @@ class JsonHttpClient:
         self.failures.record(self.source, reason)
         raise SourceError(self.source + " response was unavailable or invalid")
 
-    def get(self, path: str, params: Mapping | None = None, *, missing_ok: bool = False) -> JsonResponse:
+    def get(self, path: str, params: Mapping | None = None, *, missing_ok: bool = False,
+            absent: tuple = ()) -> JsonResponse:
+        """missing_ok: an optional source that may be private or absent (401, 403, 404).
+        absent: just the codes that mean this one title is gone; others still count as failures."""
+        absent = (401, 403, 404) if missing_ok else tuple(absent)
         if not path.startswith("/") or "?" in path or "#" in path or path.startswith("//"):
             self.fail("invalid_path")
         query = {**dict(params or {}), **self.extra_query}
@@ -166,7 +170,7 @@ class JsonHttpClient:
                         self.fail("api_error_payload")
                     return JsonResponse(data, {k.lower(): v for k, v in response.headers.items()})
             except urllib.error.HTTPError as error:
-                if missing_ok and error.code in (401, 403, 404):
+                if error.code in absent:
                     raise MissingSource(self.source + " resource is absent or private")
                 if error.code not in (408, 429, 500, 502, 503, 504) or attempt + 1 == self.attempts:
                     self.fail("http_" + str(error.code))
@@ -203,6 +207,49 @@ def atomic_json(path: Path, payload: Any) -> None:
         temporary.unlink(missing_ok=True)
 
 
+class MissingTitles:
+    """Titles a source says no longer exist (404). TMDB and Trakt delete or merge titles that a
+    watch history still names, and one of those must not freeze every row. The run is judged once,
+    at the end (check), because dead history entries are often read first. It looks like an outage,
+    and the old rows are kept, when more than LIMIT titles are gone and they are more than one in
+    SHARE of those looked up, or when more than LIMIT titles have lost only their related lists
+    while their details still answer."""
+
+    LIMIT = 10
+    SHARE = 20
+
+    def __init__(self, http: "JsonHttpClient") -> None:
+        self.http = http
+        self.titles: set[str] = set()
+        self.looked_up: set[str] = set()
+        self._lists: set[str] = set()
+        self._details: set[str] = set()
+        self._lock = threading.Lock()
+
+    def found(self, path: str) -> None:
+        with self._lock:
+            self.looked_up.add("/".join(path.split("/")[:3]))
+
+    def add(self, path: str) -> None:
+        parts = path.split("/")
+        title = "/".join(parts[:3])
+        with self._lock:
+            self.titles.add(title)
+            self.looked_up.add(title)
+            (self._lists if parts[-1] in ("recommendations", "similar") else self._details).add(title)
+            gone, seen = len(self.titles), len(self.looked_up)
+        # Mostly missing after fifty is an outage however the rest would go: stop asking.
+        if gone > 5 * self.LIMIT and 2 * gone > seen:
+            self.http.fail("too_many_missing_titles")
+
+    def check(self) -> None:
+        with self._lock:
+            gone, allowed = len(self.titles), max(self.LIMIT, len(self.looked_up) // self.SHARE)
+            lists_only = len(self._lists - self._details)
+        if gone > allowed or lists_only > self.LIMIT:
+            self.http.fail("too_many_missing_titles")
+
+
 class TmdbClient:
     """Optional private disk cache compatible with the comparison preview cache.
 
@@ -215,10 +262,13 @@ class TmdbClient:
     """
 
     LIST_PATH = re.compile(r"/(?:tv|movie)/[0-9]+/(?:recommendations|similar)|/discover/(?:tv|movie)")
+    # A 404 here means this one title is gone; anywhere else it is a real failure.
+    TITLE_PATH = re.compile(r"/(?:tv|movie)/[0-9]+(?:/(?:recommendations|similar))?")
 
     def __init__(self, http: JsonHttpClient, cache_dir: Path | None = None, ttl_hours: float = 12,
                  list_cache_dir: Path | None = None, list_ttl_hours: float = 24) -> None:
         self.http = http
+        self.missing = MissingTitles(http)
         self.cache_dir = cache_dir
         self.ttl = timedelta(hours=ttl_hours)
         self.list_cache_dir = list_cache_dir
@@ -272,9 +322,17 @@ class TmdbClient:
                 with self._guard:
                     self.list_outcomes["kept" if value is not None else "fetched"] += 1
             if value is None:
-                value = self.http.get(path, query).data
+                try:
+                    value = self.http.get(path, query,
+                                          absent=(404,) if self.TITLE_PATH.fullmatch(path) else ()).data
+                except MissingSource:
+                    # The engine skips this title; it is not recorded as a source failure.
+                    self.missing.add(path)
+                    raise
                 if not isinstance(value, dict):
                     self.http.fail("unexpected_payload_shape")
+                if self.TITLE_PATH.fullmatch(path):
+                    self.missing.found(path)
                 if directory is not None:
                     try:
                         atomic_json(directory / key, {
@@ -310,6 +368,7 @@ class TraktClient:
     def __init__(self, http: JsonHttpClient, sleeper: Callable = time.sleep) -> None:
         self.http = http
         self.sleeper = sleeper
+        self.missing = MissingTitles(http)
 
     def _list(self, response: JsonResponse) -> list[dict]:
         if not isinstance(response.data, list) or any(not isinstance(item, dict) for item in response.data):
@@ -384,7 +443,14 @@ class TraktClient:
     def seasons(self, path: str, params: Mapping | None = None) -> list[dict]:
         if not re.fullmatch(r"/shows/[A-Za-z0-9._-]+/seasons", path):
             self.http.fail("unexpected_season_path")
-        return self._list(self.http.get(path, params))
+        try:
+            seasons = self._list(self.http.get(path, params, absent=(404,)))
+        except MissingSource:
+            # The engine hides just this show; a show Trakt removed no longer freezes every row.
+            self.missing.add(path)
+            raise
+        self.missing.found(path)
+        return seasons
 
     def dismissed(self, username: str, slug: str, params: Mapping | None = None) -> list[dict] | None:
         """Items of the user's public "Not Interested" list; None while it is absent or private."""
@@ -486,7 +552,9 @@ class MdbListClient:
             if not value or not re.fullmatch(r"[0-9]+|tt[0-9]+", str(value)):
                 continue
             try:
-                data = self.http.get("/" + provider + "/" + self.MEDIA[kind] + "/" + str(value), missing_ok=True).data
+                # Only 404 means MDBList lacks the title. A bad key or used-up quota (401, 403)
+                # is a failure, so the last known scores are kept instead of caching blanks.
+                data = self.http.get("/" + provider + "/" + self.MEDIA[kind] + "/" + str(value), absent=(404,)).data
             except MissingSource:
                 self._count(self.outcomes, provider + "_missing")
                 continue
@@ -797,6 +865,11 @@ def generate_and_publish(
         histories["rated_movies"], histories["rated_shows"], histories["watched_episode_history"],
         tmdb_fetch, trakt_fetch=trakt_fetch, now=now, **extra,
     )
+    # Deleted titles are judged now that the whole run has been looked up.
+    for fetch in (tmdb_fetch, trakt_fetch):
+        guard = getattr(getattr(fetch, "__self__", fetch), "missing", None)
+        if isinstance(guard, MissingTitles):
+            guard.check()
     # Engines may deliberately catch individual callback failures. A live
     # publication must still retain its last complete good result in that case.
     failures.require_success()
@@ -895,8 +968,10 @@ def main(argv: list[str] | None = None) -> int:
                        "no public list named " + loved_list if loved_list and not args.history_dir
                        else "not used")
         tmdb_lists = dict(tmdb.list_outcomes) if args.tmdb_list_cache else "not kept"
+        gone = {"tmdb": len(tmdb.missing.titles), "trakt": len(trakt.missing.titles)}
         print(json.dumps({"published": True, "counts": counts, "not_interested": not_interested,
-                          "loved": loved_count, "rotten_tomatoes": rotten_tomatoes, "tmdb_lists": tmdb_lists}))
+                          "loved": loved_count, "rotten_tomatoes": rotten_tomatoes, "tmdb_lists": tmdb_lists,
+                          "titles_gone": gone}))
         if in_actions:
             print("::notice title=Trakt Suggested published::series " + str(counts.get("series")) +
                   ", movie " + str(counts.get("movie")) + ", upcoming " + str(counts.get("upcoming")) +
@@ -906,7 +981,9 @@ def main(argv: list[str] | None = None) -> int:
                    + (" (" + ", ".join(rotten_tomatoes["errors"]) + ")" if rotten_tomatoes["errors"] else "")
                    if isinstance(rotten_tomatoes, dict) else rotten_tomatoes) +
                   ", tmdb lists " + (", ".join(k + " " + str(v) for k, v in tmdb_lists.items())
-                                     if isinstance(tmdb_lists, dict) else tmdb_lists))
+                                     if isinstance(tmdb_lists, dict) else tmdb_lists) +
+                  (", titles gone tmdb " + str(gone["tmdb"]) + " trakt " + str(gone["trakt"])
+                   if any(gone.values()) else ""))
         return 0
     except Exception as error:
         # Errors can carry credential-bearing request URLs or private titles.

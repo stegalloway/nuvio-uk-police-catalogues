@@ -49,7 +49,7 @@ class FixtureHTTP:
         self.calls = []
         self.failures = SourceFailures()
 
-    def get(self, path, params=None, missing_ok=False):
+    def get(self, path, params=None, missing_ok=False, absent=()):
         self.calls.append((path, params))
         value = self.responses.pop(0)
         if isinstance(value, Exception):
@@ -269,7 +269,7 @@ class PublicationContracts(unittest.TestCase):
             with self.subTest(path=path), self.assertRaises(SourceError):
                 TraktClient(FixtureHTTP([])).title_lookup(path)
         class Missing(FixtureHTTP):
-            def get(self, path, params=None, missing_ok=False):
+            def get(self, path, params=None, missing_ok=False, absent=()):
                 from trakt_suggested_runtime.publisher import MissingSource
                 self.calls.append((path, missing_ok))
                 raise MissingSource("absent")
@@ -396,7 +396,7 @@ class TraktSourceContracts(unittest.TestCase):
         class RecordingHTTP:
             def __init__(self):
                 self.calls, self.failures = [], SourceFailures()
-            def get(self, path, params=None, missing_ok=False):
+            def get(self, path, params=None, missing_ok=False, absent=()):
                 self.calls.append((path, dict(params or {})))
                 return JsonResponse([], {})
         http = RecordingHTTP()
@@ -597,7 +597,7 @@ class MdbListContracts(unittest.TestCase):
     class FakeHTTP:
         def __init__(self, answers):
             self.answers, self.calls, self.failures = dict(answers), [], SourceFailures()
-        def get(self, path, params=None, missing_ok=False):
+        def get(self, path, params=None, missing_ok=False, absent=()):
             self.calls.append(path)
             answer = self.answers.get(path)
             if answer is None:
@@ -696,6 +696,188 @@ class MdbListContracts(unittest.TestCase):
                 generate_and_publish({key: [] for key in INPUT_FILES}, None, None, Path(directory) / "suggested",
                                      failures=SourceFailures(), generator=generator, rt_lookup=value)
         self.assertEqual(seen, [lookup, "absent"])
+
+
+def refusing(code):
+    def opener(request, **kwargs):
+        raise urllib.error.HTTPError(request.full_url, code, "refused", {}, None)
+    return opener
+
+
+class DeletedTitleContracts(unittest.TestCase):
+    """One title TMDB or Trakt has removed is skipped; real outages still keep the old rows."""
+
+    def test_a_deleted_tmdb_title_does_not_freeze_the_rows(self):
+        from trakt_suggested_engine.test_engine import NOW, fixture_inputs, for_you_fixture_api
+        api = for_you_fixture_api()
+        failures = SourceFailures()
+
+        class Deleted301:
+            def get(self, path, params=None, missing_ok=False, absent=()):
+                if path == "/movie/301" and 404 in absent:
+                    raise MissingSource("absent")
+                return JsonResponse(api(path, params), {})
+
+        tmdb = TmdbClient(Deleted301())
+        with tempfile.TemporaryDirectory() as directory:
+            target = Path(directory) / "suggested"
+            generate_and_publish(dict(zip(INPUT_FILES, fixture_inputs())), tmdb, None, target,
+                                 failures=failures, now=NOW)
+            public = b"".join(bytes_snapshot(target).values())
+        self.assertEqual(tmdb.missing.titles, {"/movie/301"})
+        self.assertNotIn(b'"tt301"', public)
+        self.assertIn(b'"tt300"', public)
+
+    def test_many_deleted_titles_are_treated_as_an_outage(self):
+        failures = SourceFailures()
+        tmdb = TmdbClient(JsonHttpClient("https://api.themoviedb.org/3", {}, "tmdb", failures, opener=refusing(404)))
+        for number in range(10):
+            with self.assertRaises(MissingSource):
+                tmdb("/tv/" + str(number))
+        tmdb.missing.check()
+        with self.assertRaises(MissingSource):
+            tmdb("/tv/10")
+        with self.assertRaises(SourceError):
+            tmdb.missing.check()
+        self.assertEqual(failures.labels(), ["tmdb:too_many_missing_titles"])
+        # With nothing but 404s it gives up long before the end of a real history.
+        with self.assertRaises(SourceError):
+            for number in range(11, 100):
+                try:
+                    tmdb("/tv/" + str(number))
+                except MissingSource:
+                    pass
+        self.assertEqual(len(tmdb.missing.titles), 51)
+
+    def test_a_long_history_with_a_few_dozen_dead_titles_still_refreshes(self):
+        failures = SourceFailures()
+
+        class Mostly(JsonHttpClient):
+            def get(self, path, params=None, missing_ok=False, absent=()):
+                if path.startswith("/movie/9"):
+                    raise MissingSource("absent")
+                return JsonResponse({"id": 1}, {})
+
+        tmdb = TmdbClient(Mostly("https://api.themoviedb.org/3", {}, "tmdb", failures))
+        for number in range(1000, 1500):
+            tmdb(f"/movie/{number}")
+        for number in range(20):
+            with self.assertRaises(MissingSource):
+                tmdb(f"/movie/9{number:02}")
+        tmdb.missing.check()
+        failures.require_success()
+        for number in range(20, 40):
+            with self.assertRaises(MissingSource):
+                tmdb(f"/movie/9{number:02}")
+        with self.assertRaises(SourceError):
+            tmdb.missing.check()
+        self.assertEqual((failures.labels(), len(tmdb.missing.titles)), (["tmdb:too_many_missing_titles"], 40))
+
+    def test_dead_history_entries_read_first_do_not_freeze_a_long_history(self):
+        failures = SourceFailures()
+
+        class Mostly(JsonHttpClient):
+            def get(self, path, params=None, missing_ok=False, absent=()):
+                if path.startswith("/movie/9"):
+                    raise MissingSource("absent")
+                return JsonResponse({"id": 1}, {})
+
+        tmdb = TmdbClient(Mostly("https://api.themoviedb.org/3", {}, "tmdb", failures))
+        for number in range(15):
+            with self.assertRaises(MissingSource):
+                tmdb(f"/movie/9{number:02}")
+        for number in range(1000, 1500):
+            tmdb(f"/movie/{number}")
+        tmdb.missing.check()
+        failures.require_success()
+
+    def test_related_lists_vanishing_while_details_answer_is_an_outage(self):
+        failures = SourceFailures()
+
+        class NoLists(JsonHttpClient):
+            def get(self, path, params=None, missing_ok=False, absent=()):
+                if path.endswith("/recommendations"):
+                    raise MissingSource("absent")
+                return JsonResponse({"id": 1}, {})
+
+        tmdb = TmdbClient(NoLists("https://api.themoviedb.org/3", {}, "tmdb", failures))
+        for number in range(1000, 1400):
+            tmdb(f"/movie/{number}")
+        for number in range(1000, 1011):
+            with self.assertRaises(MissingSource):
+                tmdb(f"/movie/{number}/recommendations")
+        with self.assertRaises(SourceError):
+            tmdb.missing.check()
+
+    def test_a_few_removed_shows_among_many_pass_the_trakt_limit(self):
+        failures = SourceFailures()
+
+        class Shows(JsonHttpClient):
+            def get(self, path, params=None, missing_ok=False, absent=()):
+                if path.startswith("/shows/tt9"):
+                    raise MissingSource("absent")
+                return JsonResponse([], {})
+
+        trakt = TraktClient(Shows("https://api.trakt.tv", {}, "trakt", failures))
+        for number in range(1000, 1500):
+            trakt.seasons(f"/shows/tt{number}/seasons")
+        for number in range(20):
+            with self.assertRaises(MissingSource):
+                trakt.seasons(f"/shows/tt9{number:02}/seasons")
+        trakt.missing.check()
+        failures.require_success()
+
+    def test_too_many_removed_trakt_shows_stop_the_publish(self):
+        failures = SourceFailures()
+        trakt = TraktClient(JsonHttpClient("https://api.trakt.tv", {}, "trakt", failures, opener=refusing(404)))
+
+        def generator(*histories, **extra):
+            for number in range(11):
+                try:
+                    trakt.seasons(f"/shows/tt{number}/seasons")
+                except MissingSource:
+                    pass
+            return generated()
+
+        with tempfile.TemporaryDirectory() as directory:
+            target = Path(directory) / "suggested"
+            with self.assertRaises(SourceError):
+                generate_and_publish({name: [] for name in INPUT_FILES}, None, trakt.seasons, target,
+                                     failures=failures, generator=generator)
+            self.assertFalse(target.exists())
+        self.assertEqual(failures.labels(), ["trakt:too_many_missing_titles"])
+
+    def test_other_errors_and_404s_outside_titles_still_stop_the_refresh(self):
+        for path, code in (("/discover/tv", 404), ("/tv/1", 401), ("/find/tt1", 404)):
+            with self.subTest(path=path, code=code):
+                failures = SourceFailures()
+                tmdb = TmdbClient(JsonHttpClient("https://api.themoviedb.org/3", {}, "tmdb", failures,
+                                                 opener=refusing(code)))
+                with self.assertRaises(SourceError):
+                    tmdb(path)
+                self.assertEqual(failures.labels(), ["tmdb:http_" + str(code)])
+
+    def test_seasons_of_a_show_trakt_removed_are_skipped_but_auth_errors_are_not(self):
+        for code, expected, labels in ((404, MissingSource, []), (401, SourceError, ["trakt:http_401"])):
+            with self.subTest(code=code):
+                failures = SourceFailures()
+                trakt = TraktClient(JsonHttpClient("https://api.trakt.tv", {}, "trakt", failures, opener=refusing(code)))
+                with self.assertRaises(expected):
+                    trakt.seasons("/shows/tt1/seasons")
+                self.assertEqual(failures.labels(), labels)
+
+    def test_a_bad_rotten_tomatoes_key_keeps_old_scores_and_caches_nothing(self):
+        with tempfile.TemporaryDirectory() as directory:
+            path = Path(directory) / "mdblist.json"
+            old = {"series:1": {"at": "2026-01-01T00:00:00Z", "scores": {"tomatometer": 91., "popcornmeter": 80.}}}
+            atomic_json(path, old)
+            for code in (401, 403):
+                failures = SourceFailures()
+                client = MdbListClient(JsonHttpClient("https://api.mdblist.com", {}, "mdblist", failures,
+                                                      opener=refusing(code), sleeper=lambda _: None), path)
+                self.assertEqual(client("series", 1)["tomatometer"], 91.)
+                self.assertIsNone(client("series", 2))
+                self.assertEqual(client.cache, old)
 
 
 if __name__ == "__main__":

@@ -2,8 +2,8 @@
 
 This package retrieves private recommendation inputs and publishes only three final
 Stremio-compatible catalogue rows. Place it next to `trakt_suggested_engine/` at
-the repository root. Copy `trakt-suggested-refresh.yml` to
-`.github/workflows/trakt-suggested-refresh.yml` when deploying.
+the repository root. The deployed workflow is
+`.github/workflows/trakt-suggested-refresh.yml`.
 
 ## Configuration
 
@@ -95,7 +95,7 @@ a missing Tomatometer and IMDb for a missing Popcornmeter; both are 0-100 in
 MDBList.
 - **Free tier:** 1,000 lookups a day, reset at 00:00 UTC. A first refresh needs about 150, for the 90 best candidates of each row; Ste's films add their single-vote and acclaimed candidates (about 70 more). Previews share the allowance: a day of previews used it all on 27 October 2026, so a preview can instead run with no MDBList lookups, from kept answers only.
 - **Cache:** answers, missing ones included, are cached for 7 days. The refresh workflow keeps the cache between runs with `actions/cache` v6 (`.mdblist-cache/answers.json`, never committed), so only new titles need a lookup.
-- **Failures:** they go to MDBList's own failure log, so they never fail a refresh. A title keeps its last known scores, or has none.
+- **Failures:** they go to MDBList's own failure log, so they never fail a refresh. A title keeps its last known scores, or has none. A rejected key or used-up quota (401, 403) counts as a failure, never as "MDBList doesn't know this title".
 - **Run notice:** ends with "rotten tomatoes" and the lookup outcomes: found and missing by provider, cached, stale (a failure answered from the cache), failed, and any errors.
 
 Run from the repository root:
@@ -139,7 +139,12 @@ engine can also request full season/episode release metadata through a read-only
 Trakt callback.
 
 The runtime latches callback source failures even if the recommendation engine
-catches an individual exception. In that case it refuses to publish. It generates
+catches an individual exception. In that case it refuses to publish. One
+exception: a 404 for a single title (TMDB details, recommendations or similar,
+or Trakt seasons) skips that title. These are judged once, after the whole run:
+more than ten gone that are also more than one in twenty of the titles looked up
+there, or more than ten whose related lists vanished while their details still
+answered, counts as an outage and does refuse. The run summary reports them under `titles_gone`. It generates
 every row in a temporary directory and validates them together before promoting
 the directory. Failed local promotion restores the previous directory. GitHub
 publication uses a single commit after generation and validation succeed.

@@ -21,7 +21,8 @@ concurrency:
 jobs:
   watch:
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    # Room for retried reads during a GitHub wobble.
+    timeout-minutes: 10
     steps:
       - name: Check out schedules and watchdog
         uses: actions/checkout@v7

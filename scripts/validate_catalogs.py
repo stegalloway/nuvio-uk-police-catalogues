@@ -39,7 +39,8 @@ for slug,cfg in editor["categories"].items():
         offset=int(path.stem.removeprefix("skip="))
         assert read(path)["metas"]==meta[offset:offset+20],(slug,"Stale page",offset)
     assert len({m["id"] for m in meta})==expected
-    assert len({m["name"].casefold() for m in meta})==expected
+    # Two different shows may share a title; the premiere year tells them apart.
+    assert len({(m["name"].casefold(),m.get("releaseInfo")) for m in meta})==expected
     assert all(m["id"].startswith(("tt","tmdb:")) and m["type"]=="series" and m["poster"].startswith("https://") for m in meta)
     assert all(m["id"] not in total_ids for m in meta),(slug,"cross-category duplicate")
     total_ids.update(m["id"] for m in meta)

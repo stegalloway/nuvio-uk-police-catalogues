@@ -2,14 +2,14 @@
 
 Three hand-audited UK factual crime catalogues, hosted on **GitHub Pages**. No Trakt account, monthly connected-app quota, home PC, or running server is required.
 
-| Nuvio tab | Approved programmes (October 2026) |
+| Nuvio tab | Approved programmes (December 2026) |
 |---|---:|
-| On Duty | 28 |
-| Police Investigations | 33 |
-| True Crime | 27 |
-| **Total** | **88** |
+| On Duty | 33 |
+| Police Investigations | 43 |
+| True Crime | 34 |
+| **Total** | **110** |
 
-The 56-programme launch list was approved on 15 October 2026; five review-queue programmes and the 27-programme True Crime row were approved on 24 October 2026.
+The 56-programme launch list was approved on 15 October 2026; five review-queue programmes and the 27-programme True Crime row were approved on 24 October 2026, and further review picks since. `docs/status.json` shows what is published today, and under `notPublished` every approved programme that is not, with the reason.
 
 True Crime holds UK documentary series about real cases where the police are not the centre of the story. Police-led programmes stay in On Duty or Police Investigations. True Crime has its own minimum of 10 programmes; the police rows keep 25.
 
@@ -31,9 +31,17 @@ GitHub Actions runs `.github/workflows/daily-refresh.yml` every day at **06:23 U
 4. New programmes with clear UK police-documentary metadata are automatically added **only after two different-day sightings**. Less-clear results go to `data/review-queue.json` rather than changing the live lists. UK true-crime series that are not police-led are matched separately for the True Crime row under the same rules.
 5. The workflow validates and commits the refreshed public `docs/` catalogues and `data/` audit to the repository. If an API or validation step fails, the previous published catalogue stays intact.
 
+Failsafes:
+
+- A title TMDB has deleted, or a poster it has lost, is served from `data/published.json` (the last good record) and listed under `usingLastPublished`.
+- Publishing is refused if many titles disappear for any reason other than ageing out, or TMDB newly reports many published titles as deleted. Until `data/published.json` first exists there is nothing to fall back on, so any deleted title or approved title without artwork refuses publishing.
+- A TVmaze scan gives up after five failures in a row or eight minutes; `status.json` records it under `tvmaze`. A scan also counts as incomplete when more than one request in ten fails.
+- A show whose air dates TMDB loses or moves backwards is reported as that, not as aged out, while the dates stay wrong.
+- A same-titled show from another year goes to review (marked `sameTitleAs`) instead of being dropped.
+
 ### Configuration and credentials
 
-The 88 approved TMDB IDs, age exceptions, and exclusions are in `config/editorial.json`. Newly discovered IDs are tracked in `data/discovered.json` and ambiguous suggestions in `data/review-queue.json`.
+The 110 approved TMDB IDs, age exceptions, and exclusions are in `config/editorial.json`. Newly discovered IDs are tracked in `data/discovered.json` and ambiguous suggestions in `data/review-queue.json`.
 
 A private repository **Actions secret** named `TMDB_ACCESS_TOKEN` grants read-only TMDB API access to GitHub Actions. Never add this value to source code, `docs/`, README, or commit history.
 
@@ -50,12 +58,18 @@ hourly at :22; see `trakt_suggested_runtime/README.md`):
 - It reads each refresh workflow's own `cron` lines, so changing a schedule needs no watchdog edit.
 - If a due time has passed by 25 minutes with no successful or running refresh, it dispatches one.
   If that run fails, it retries once.
-- After a second failure for the same due time, or when no refresh has succeeded for longer than the
+- After two failed refreshes in a row, or when no refresh has succeeded for longer than the
   schedule allows (police about 27½ h, hourly Trakt Suggested about 4½ h), it opens **one issue per workflow**,
   titled `Catalogue refresh alert: …`, mentioning the repository owner. That gives a GitHub email
   and app notification. A new problem adds a comment; repeats of the same one stay quiet.
-- The next successful refresh closes the issue automatically.
-- A workflow GitHub disabled for inactivity is re-enabled. One disabled by hand is left alone.
+- The watchdog closes the issue itself once a refresh has succeeded recently with no failure since.
+- It also reads `docs/status.json`. A refresh can succeed while an approved show is missing or served
+  from an old copy, or while the TVmaze scan stays incomplete for two runs. That opens a separate
+  `police catalogue health` issue. Close it yourself to accept the list: it stays closed until the list changes.
+- A reminder about a workflow disabled by hand also stays closed once you close it.
+- A workflow GitHub disabled for inactivity is re-enabled. One disabled by hand is left alone, but
+  is mentioned in an alert if it stays off for more than a day.
+- A GitHub API error on one workflow does not stop the others; reads are retried.
 - It uses only the built-in `GITHUB_TOKEN`; no personal token or secret is required.
 
 If a delayed scheduled run arrives after the watchdog has already re-run that slot, the refresh simply

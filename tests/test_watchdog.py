@@ -1,8 +1,13 @@
 """Check when the watchdog re-runs, retries, alerts and recovers."""
+import contextlib
 import datetime as dt
+import io
+import json
 from pathlib import Path
 import sys
+import tempfile
 import unittest
+from unittest import mock
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
@@ -144,6 +149,107 @@ class DecisionTests(unittest.TestCase):
         self.assertEqual((result.status, result.actions, result.alert), ("disabled by hand", [], None))
 
 
+class RepeatedFailureTests(unittest.TestCase):
+    def test_an_hourly_refresh_failing_across_slots_alerts_and_keeps_trying(self):
+        # Each hour holds one run, so the two-in-one-slot rule never fires for hourly schedules.
+        runs = [run("2026-10-18T15:52:00", conclusion="failure", number=3),
+                run("2026-10-18T15:20:00", conclusion="failure", number=2),
+                run("2026-10-18T14:20:00")]
+        result = decide(at("2026-10-18T16:52"), TRAKT, runs)
+        self.assertEqual((result.status, result.actions), ("missed", ["dispatch"]))
+        self.assertEqual(result.alert[0], "streak:Sun 18 Oct 14:20 UTC")
+        self.assertIn("https://example.test/run/3", result.alert[1])
+
+    def test_one_failure_followed_by_a_success_stays_quiet(self):
+        runs = [run("2026-10-18T15:52:00"), run("2026-10-18T15:20:00", conclusion="failure")]
+        self.assertIsNone(decide(at("2026-10-18T16:52"), TRAKT, runs).alert)
+
+    def test_a_forgotten_manual_disable_is_mentioned_after_a_day_but_never_undone(self):
+        runs = [run("2026-10-17T10:00:00")]
+        result = decide(at("2026-10-19T10:52"), POLICE, runs, "disabled_manually")
+        self.assertEqual(result.actions, [])
+        self.assertEqual(result.alert[0], "disabled:Sat 17 Oct 10:00 UTC")
+        self.assertIsNone(decide(at("2026-10-18T09:52"), TRAKT, [run("2026-10-18T01:00:00")], "disabled_manually").alert)
+
+
+class ResilienceTests(unittest.TestCase):
+    def test_one_workflow_api_error_does_not_stop_the_others(self):
+        dispatched = []
+
+        class Flaky:
+            def __init__(self, *args):
+                pass
+
+            def call(self, method, path, params=None, payload=None):
+                if path == "/issues":
+                    return []
+                if method == "POST":
+                    dispatched.append(path)
+                    return None
+                if path.startswith("/actions/workflows/daily-refresh.yml"):
+                    raise watchdog.urllib.error.HTTPError(path, 502, "Bad Gateway", {}, None)
+                if path.endswith("/runs"):
+                    return {"workflow_runs": []}
+                if path.startswith("/actions/workflows/"):
+                    return {"name": path, "state": "active", "html_url": "https://example.test"}
+                return {"workflow_runs": []} if path == "/actions/runs" else []
+
+        with mock.patch.object(watchdog, "GitHub", Flaky), \
+             mock.patch.object(watchdog, "STATUS", Path("no-such-status.json")), \
+             mock.patch.object(sys, "argv", ["watchdog.py", "--now", "2026-10-18T16:52:00+00:00"]), \
+             mock.patch.dict("os.environ", {"GITHUB_STEP_SUMMARY": ""}), \
+             contextlib.redirect_stdout(io.StringIO()) as output:
+            code = watchdog.run()
+        self.assertEqual(code, 1)
+        self.assertIn("daily-refresh.yml: GitHub API error (HTTP 502)", output.getvalue())
+        self.assertEqual(sorted(dispatched),
+                         ["/actions/workflows/trakt-suggested-refresh-jenny.yml/dispatches",
+                          "/actions/workflows/trakt-suggested-refresh.yml/dispatches"])
+
+    def test_reads_are_retried_and_writes_are_not(self):
+        calls = []
+
+        def failing(request, timeout):
+            calls.append(request.get_method())
+            raise watchdog.urllib.error.HTTPError(request.full_url, 503, "busy", {}, None)
+
+        api = watchdog.GitHub("owner/repo")
+        with mock.patch.object(watchdog.urllib.request, "urlopen", failing), \
+             mock.patch.object(watchdog.time, "sleep"):
+            for method in ("GET", "POST"):
+                with self.assertRaises(watchdog.urllib.error.HTTPError):
+                    api.call(method, "/x")
+        self.assertEqual(calls, ["GET", "GET", "GET", "POST"])
+
+    def test_a_connection_dropped_mid_answer_is_retried(self):
+        class Answer:
+            def __init__(self, broken):
+                self.broken = broken
+
+            def __enter__(self):
+                return self
+
+            def __exit__(self, *args):
+                return False
+
+            def read(self):
+                if self.broken:
+                    raise ConnectionResetError("reset")
+                return b'{"ok": true}'
+
+        answers = [watchdog.http.client.RemoteDisconnected("closed"), Answer(True), Answer(False)]
+
+        def urlopen(request, timeout):
+            answer = answers.pop(0)
+            if isinstance(answer, Exception):
+                raise answer
+            return answer
+
+        with mock.patch.object(watchdog.urllib.request, "urlopen", urlopen), \
+             mock.patch.object(watchdog.time, "sleep"):
+            self.assertEqual(watchdog.GitHub("owner/repo").call("GET", "/x"), {"ok": True})
+
+
 class EvidenceTests(unittest.TestCase):
     def test_reads_successes_from_the_repo_run_list_and_refresh_commits(self):
         def commit(message, date):
@@ -182,10 +288,12 @@ class EvidenceTests(unittest.TestCase):
                          [at("2026-10-22T15:52:13"), at("2026-10-22T15:52:54")])
 
     def test_an_unreachable_source_is_skipped(self):
-        class Down(FakeAPI):
-            def call(self, method, path, params=None, payload=None):
-                raise watchdog.urllib.error.URLError("down")
-        self.assertEqual(other_successes(Down(), "daily-refresh.yml"), [])
+        for error in (watchdog.urllib.error.URLError("down"), TimeoutError("slow"),
+                      ConnectionResetError("reset"), watchdog.http.client.IncompleteRead(b"")):
+            class Down(FakeAPI):
+                def call(self, method, path, params=None, payload=None, error=error):
+                    raise error
+            self.assertEqual(other_successes(Down(), "daily-refresh.yml"), [])
 
 
 class IssueTests(unittest.TestCase):
@@ -210,7 +318,7 @@ class IssueTests(unittest.TestCase):
 
         result.alert = ("failing:2026-10-19T06:23", "Next day also failed.")
         self.assertEqual(sync_issue(api, [issue], WORKFLOW, result, "stegalloway"), "updated alert")
-        self.assertEqual([c[:2] for c in api.calls], [("PATCH", "/issues/5"), ("POST", "/issues/5/comments")])
+        self.assertEqual([c[:2] for c in api.calls], [("POST", "/issues/5/comments"), ("PATCH", "/issues/5")])
 
         api.calls.clear()
         ok = decide(at("2026-10-19T07:52"), POLICE, [run("2026-10-19T06:30:00")])
@@ -229,6 +337,137 @@ class IssueTests(unittest.TestCase):
         missed = decide(at("2026-10-18T08:52"), SIX_HOURLY, [run("2026-10-18T06:13:53")])
         self.assertIsNone(sync_issue(api, [], WORKFLOW, missed, "stegalloway"))
         self.assertEqual(api.calls, [])
+
+
+class AlertLifecycleTests(unittest.TestCase):
+    def open_issue(self, key):
+        return {"number": 9, "title": watchdog.ISSUE_PREFIX + WORKFLOW["name"],
+                "body": f"x\n<!-- watchdog-key: {key} -->\n"}
+
+    def test_an_hourly_alert_closes_when_only_the_watchdogs_own_runs_succeed(self):
+        runs = [run("2026-10-18T15:52:30"), run("2026-10-18T14:52:00", conclusion="failure"),
+                run("2026-10-18T13:52:00", conclusion="failure")]
+        result = decide(at("2026-10-18T16:52"), TRAKT, runs)
+        self.assertEqual((result.status, result.alert, result.healthy), ("missed", None, True))
+        self.assertEqual(sync_issue(FakeAPI(), [self.open_issue("streak:x")], WORKFLOW, result, "o"), "closed alert")
+
+    def test_a_failure_since_the_last_success_keeps_the_alert_open(self):
+        runs = [run("2026-10-18T15:52:00", conclusion="failure"), run("2026-10-18T14:52:00")]
+        api = FakeAPI()
+        result = decide(at("2026-10-18T16:52"), TRAKT, runs)
+        self.assertIsNone(sync_issue(api, [self.open_issue("streak:x")], WORKFLOW, result, "o"))
+        self.assertEqual(api.calls, [])
+
+    def test_a_success_between_failures_resets_the_streak(self):
+        runs = [run("2026-10-18T15:52:00", conclusion="failure"), run("2026-10-18T15:20:00"),
+                run("2026-10-18T14:52:00", conclusion="failure"), run("2026-10-18T14:20:00", conclusion="failure")]
+        self.assertIsNone(decide(at("2026-10-18T16:52"), TRAKT, runs).alert)
+
+    def test_a_disable_reminder_the_owner_closed_stays_closed(self):
+        result = decide(at("2026-10-19T10:52"), POLICE, [run("2026-10-17T10:00:00")], "disabled_manually")
+        closed = self.open_issue(result.alert[0])
+        api = FakeAPI({"/issues": [closed]})
+        self.assertIsNone(sync_issue(api, [], WORKFLOW, result, "o"))
+        self.assertEqual([c[0] for c in api.calls], ["GET"])
+        closed["body"] += "\n\nRecovered: earlier.\n"
+        self.assertEqual(sync_issue(FakeAPI({"/issues": [closed]}), [], WORKFLOW, result, "o"), "opened alert")
+
+    def test_the_disable_key_ignores_other_evidence_and_no_success_at_all_still_alerts(self):
+        runs = [run("2026-10-17T10:00:00")]
+        result = decide(at("2026-10-19T10:52"), POLICE, runs, "disabled_manually", [at("2026-10-17T10:01:00")])
+        self.assertEqual(result.alert[0], "disabled:Sat 17 Oct 10:00 UTC")
+        self.assertEqual(decide(at("2026-10-19T10:52"), POLICE, [], "disabled_manually").alert[0], "disabled:never")
+
+
+class RunTests(unittest.TestCase):
+    """The whole tick against a stand-in GitHub: what actually reaches the owner."""
+
+    def tick(self, fail=(), state=None, runs=None, commits=(), status=None):
+        calls = []
+        recent = [run("2026-10-18T16:30:00")]
+
+        class Hub:
+            def __init__(self, *args):
+                pass
+
+            def call(self, method, path, params=None, payload=None):
+                calls.append((method, path, payload))
+                for request, code in fail:
+                    if request == (method, path):
+                        raise watchdog.urllib.error.HTTPError(path, code, "no", {}, None)
+                if path == "/issues":
+                    return [] if method == "GET" else None
+                if method != "GET":
+                    return None
+                if path == "/actions/runs":
+                    return {"workflow_runs": []}
+                if path == "/commits":
+                    return list(commits)
+                name = path.split("/")[3]
+                if path.endswith("/runs"):
+                    return {"workflow_runs": (runs or {}).get(name, recent)}
+                return {"name": name, "state": (state or {}).get(name, "active"), "html_url": "https://example.test"}
+
+        with tempfile.TemporaryDirectory() as folder:
+            target = Path(folder) / "status.json"
+            if status is not None:
+                target.write_text(json.dumps(status), encoding="utf-8")
+            with mock.patch.object(watchdog, "GitHub", Hub), mock.patch.object(watchdog, "STATUS", target), \
+                 mock.patch.object(sys, "argv", ["watchdog.py", "--now", "2026-10-18T16:52:00+00:00"]), \
+                 mock.patch.dict("os.environ", {"GITHUB_STEP_SUMMARY": ""}), \
+                 contextlib.redirect_stdout(io.StringIO()):
+                code = watchdog.run()
+        posted = [body for method, path, body in calls if (method, path) == ("POST", "/issues")]
+        dispatched = [path for method, path, _ in calls if method == "POST" and path.endswith("/dispatches")]
+        return code, posted, dispatched
+
+    def test_an_overdue_refresh_reaches_the_owner_as_an_issue(self):
+        code, posted, dispatched = self.tick(runs={"daily-refresh.yml": [run("2026-10-16T07:00:00")]})
+        self.assertEqual((code, len(posted), len(dispatched)), (0, 1, 1))
+
+    def test_a_refused_dispatch_raises_an_issue_and_fails_the_tick(self):
+        refused = (("POST", "/actions/workflows/daily-refresh.yml/dispatches"), 403)
+        code, posted, _ = self.tick(fail=[refused], runs={"daily-refresh.yml": [run("2026-10-18T05:00:00")]})
+        self.assertEqual((code, len(posted)), (1, 1))
+        self.assertIn("could not dispatch", posted[0]["body"])
+
+    def test_unreadable_issues_still_request_refreshes_and_post_nothing(self):
+        code, posted, dispatched = self.tick(fail=[(("GET", "/issues"), 502)],
+                                             runs={"daily-refresh.yml": [run("2026-10-16T07:00:00")]})
+        self.assertEqual((code, posted, len(dispatched)), (1, [], 1))
+
+    def test_a_manual_disable_with_a_recent_refresh_commit_stays_quiet(self):
+        commit = {"commit": {"message": "Daily UK police catalogue refresh",
+                             "committer": {"date": "2026-10-18T15:00:00Z"}}}
+        code, posted, _ = self.tick(state={"daily-refresh.yml": "disabled_manually"}, commits=[commit],
+                                    runs={"daily-refresh.yml": [run("2026-10-15T07:00:00")]})
+        self.assertEqual((code, posted), (0, []))
+
+    def test_a_degraded_police_refresh_reaches_the_owner(self):
+        status = {"notPublished": [{"tmdbId": 5, "name": "Lost Show", "approved": True, "reason": "removed from TMDB"}]}
+        code, posted, _ = self.tick(status=status)
+        self.assertEqual((code, [body["title"] for body in posted]), (0, [watchdog.HEALTH_TITLE]))
+
+
+class HealthTests(unittest.TestCase):
+    def test_only_real_problems_count(self):
+        self.assertIsNone(watchdog.police_health({"notPublished": [
+            {"tmdbId": 1, "approved": True, "reason": "aged out of the 5-year / 24-month window"},
+            {"tmdbId": 2, "approved": False, "reason": "removed from TMDB"}], "tvmaze": {"incompleteRuns": 1}}))
+        key, listed = watchdog.police_health({"usingLastPublished": [{"tmdbId": 3, "name": "Old", "why": "poster missing"}],
+                                              "tvmaze": {"incompleteRuns": 2}})
+        self.assertEqual(key, "health:old-3,tvmaze")
+        self.assertIn("Old (TMDB 3)", listed)
+
+    def test_one_health_issue_then_closed_when_the_file_is_clean(self):
+        status = {"usingLastPublished": [{"tmdbId": 3, "name": "Old", "why": "poster missing"}]}
+        api = FakeAPI()
+        self.assertEqual(watchdog.sync_health(api, [], status, "o"), "opened alert")
+        payload = api.calls[-1][2]
+        issue = {"number": 4, "title": payload["title"], "body": payload["body"]}
+        self.assertIsNone(watchdog.sync_health(FakeAPI(), [issue], status, "o"))
+        self.assertIsNone(watchdog.sync_health(FakeAPI({"/issues": [issue]}), [], status, "o"))
+        self.assertEqual(watchdog.sync_health(FakeAPI(), [issue], {}, "o"), "closed alert")
 
 
 if __name__ == "__main__":
