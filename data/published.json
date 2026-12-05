@@ -165,6 +165,34 @@
         }
       }
     },
+    "85224": {
+      "category": "true-crime",
+      "record": {
+        "id": 85224,
+        "name": "Britain's Most Evil Killers",
+        "first_air_date": "2017-03-02",
+        "last_air_date": "2026-04-14",
+        "poster_path": "/2CKBjfdlMJt6rVdpa1PEgX3rT5N.jpg",
+        "backdrop_path": "/lFV2uFLNzcEggL8rr2PpHqioD3P.jpg",
+        "overview": "The smiling parents, the respectable groom, the helpful official... all with evil inside. Britain's Most Evil Killers explores the crimes of Britain's most brutal killers.",
+        "genres": [
+          {
+            "id": 99,
+            "name": "Documentary"
+          },
+          {
+            "id": 80,
+            "name": "Crime"
+          }
+        ],
+        "external_ids": {
+          "imdb_id": "tt7224848"
+        },
+        "last_episode_to_air": {
+          "air_date": "2026-04-14"
+        }
+      }
+    },
     "88749": {
       "category": "on-duty",
       "record": {
@@ -609,6 +637,34 @@
         },
         "last_episode_to_air": {
           "air_date": "2022-03-23"
+        }
+      }
+    },
+    "196562": {
+      "category": "on-duty",
+      "record": {
+        "id": 196562,
+        "name": "This Cop Life",
+        "first_air_date": "2022-03-22",
+        "last_air_date": "2022-11-01",
+        "poster_path": "/k7dCDCI12Fb4urAW4H4JEb9pwgb.jpg",
+        "backdrop_path": "/A2TTEtpgIgvukyQMvkDlBoW4tjl.jpg",
+        "overview": "Follow the next generation of Kent Police officers as they discover life on the beat is tougher than they could ever imagine.",
+        "genres": [
+          {
+            "id": 99,
+            "name": "Documentary"
+          },
+          {
+            "id": 10764,
+            "name": "Reality"
+          }
+        ],
+        "external_ids": {
+          "imdb_id": "tt19393832"
+        },
+        "last_episode_to_air": {
+          "air_date": "2022-11-01"
         }
       }
     },
@@ -1232,6 +1288,30 @@
         },
         "last_episode_to_air": {
           "air_date": "2026-11-11"
+        }
+      }
+    },
+    "243927": {
+      "category": "true-crime",
+      "record": {
+        "id": 243927,
+        "name": "Donal MacIntyre: Killer Evidence",
+        "first_air_date": "2023-05-18",
+        "last_air_date": "2023-07-20",
+        "poster_path": "/zI3bjkKthLu3hycQlCcOUMKMW3H.jpg",
+        "backdrop_path": "/7BTPx7vfeUfRj1P0S1QHNAwyezj.jpg",
+        "overview": "From serial killers to murder in the family and vicious gang killings, Donal MacIntyre investigates ten shocking crimes in the United Kingdom and the United States that are solved using forensics.",
+        "genres": [
+          {
+            "id": 99,
+            "name": "Documentary"
+          }
+        ],
+        "external_ids": {
+          "imdb_id": "tt27675705"
+        },
+        "last_episode_to_air": {
+          "air_date": "2023-07-20"
         }
       }
     },
@@ -2508,6 +2588,30 @@
         },
         "last_episode_to_air": {
           "air_date": "2026-09-28"
+        }
+      }
+    },
+    "312834": {
+      "category": "true-crime",
+      "record": {
+        "id": 312834,
+        "name": "Ross Kemp: Lost Boys, Deadly Men",
+        "first_air_date": "2026-03-02",
+        "last_air_date": "2026-03-30",
+        "poster_path": "/7wNl4bYL2DAYVTr0V9C2WcJ6x3C.jpg",
+        "backdrop_path": "/kTs67dE6NvkkAdeOZ9khBTyrrU5.jpg",
+        "overview": "Ross Kemp investigates the online communities of isolation, anger, and misogyny that are reshaping masculinity. Kemp explores whether Britain’s incels are responsible for the wave of violence against women, or if the roots of the problem lie far deeper and are more widespread than anyone dared think.",
+        "genres": [
+          {
+            "id": 99,
+            "name": "Documentary"
+          }
+        ],
+        "external_ids": {
+          "imdb_id": null
+        },
+        "last_episode_to_air": {
+          "air_date": "2026-03-30"
         }
       }
     },

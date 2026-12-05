@@ -1,6 +1,47 @@
 {
   "metas": [
     {
+      "id": "tt34319348",
+      "type": "series",
+      "name": "The Child Snatcher: Manhunt",
+      "poster": "https://image.tmdb.org/t/p/w500/wnAp48Fhibw2oWL0YKQyoVwwB6x.jpg",
+      "posterShape": "poster",
+      "description": "First-hand testimonies tell the story of one of the UK's largest murder investigations. Left in the killer's wake are devastated families and a huge police inquiry piecing together the disturbing puzzle of an unknown serial killer.",
+      "releaseInfo": "2023",
+      "genres": [
+        "Documentary",
+        "Crime"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/a5Agsh7HrvXUVHmPsucYzjBpIHN.jpg"
+    },
+    {
+      "id": "tt27675705",
+      "type": "series",
+      "name": "Donal MacIntyre: Killer Evidence",
+      "poster": "https://image.tmdb.org/t/p/w500/zI3bjkKthLu3hycQlCcOUMKMW3H.jpg",
+      "posterShape": "poster",
+      "description": "From serial killers to murder in the family and vicious gang killings, Donal MacIntyre investigates ten shocking crimes in the United Kingdom and the United States that are solved using forensics.",
+      "releaseInfo": "2023",
+      "genres": [
+        "Documentary"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/7BTPx7vfeUfRj1P0S1QHNAwyezj.jpg"
+    },
+    {
+      "id": "tt26676711",
+      "type": "series",
+      "name": "Inside the Heist",
+      "poster": "https://image.tmdb.org/t/p/w500/5cssHc2rO98ayQG4SjvoLjw7HA9.jpg",
+      "posterShape": "poster",
+      "description": "The stories behind the most daring and audacious robberies in the world. Explore the planning, the personalities and the ingenuity involved in walking away with untold riches. These are the boldest robberies carried out by the criminal elite.",
+      "releaseInfo": "2022",
+      "genres": [
+        "Documentary",
+        "Crime"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/u6Sz4fsawtXCnzyW9YUSxFPlwUY.jpg"
+    },
+    {
       "id": "tt23858830",
       "type": "series",
       "name": "Police, Camera, Murder",

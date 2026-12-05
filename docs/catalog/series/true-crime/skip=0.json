@@ -55,6 +55,20 @@
       "background": "https://image.tmdb.org/t/p/w1280/dkutzGyV58DIPfSSdOudMMCmSSp.jpg"
     },
     {
+      "id": "tt7224848",
+      "type": "series",
+      "name": "Britain's Most Evil Killers",
+      "poster": "https://image.tmdb.org/t/p/w500/2CKBjfdlMJt6rVdpa1PEgX3rT5N.jpg",
+      "posterShape": "poster",
+      "description": "The smiling parents, the respectable groom, the helpful official... all with evil inside. Britain's Most Evil Killers explores the crimes of Britain's most brutal killers.",
+      "releaseInfo": "2017",
+      "genres": [
+        "Documentary",
+        "Crime"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/lFV2uFLNzcEggL8rr2PpHqioD3P.jpg"
+    },
+    {
       "id": "tt44111393",
       "type": "series",
       "name": "Britain's Murder Map with Vicky McClure and Jonny Owen",
@@ -66,6 +80,19 @@
         "Documentary"
       ],
       "background": "https://image.tmdb.org/t/p/w1280/lVIdAKXFG0krW3SWDZ5r5pJl9sl.jpg"
+    },
+    {
+      "id": "tmdb:312834",
+      "type": "series",
+      "name": "Ross Kemp: Lost Boys, Deadly Men",
+      "poster": "https://image.tmdb.org/t/p/w500/7wNl4bYL2DAYVTr0V9C2WcJ6x3C.jpg",
+      "posterShape": "poster",
+      "description": "Ross Kemp investigates the online communities of isolation, anger, and misogyny that are reshaping masculinity. Kemp explores whether Britain’s incels are responsible for the wave of violence against women, or if the roots of the problem lie far deeper and are more widespread than anyone dared think.",
+      "releaseInfo": "2026",
+      "genres": [
+        "Documentary"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/kTs67dE6NvkkAdeOZ9khBTyrrU5.jpg"
     },
     {
       "id": "tt35544092",
@@ -243,34 +270,6 @@
         "Crime"
       ],
       "background": "https://image.tmdb.org/t/p/w1280/1HId22bNi2lranz1gkFGm7W14ml.jpg"
-    },
-    {
-      "id": "tt32598408",
-      "type": "series",
-      "name": "The Fall: Skydive Murder Plot",
-      "poster": "https://image.tmdb.org/t/p/w500/7N9hGrDMo8MKD0CRYTeyKbJwjAj.jpg",
-      "posterShape": "poster",
-      "description": "An in-depth look at Victoria Cilliers' apparent skydiving 'accident' during which both her main and reserve parachutes failed, sending her hurtling straight to the ground. The incident set in motion an investigation by a pair of dogged detectives, DC Maddy Hennah and DI Paul Franklin, who spent two years pulling at the threads of Emile's life - revealing affairs, debts, sex clubs, escorts and murderous intent.",
-      "releaseInfo": "2024",
-      "genres": [
-        "Documentary",
-        "Crime"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/gymeluq6IXRcrZnyYOSjkMy8UcC.jpg"
-    },
-    {
-      "id": "tt32580243",
-      "type": "series",
-      "name": "Confessions of a Teenage Fraudster",
-      "poster": "https://image.tmdb.org/t/p/w500/3MSsvYITTkKKBN2bRHUqDhiXdRZ.jpg",
-      "posterShape": "poster",
-      "description": "From a Glasgow call centre, 16-year-old Elliot Castro began scamming innocent people. But the luxury lifestyle it funded spiralled into darkness, danger - and eventually prison.",
-      "releaseInfo": "2024",
-      "genres": [
-        "Documentary",
-        "Crime"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/pSb0lWe5XdhXSs73qnQKDVrG4Jp.jpg"
     }
   ]
 }
