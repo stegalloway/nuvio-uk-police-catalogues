@@ -87,19 +87,20 @@
       "imdb_id": "tt27954448"
     },
     {
-      "id": "tt5675620",
+      "id": "tt5743796",
       "type": "series",
-      "name": "Marvel's The Punisher",
-      "poster": "https://image.tmdb.org/t/p/w500/tM6xqRKXoloH9UchaJEyyRE9O1w.jpg",
+      "name": "Warrior",
+      "poster": "https://image.tmdb.org/t/p/w500/hR9qPFMI6BoR63XK6BBX5Ueghan.jpg",
       "posterShape": "poster",
-      "description": "A former Marine out to punish the criminals responsible for his family's murder finds himself ensnared in a military conspiracy.",
+      "description": "A gritty, action-packed crime drama set during the brutal Tong Wars of San Francisco’s Chinatown in the second half of the 19th century. The series follows Ah Sahm, a martial arts prodigy who immigrates from China to San Francisco under mysterious circumstances, and becomes a hatchet man for one of Chinatown’s most powerful tongs.",
       "genres": [
-        "Action & Adventure",
         "Crime",
-        "Drama"
+        "Drama",
+        "Action & Adventure",
+        "Western"
       ],
-      "releaseInfo": "2017",
-      "imdb_id": "tt5675620"
+      "releaseInfo": "2019",
+      "imdb_id": "tt5743796"
     },
     {
       "id": "tt8014982",
@@ -116,20 +117,19 @@
       "imdb_id": "tt8014982"
     },
     {
-      "id": "tt5743796",
+      "id": "tt5675620",
       "type": "series",
-      "name": "Warrior",
-      "poster": "https://image.tmdb.org/t/p/w500/hR9qPFMI6BoR63XK6BBX5Ueghan.jpg",
+      "name": "Marvel's The Punisher",
+      "poster": "https://image.tmdb.org/t/p/w500/tM6xqRKXoloH9UchaJEyyRE9O1w.jpg",
       "posterShape": "poster",
-      "description": "A gritty, action-packed crime drama set during the brutal Tong Wars of San Francisco’s Chinatown in the second half of the 19th century. The series follows Ah Sahm, a martial arts prodigy who immigrates from China to San Francisco under mysterious circumstances, and becomes a hatchet man for one of Chinatown’s most powerful tongs.",
+      "description": "A former Marine out to punish the criminals responsible for his family's murder finds himself ensnared in a military conspiracy.",
       "genres": [
-        "Crime",
-        "Drama",
         "Action & Adventure",
-        "Western"
+        "Crime",
+        "Drama"
       ],
-      "releaseInfo": "2019",
-      "imdb_id": "tt5743796"
+      "releaseInfo": "2017",
+      "imdb_id": "tt5675620"
     },
     {
       "id": "tt33043892",
@@ -163,21 +163,6 @@
       "imdb_id": "tt5164196"
     },
     {
-      "id": "tt1637727",
-      "type": "series",
-      "name": "The Killing",
-      "poster": "https://image.tmdb.org/t/p/w500/3yiwAUNGn1rsPSVmFgVwPVJFtYf.jpg",
-      "posterShape": "poster",
-      "description": "The Killing is an American crime drama television series based upon the Danish television series Forbrydelsen. Set in Seattle, Washington, the series follows the various murder investigations by homicide detectives Sarah Linden and Stephen Holder.",
-      "genres": [
-        "Drama",
-        "Crime",
-        "Mystery"
-      ],
-      "releaseInfo": "2011",
-      "imdb_id": "tt1637727"
-    },
-    {
       "id": "tt6794990",
       "type": "series",
       "name": "Absentia",
@@ -191,6 +176,21 @@
       ],
       "releaseInfo": "2017",
       "imdb_id": "tt6794990"
+    },
+    {
+      "id": "tt1637727",
+      "type": "series",
+      "name": "The Killing",
+      "poster": "https://image.tmdb.org/t/p/w500/3yiwAUNGn1rsPSVmFgVwPVJFtYf.jpg",
+      "posterShape": "poster",
+      "description": "The Killing is an American crime drama television series based upon the Danish television series Forbrydelsen. Set in Seattle, Washington, the series follows the various murder investigations by homicide detectives Sarah Linden and Stephen Holder.",
+      "genres": [
+        "Drama",
+        "Crime",
+        "Mystery"
+      ],
+      "releaseInfo": "2011",
+      "imdb_id": "tt1637727"
     },
     {
       "id": "tt10327354",
@@ -222,6 +222,20 @@
       "imdb_id": "tt2433738"
     },
     {
+      "id": "tt6964748",
+      "type": "series",
+      "name": "Alex Rider",
+      "poster": "https://image.tmdb.org/t/p/w500/7VkzkvA0XckUClWrlkt4fnmTrkL.jpg",
+      "posterShape": "poster",
+      "description": "Alex Rider is an ordinary teenager enlisted to work on behalf of MI6, where he uses skills he didn't know he had to become an extraordinary spy.",
+      "genres": [
+        "Drama",
+        "Action & Adventure"
+      ],
+      "releaseInfo": "2020",
+      "imdb_id": "tt6964748"
+    },
+    {
       "id": "tt7335184",
       "type": "series",
       "name": "You",
@@ -235,20 +249,6 @@
       ],
       "releaseInfo": "2018",
       "imdb_id": "tt7335184"
-    },
-    {
-      "id": "tt6964748",
-      "type": "series",
-      "name": "Alex Rider",
-      "poster": "https://image.tmdb.org/t/p/w500/7VkzkvA0XckUClWrlkt4fnmTrkL.jpg",
-      "posterShape": "poster",
-      "description": "Alex Rider is an ordinary teenager enlisted to work on behalf of MI6, where he uses skills he didn't know he had to become an extraordinary spy.",
-      "genres": [
-        "Drama",
-        "Action & Adventure"
-      ],
-      "releaseInfo": "2020",
-      "imdb_id": "tt6964748"
     },
     {
       "id": "tt3647998",
@@ -278,19 +278,19 @@
       "imdb_id": "tt0118437"
     },
     {
-      "id": "tt5722298",
+      "id": "tt0773262",
       "type": "series",
-      "name": "Private Eyes",
-      "poster": "https://image.tmdb.org/t/p/w500/yPt9IuY2D8g6Lpwh8O8wCDixzt9.jpg",
+      "name": "Dexter",
+      "poster": "https://image.tmdb.org/t/p/w500/i8ORB1biusVy703lGxUi5Rle6zA.jpg",
       "posterShape": "poster",
-      "description": "Ex-pro hockey player Matt Shade irrevocably changes his life when he teams up with fierce P.I. Angie Everett to form an unlikely investigative powerhouse.",
+      "description": "Dexter Morgan, a blood spatter pattern analyst for the Miami Metro Police also leads a secret life as a serial killer, hunting down criminals who have slipped through the cracks of justice.",
       "genres": [
         "Crime",
         "Drama",
-        "Comedy"
+        "Mystery"
       ],
-      "releaseInfo": "2016",
-      "imdb_id": "tt5722298"
+      "releaseInfo": "2006",
+      "imdb_id": "tt0773262"
     }
   ]
 }
