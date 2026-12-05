@@ -132,21 +132,6 @@
       "imdb_id": "tt1285016"
     },
     {
-      "id": "tt5052474",
-      "type": "movie",
-      "name": "Sicario: Day of the Soldado",
-      "poster": "https://image.tmdb.org/t/p/w500/OdD7A0LgLXPjqzmfcEl9sTYVPo.jpg",
-      "posterShape": "poster",
-      "description": "Agent Matt Graver teams up with operative Alejandro Gillick to prevent Mexican drug cartels from smuggling terrorists across the United States border.",
-      "genres": [
-        "Action",
-        "Crime",
-        "Thriller"
-      ],
-      "releaseInfo": "2018",
-      "imdb_id": "tt5052474"
-    },
-    {
       "id": "tt12593682",
       "type": "movie",
       "name": "Bullet Train",
@@ -293,6 +278,21 @@
       ],
       "releaseInfo": "2010",
       "imdb_id": "tt1130884"
+    },
+    {
+      "id": "tt7349662",
+      "type": "movie",
+      "name": "BlacKkKlansman",
+      "poster": "https://image.tmdb.org/t/p/w500/8jxqAvSDoneSKRczaK8v9X5gqBp.jpg",
+      "posterShape": "poster",
+      "description": "Colorado Springs, late 1970s. Ron Stallworth, an African American police officer, and Flip Zimmerman, his Jewish colleague, run an undercover operation to infiltrate the Ku Klux Klan.",
+      "genres": [
+        "Crime",
+        "Drama",
+        "History"
+      ],
+      "releaseInfo": "2018",
+      "imdb_id": "tt7349662"
     }
   ]
 }
