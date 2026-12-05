@@ -1,5 +1,5 @@
 {
-  "updatedAtUtc": "2026-12-05T06:55:18+00:00",
+  "updatedAtUtc": "2026-12-05T08:20:31+00:00",
   "counts": {
     "on-duty": 33,
     "police-investigations": 42,
@@ -17,5 +17,32 @@
   "firstAirCutoff": "2021-12-05",
   "oldSeriesLastAirCutoff": "2024-12-05",
   "discoveryPolicy": "New high-confidence UK police documentaries need two daily observations; ambiguous matches require review.",
+  "notPublished": [
+    {
+      "tmdbId": 205475,
+      "name": "When Missing Turns to Murder",
+      "category": "police-investigations",
+      "approved": true,
+      "reason": "aged out of the 5-year / 24-month window",
+      "lastAired": "2024-11-16"
+    },
+    {
+      "tmdbId": 138845,
+      "name": "Social Media Murders",
+      "category": "true-crime",
+      "approved": true,
+      "reason": "aged out of the 5-year / 24-month window",
+      "lastAired": "2024-07-04"
+    }
+  ],
+  "usingLastPublished": [],
+  "tvmaze": {
+    "complete": true,
+    "failedRequests": 0,
+    "shows": 22,
+    "incompleteRuns": 0
+  },
+  "tvmazeLookupErrors": 0,
+  "candidatesGone": 0,
   "source": "TMDB"
 }
