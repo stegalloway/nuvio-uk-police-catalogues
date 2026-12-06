@@ -101,6 +101,21 @@
       "imdb_id": "tt8014982"
     },
     {
+      "id": "tt5675620",
+      "type": "series",
+      "name": "Marvel's The Punisher",
+      "poster": "https://image.tmdb.org/t/p/w500/tM6xqRKXoloH9UchaJEyyRE9O1w.jpg",
+      "posterShape": "poster",
+      "description": "A former Marine out to punish the criminals responsible for his family's murder finds himself ensnared in a military conspiracy.",
+      "genres": [
+        "Action & Adventure",
+        "Crime",
+        "Drama"
+      ],
+      "releaseInfo": "2017",
+      "imdb_id": "tt5675620"
+    },
+    {
       "id": "tt5743796",
       "type": "series",
       "name": "Warrior",
@@ -115,21 +130,6 @@
       ],
       "releaseInfo": "2019",
       "imdb_id": "tt5743796"
-    },
-    {
-      "id": "tt5675620",
-      "type": "series",
-      "name": "Marvel's The Punisher",
-      "poster": "https://image.tmdb.org/t/p/w500/tM6xqRKXoloH9UchaJEyyRE9O1w.jpg",
-      "posterShape": "poster",
-      "description": "A former Marine out to punish the criminals responsible for his family's murder finds himself ensnared in a military conspiracy.",
-      "genres": [
-        "Action & Adventure",
-        "Crime",
-        "Drama"
-      ],
-      "releaseInfo": "2017",
-      "imdb_id": "tt5675620"
     },
     {
       "id": "tt33043892",
@@ -163,21 +163,6 @@
       "imdb_id": "tt5164196"
     },
     {
-      "id": "tt6794990",
-      "type": "series",
-      "name": "Absentia",
-      "poster": "https://image.tmdb.org/t/p/w500/t3yVaAlmCLBwbqTrKGcWHwuCmkh.jpg",
-      "posterShape": "poster",
-      "description": "A missing FBI agent reappears six years after being declared dead.",
-      "genres": [
-        "Crime",
-        "Drama",
-        "Mystery"
-      ],
-      "releaseInfo": "2017",
-      "imdb_id": "tt6794990"
-    },
-    {
       "id": "tt1637727",
       "type": "series",
       "name": "The Killing",
@@ -191,6 +176,21 @@
       ],
       "releaseInfo": "2011",
       "imdb_id": "tt1637727"
+    },
+    {
+      "id": "tt6794990",
+      "type": "series",
+      "name": "Absentia",
+      "poster": "https://image.tmdb.org/t/p/w500/t3yVaAlmCLBwbqTrKGcWHwuCmkh.jpg",
+      "posterShape": "poster",
+      "description": "A missing FBI agent reappears six years after being declared dead.",
+      "genres": [
+        "Crime",
+        "Drama",
+        "Mystery"
+      ],
+      "releaseInfo": "2017",
+      "imdb_id": "tt6794990"
     },
     {
       "id": "tt10327354",
@@ -220,20 +220,6 @@
       ],
       "releaseInfo": "2013",
       "imdb_id": "tt2433738"
-    },
-    {
-      "id": "tt6964748",
-      "type": "series",
-      "name": "Alex Rider",
-      "poster": "https://image.tmdb.org/t/p/w500/7VkzkvA0XckUClWrlkt4fnmTrkL.jpg",
-      "posterShape": "poster",
-      "description": "Alex Rider is an ordinary teenager enlisted to work on behalf of MI6, where he uses skills he didn't know he had to become an extraordinary spy.",
-      "genres": [
-        "Drama",
-        "Action & Adventure"
-      ],
-      "releaseInfo": "2020",
-      "imdb_id": "tt6964748"
     },
     {
       "id": "tt7335184",
@@ -278,19 +264,34 @@
       "imdb_id": "tt0118437"
     },
     {
-      "id": "tt0773262",
+      "id": "tt5722298",
       "type": "series",
-      "name": "Dexter",
-      "poster": "https://image.tmdb.org/t/p/w500/i8ORB1biusVy703lGxUi5Rle6zA.jpg",
+      "name": "Private Eyes",
+      "poster": "https://image.tmdb.org/t/p/w500/yPt9IuY2D8g6Lpwh8O8wCDixzt9.jpg",
       "posterShape": "poster",
-      "description": "Dexter Morgan, a blood spatter pattern analyst for the Miami Metro Police also leads a secret life as a serial killer, hunting down criminals who have slipped through the cracks of justice.",
+      "description": "Ex-pro hockey player Matt Shade irrevocably changes his life when he teams up with fierce P.I. Angie Everett to form an unlikely investigative powerhouse.",
       "genres": [
         "Crime",
         "Drama",
+        "Comedy"
+      ],
+      "releaseInfo": "2016",
+      "imdb_id": "tt5722298"
+    },
+    {
+      "id": "tt2188671",
+      "type": "series",
+      "name": "Bates Motel",
+      "poster": "https://image.tmdb.org/t/p/w500/xXKcfZE7ulYxgjjYv51s0zDG69s.jpg",
+      "posterShape": "poster",
+      "description": "A \"contemporary prequel\" to the 1960 film Psycho, depicting the life of Norman Bates and his mother Norma prior to the events portrayed in Hitchcock's film, albeit in a different fictional town and in a modern setting. The series begins after the death of Norma's husband, when she purchases a motel located in a coastal Oregon town so she and Norman can start a new life.",
+      "genres": [
+        "Drama",
+        "Crime",
         "Mystery"
       ],
-      "releaseInfo": "2006",
-      "imdb_id": "tt0773262"
+      "releaseInfo": "2013",
+      "imdb_id": "tt2188671"
     }
   ]
 }

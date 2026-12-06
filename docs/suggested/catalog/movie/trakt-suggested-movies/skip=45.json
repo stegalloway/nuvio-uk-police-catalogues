@@ -1,18 +1,19 @@
 {
   "metas": [
     {
-      "id": "tt11995650",
+      "id": "tt8579674",
       "type": "movie",
-      "name": "I Play Rocky",
-      "poster": "https://image.tmdb.org/t/p/w500/sPID7NqwpNdSAEMhazCvidxxeNo.jpg",
+      "name": "1917",
+      "poster": "https://image.tmdb.org/t/p/w500/iZf0KyrE25z1sage4SYFLCCrMi9.jpg",
       "posterShape": "poster",
-      "description": "The electrifying true story about an unknown actor with an unshakable belief that he wasn't just meant to write Rocky—he was meant to be Rocky Balboa. Told \"no\" at every turn, Sylvester Stallone bets everything on himself, holding the line on playing the lead against seemingly impossible odds.",
+      "description": "At the height of the First World War, two young British soldiers must cross enemy territory and deliver a message that will stop a deadly attack on hundreds of soldiers.",
       "genres": [
+        "War",
         "Drama",
         "History"
       ],
-      "releaseInfo": "2026",
-      "imdb_id": "tt11995650"
+      "releaseInfo": "2019",
+      "imdb_id": "tt8579674"
     },
     {
       "id": "tt15574124",
@@ -27,21 +28,6 @@
       ],
       "releaseInfo": "2026",
       "imdb_id": "tt15574124"
-    },
-    {
-      "id": "tt8579674",
-      "type": "movie",
-      "name": "1917",
-      "poster": "https://image.tmdb.org/t/p/w500/iZf0KyrE25z1sage4SYFLCCrMi9.jpg",
-      "posterShape": "poster",
-      "description": "At the height of the First World War, two young British soldiers must cross enemy territory and deliver a message that will stop a deadly attack on hundreds of soldiers.",
-      "genres": [
-        "War",
-        "Drama",
-        "History"
-      ],
-      "releaseInfo": "2019",
-      "imdb_id": "tt8579674"
     },
     {
       "id": "tt29028515",
