@@ -191,9 +191,21 @@ def review_details(tv):
 def title_key(name):
     return re.sub(r"[^a-z0-9]","",(name or "").casefold())
 
+# Verified IMDb ids TMDB does not list yet. Most stream add-ons only accept IMDb
+# ids. TMDB's own value wins as soon as it has one.
+IMDB_FALLBACK={
+    304549:"tt38818109",  # Inside the Arrest
+    211398:"tt23888696",  # Fresh Cops
+    237903:"tt29703961",  # Police 999: Clear & Present Danger
+    88749:"tt10348734",   # Police Code Zero: Officer Under Attack
+    245753:"tt31850389",  # Secrets of a Murder Detective
+    306658:"tt39404128",  # The Man in the Mask: An Orkney Murder
+    255054:"tt32499226",  # Cold Case Investigators: Solving Britain's Sex Crimes
+}
+
 def to_meta(tv):
     number=int(tv["id"])
-    x=(tv.get("external_ids") or {}).get("imdb_id") or ""
+    x=(tv.get("external_ids") or {}).get("imdb_id") or IMDB_FALLBACK.get(number,"")
     stream_id=x if re.fullmatch(r"tt\d+",x) else f"tmdb:{number}"
     artwork=tv.get("poster_path")
     if not artwork and x:
