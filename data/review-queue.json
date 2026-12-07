@@ -1,6 +1,25 @@
 {
   "schema": 1,
-  "candidates": [],
+  "candidates": [
+    {
+      "tmdbId": 342485,
+      "name": "Murder Case Fire in the Suburbs",
+      "category": "true-crime",
+      "score": 1,
+      "firstAir": "2026-11-16",
+      "lastAir": "2026-11-23",
+      "firstSeen": "2026-12-07",
+      "lastSeen": "2026-12-07",
+      "observations": 1,
+      "status": "pending",
+      "eligibleForAuto": false,
+      "needsArtwork": true,
+      "network": "",
+      "episodes": 2,
+      "seasons": 1,
+      "overview": "The two-part documentary series Murder Case: Fire in the Suburbs examines the tragic New Year's Day 2017 murder of 23-year-old Cameron Logan in Milngavie, an affluent suburb near Glasgow, Scotland"
+    }
+  ],
   "notOnTmdb": [
     {
       "tvmazeId": 95589,
