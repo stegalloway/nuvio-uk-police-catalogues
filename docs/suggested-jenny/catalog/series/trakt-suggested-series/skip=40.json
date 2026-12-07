@@ -183,20 +183,6 @@
       "imdb_id": "tt33480540"
     },
     {
-      "id": "tt36786185",
-      "type": "series",
-      "name": "The Altruists",
-      "poster": "https://image.tmdb.org/t/p/w500/hiX70sXdvEPVE11QqmLuaX16gdh.jpg",
-      "posterShape": "poster",
-      "description": "The story of Sam Bankman-Fried and Caroline Ellison, two hyper-smart, ambitious young idealists who tried to remake the global financial system in the blink of an eye - before they were accused of stealing $8 billion and became Gen Z's own Bonnie & Clyde.",
-      "genres": [
-        "Crime",
-        "Drama"
-      ],
-      "releaseInfo": "2026",
-      "imdb_id": "tt36786185"
-    },
-    {
       "id": "tt35590630",
       "type": "series",
       "name": "American Murder: Gabby Petito",
@@ -223,6 +209,20 @@
       ],
       "releaseInfo": "2025",
       "imdb_id": "tt35629774"
+    },
+    {
+      "id": "tt36786185",
+      "type": "series",
+      "name": "The Altruists",
+      "poster": "https://image.tmdb.org/t/p/w500/hiX70sXdvEPVE11QqmLuaX16gdh.jpg",
+      "posterShape": "poster",
+      "description": "The story of Sam Bankman-Fried and Caroline Ellison, two hyper-smart, ambitious young idealists who tried to remake the global financial system in the blink of an eye - before they were accused of stealing $8 billion and became Gen Z's own Bonnie & Clyde.",
+      "genres": [
+        "Crime",
+        "Drama"
+      ],
+      "releaseInfo": "2026",
+      "imdb_id": "tt36786185"
     },
     {
       "id": "tt20782578",
