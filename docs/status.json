@@ -1,5 +1,5 @@
 {
-  "updatedAtUtc": "2026-12-07T08:40:19+00:00",
+  "updatedAtUtc": "2026-12-07T09:10:48+00:00",
   "counts": {
     "on-duty": 34,
     "police-investigations": 42,
@@ -16,7 +16,7 @@
   "screenedCandidates": 296,
   "firstAirCutoff": "2021-12-07",
   "oldSeriesLastAirCutoff": "2024-12-07",
-  "discoveryPolicy": "New high-confidence UK police documentaries need two daily observations; ambiguous matches require review.",
+  "discoveryPolicy": "Every new programme waits in the review queue for approval; nothing is added automatically.",
   "notPublished": [
     {
       "tmdbId": 205475,
