@@ -131,21 +131,6 @@
       "imdb_id": "tt1285016"
     },
     {
-      "id": "tt5052474",
-      "type": "movie",
-      "name": "Sicario: Day of the Soldado",
-      "poster": "https://image.tmdb.org/t/p/w500/OdD7A0LgLXPjqzmfcEl9sTYVPo.jpg",
-      "posterShape": "poster",
-      "description": "Agent Matt Graver teams up with operative Alejandro Gillick to prevent Mexican drug cartels from smuggling terrorists across the United States border.",
-      "genres": [
-        "Action",
-        "Crime",
-        "Thriller"
-      ],
-      "releaseInfo": "2018",
-      "imdb_id": "tt5052474"
-    },
-    {
       "id": "tt12593682",
       "type": "movie",
       "name": "Bullet Train",
@@ -159,6 +144,21 @@
       ],
       "releaseInfo": "2022",
       "imdb_id": "tt12593682"
+    },
+    {
+      "id": "tt5052474",
+      "type": "movie",
+      "name": "Sicario: Day of the Soldado",
+      "poster": "https://image.tmdb.org/t/p/w500/OdD7A0LgLXPjqzmfcEl9sTYVPo.jpg",
+      "posterShape": "poster",
+      "description": "Agent Matt Graver teams up with operative Alejandro Gillick to prevent Mexican drug cartels from smuggling terrorists across the United States border.",
+      "genres": [
+        "Action",
+        "Crime",
+        "Thriller"
+      ],
+      "releaseInfo": "2018",
+      "imdb_id": "tt5052474"
     },
     {
       "id": "tt1392214",
