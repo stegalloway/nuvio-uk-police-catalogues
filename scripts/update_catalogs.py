@@ -185,6 +185,7 @@ def review_details(tv):
     overview=" ".join((tv.get("overview") or "").split())
     if len(overview)>240:overview=overview[:240].rsplit(" ",1)[0]+"…"
     return {"network":", ".join(x.get("name") or "" for x in tv.get("networks") or []),
+            "imdbId":(tv.get("external_ids") or {}).get("imdb_id") or None,
             "episodes":tv.get("number_of_episodes"),"seasons":tv.get("number_of_seasons"),
             "overview":overview}
 
@@ -321,7 +322,7 @@ def tmdb_for_tvmaze(tmdb, show):
     return None
 
 def discover(tmdb, editorial, previous, seeded, already, seen_ids=frozenset(), tvmaze=None, report=None):
-    """Scan recent and historic UK TV documentary premieres. Double-confirm auto additions.
+    """Scan recent and historic UK TV documentary premieres. Every find goes to the review queue.
 
     `report` receives {"tvmazeLookupErrors", "candidatesGone"} for status.json."""
     past=years_ago(editorial["firstAiredWithinYears"])
@@ -444,13 +445,8 @@ def discover(tmdb, editorial, previous, seeded, already, seen_ids=frozenset(), t
             continue
         first_seen=old.get("firstSeen") or TODAY.isoformat()
         observed=max(0,int(old.get("observations",0)))+1
-        double_checked=(date_or_none(first_seen) or TODAY)<TODAY and observed>=2
         poster_ok=bool(show.get("poster_path") or (show.get("external_ids") or {}).get("imdb_id"))
-        auto=signals["autoEligible"] and double_checked and poster_ok and not twins
-        if auto:
-            new[signals["category"]].append(id)
-            remember(show)
-            continue
+        # Nothing is added without Ste's yes (7 December 2026): even a clear match waits in the queue.
         review.append({"tmdbId":id,"name":show.get("name"),"category":signals["category"],
                        "score":signals["score"],"firstAir":show.get("first_air_date"),
                        "lastAir":(air_date(show) or TODAY).isoformat(),"firstSeen":first_seen,
@@ -614,7 +610,7 @@ def render_outputs(tmdb, editorial, discovered, fresh, review, scan_pages, scan_
         "newlyAutoAdded":fresh,"reviewCandidates":len(review["candidates"]),
         "scanPages":scan_pages,"screenedCandidates":scan_candidates,
         "firstAirCutoff":years_ago(5).isoformat(),"oldSeriesLastAirCutoff":months_ago(24).isoformat(),
-        "discoveryPolicy":"New high-confidence UK police documentaries need two daily observations; ambiguous matches require review.",
+        "discoveryPolicy":"Every new programme waits in the review queue for approval; nothing is added automatically.",
         "notPublished":dropped,"usingLastPublished":from_last,**health,
         "source":"TMDB"})
     print("PUBLISHED_COUNTS",original,"NEW",fresh,"REVIEW",len(review["candidates"]))

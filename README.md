@@ -28,7 +28,7 @@ GitHub Actions runs `.github/workflows/daily-refresh.yml` every day at **06:23 U
 1. TMDB is scanned for British-origin documentary/reality TV programmes from the last five years, including Channel 5.
 2. Existing shows stay eligible if their first broadcast is within five years, or they have a new original episode within the preceding 24 months. Approved manual exceptions are preserved.
 3. Programmes are separated into operational policing and police investigations, deduplicated, and sorted by most recent original episode. Manually retained historical specials/repeats are placed last.
-4. New programmes with clear UK police-documentary metadata are automatically added **only after two different-day sightings**. Less-clear results go to `data/review-queue.json` rather than changing the live lists. UK true-crime series that are not police-led are matched separately for the True Crime row under the same rules.
+4. Every new programme goes to `data/review-queue.json` and is added **only after approval**. Nothing joins the live lists automatically. UK true-crime series that are not police-led are matched separately for the True Crime row under the same rules.
 5. The workflow validates and commits the refreshed public `docs/` catalogues and `data/` audit to the repository. If an API or validation step fails, the previous published catalogue stays intact.
 
 Failsafes:
