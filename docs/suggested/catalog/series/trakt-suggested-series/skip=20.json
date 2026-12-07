@@ -102,20 +102,6 @@
       "imdb_id": "tt1652216"
     },
     {
-      "id": "tt0306414",
-      "type": "series",
-      "name": "The Wire",
-      "poster": "https://image.tmdb.org/t/p/w500/4lbclFySvugI51fwsyxBTOm4DqK.jpg",
-      "posterShape": "poster",
-      "description": "Told from the points of view of both the Baltimore homicide and narcotics detectives and their targets, the series captures a universe in which the national war on drugs has become a permanent, self-sustaining bureaucracy, and distinctions between good and evil are routinely obliterated.",
-      "genres": [
-        "Crime",
-        "Drama"
-      ],
-      "releaseInfo": "2002",
-      "imdb_id": "tt0306414"
-    },
-    {
       "id": "tt6510950",
       "type": "series",
       "name": "Condor",
@@ -288,6 +274,21 @@
       ],
       "releaseInfo": "2014",
       "imdb_id": "tt2356777"
+    },
+    {
+      "id": "tt16030542",
+      "type": "series",
+      "name": "The Recruit",
+      "poster": "https://image.tmdb.org/t/p/w500/mLbFg0u2DPYuB5CILzwWk3kdI8b.jpg",
+      "posterShape": "poster",
+      "description": "Recruited out of law school by the CIA, a daredevil young attorney leaps unprepared into the dangerous world of international espionage.",
+      "genres": [
+        "Drama",
+        "Crime",
+        "Action & Adventure"
+      ],
+      "releaseInfo": "2022",
+      "imdb_id": "tt16030542"
     }
   ]
 }
