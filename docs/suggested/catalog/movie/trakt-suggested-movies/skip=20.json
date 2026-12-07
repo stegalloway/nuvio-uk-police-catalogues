@@ -16,33 +16,19 @@
       "imdb_id": "tt15398776"
     },
     {
-      "id": "tt22084616",
+      "id": "tt7349662",
       "type": "movie",
-      "name": "Spider-Man: Brand New Day",
-      "poster": "https://image.tmdb.org/t/p/w500/bjiS5ipwxb9JFy3XRRN4OAilSeX.jpg",
+      "name": "BlacKkKlansman",
+      "poster": "https://image.tmdb.org/t/p/w500/8jxqAvSDoneSKRczaK8v9X5gqBp.jpg",
       "posterShape": "poster",
-      "description": "Fighting crime full-time as Spider-Man in a world that doesn't remember him—and the pressure of seeing his old friends move on without him—sparks a change in Peter Parker he may not have the power to control. But that transformation might also be the only thing that can stop a shocking new threat to the city and those he loves - a powerful villain no one can even see.",
+      "description": "Colorado Springs, late 1970s. Ron Stallworth, an African American police officer, and Flip Zimmerman, his Jewish colleague, run an undercover operation to infiltrate the Ku Klux Klan.",
       "genres": [
-        "Science Fiction",
-        "Action",
-        "Adventure"
+        "Crime",
+        "Drama",
+        "History"
       ],
-      "releaseInfo": "2026",
-      "imdb_id": "tt22084616"
-    },
-    {
-      "id": "tt31434639",
-      "type": "movie",
-      "name": "Warfare",
-      "poster": "https://image.tmdb.org/t/p/w500/l39TlELomwysfsr37vrvCV6rmaQ.jpg",
-      "posterShape": "poster",
-      "description": "A platoon of Navy SEALs embarks on a dangerous mission in Ramadi, Iraq, with the chaos and brotherhood of war retold through their memories of the event.",
-      "genres": [
-        "War",
-        "Action"
-      ],
-      "releaseInfo": "2025",
-      "imdb_id": "tt31434639"
+      "releaseInfo": "2018",
+      "imdb_id": "tt7349662"
     },
     {
       "id": "tt10872600",
@@ -58,6 +44,20 @@
       ],
       "releaseInfo": "2021",
       "imdb_id": "tt10872600"
+    },
+    {
+      "id": "tt31434639",
+      "type": "movie",
+      "name": "Warfare",
+      "poster": "https://image.tmdb.org/t/p/w500/l39TlELomwysfsr37vrvCV6rmaQ.jpg",
+      "posterShape": "poster",
+      "description": "A platoon of Navy SEALs embarks on a dangerous mission in Ramadi, Iraq, with the chaos and brotherhood of war retold through their memories of the event.",
+      "genres": [
+        "War",
+        "Action"
+      ],
+      "releaseInfo": "2025",
+      "imdb_id": "tt31434639"
     },
     {
       "id": "tt0203119",
@@ -91,21 +91,6 @@
       "imdb_id": "tt0373469"
     },
     {
-      "id": "tt19864802",
-      "type": "movie",
-      "name": "Land of Bad",
-      "poster": "https://image.tmdb.org/t/p/w500/h3jYanWMEJq6JJsCopy1h7cT2Hs.jpg",
-      "posterShape": "poster",
-      "description": "When a Delta Force special ops mission goes terribly wrong, Air Force drone pilot Reaper has 48 hours to remedy what has devolved into a wild rescue operation. With no weapons and no communication other than the drone above, the ground mission suddenly becomes a full-scale battle when the team is discovered by the enemy.",
-      "genres": [
-        "Action",
-        "War",
-        "Thriller"
-      ],
-      "releaseInfo": "2024",
-      "imdb_id": "tt19864802"
-    },
-    {
       "id": "tt36042156",
       "type": "movie",
       "name": "The Punisher: One Last Kill",
@@ -119,6 +104,21 @@
       ],
       "releaseInfo": "2026",
       "imdb_id": "tt36042156"
+    },
+    {
+      "id": "tt19864802",
+      "type": "movie",
+      "name": "Land of Bad",
+      "poster": "https://image.tmdb.org/t/p/w500/h3jYanWMEJq6JJsCopy1h7cT2Hs.jpg",
+      "posterShape": "poster",
+      "description": "When a Delta Force special ops mission goes terribly wrong, Air Force drone pilot Reaper has 48 hours to remedy what has devolved into a wild rescue operation. With no weapons and no communication other than the drone above, the ground mission suddenly becomes a full-scale battle when the team is discovered by the enemy.",
+      "genres": [
+        "Action",
+        "War",
+        "Thriller"
+      ],
+      "releaseInfo": "2024",
+      "imdb_id": "tt19864802"
     },
     {
       "id": "tt7693316",
@@ -197,6 +197,20 @@
       "imdb_id": "tt2119532"
     },
     {
+      "id": "tt3281548",
+      "type": "movie",
+      "name": "Little Women",
+      "poster": "https://image.tmdb.org/t/p/w500/yn5ihODtZ7ofn8pDYfxCmxh8AXI.jpg",
+      "posterShape": "poster",
+      "description": "Four sisters come of age in America in the aftermath of the Civil War.",
+      "genres": [
+        "Drama",
+        "Romance"
+      ],
+      "releaseInfo": "2019",
+      "imdb_id": "tt3281548"
+    },
+    {
       "id": "tt0477348",
       "type": "movie",
       "name": "No Country for Old Men",
@@ -224,20 +238,6 @@
       ],
       "releaseInfo": "2004",
       "imdb_id": "tt0332452"
-    },
-    {
-      "id": "tt3281548",
-      "type": "movie",
-      "name": "Little Women",
-      "poster": "https://image.tmdb.org/t/p/w500/yn5ihODtZ7ofn8pDYfxCmxh8AXI.jpg",
-      "posterShape": "poster",
-      "description": "Four sisters come of age in America in the aftermath of the Civil War.",
-      "genres": [
-        "Drama",
-        "Romance"
-      ],
-      "releaseInfo": "2019",
-      "imdb_id": "tt3281548"
     },
     {
       "id": "tt15799564",
