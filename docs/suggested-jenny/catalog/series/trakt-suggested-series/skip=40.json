@@ -30,6 +30,21 @@
       "imdb_id": "tt11656892"
     },
     {
+      "id": "tt9148598",
+      "type": "series",
+      "name": "McMillion$",
+      "poster": "https://image.tmdb.org/t/p/w500/xyUciqZC5hGYJqefmbGbTy5fxYh.jpg",
+      "posterShape": "poster",
+      "description": "A detailed account of the McDonald's Monopoly game scam during the 1990s as told by the participants in the case, including the prizewinners and the FBI agents who caught the security officer who orchestrated the entire scheme.",
+      "genres": [
+        "Documentary",
+        "Crime",
+        "Drama"
+      ],
+      "releaseInfo": "2020",
+      "imdb_id": "tt9148598"
+    },
+    {
       "id": "tt23330464",
       "type": "series",
       "name": "Stolen Youth: Inside the Cult at Sarah Lawrence",
@@ -197,6 +212,20 @@
       "imdb_id": "tt35590630"
     },
     {
+      "id": "tt14865290",
+      "type": "series",
+      "name": "Heist",
+      "poster": "https://image.tmdb.org/t/p/w500/ttG7SIqtuYRLSHJWE27zdY71hJo.jpg",
+      "posterShape": "poster",
+      "description": "Millions in stolen cash. Missing luxury bourbon. Watch ordinary people almost get away with these extraordinary heists in this true crime series.",
+      "genres": [
+        "Documentary",
+        "Crime"
+      ],
+      "releaseInfo": "2021",
+      "imdb_id": "tt14865290"
+    },
+    {
       "id": "tt35629774",
       "type": "series",
       "name": "Gone Girls: The Long Island Serial Killer",
@@ -251,35 +280,6 @@
       ],
       "releaseInfo": "2025",
       "imdb_id": "tt37438628"
-    },
-    {
-      "id": "tt11141900",
-      "type": "series",
-      "name": "Ted Bundy: Falling for a Killer",
-      "poster": "https://image.tmdb.org/t/p/w500/z42KuycEdAhylrHPQjRVaWay2uA.jpg",
-      "posterShape": "poster",
-      "description": "After years of silence, Ted Bundy’s long-term girlfriend Elizabeth Kendall, her daughter Molly, and other survivors come forward for the first time in a docuseries that reframes Bundy’s crimes from a female perspective. The series reveals how Bundy’s pathological hatred of women collided with the culture wars and the feminist movement of the 1970s in one of the most infamous crime stories of our time.",
-      "genres": [
-        "Documentary",
-        "Crime"
-      ],
-      "releaseInfo": "2020",
-      "imdb_id": "tt11141900"
-    },
-    {
-      "id": "tt13651632",
-      "type": "series",
-      "name": "Night Stalker: The Hunt for a Serial Killer",
-      "poster": "https://image.tmdb.org/t/p/w500/fOX6cKsDSCRKrDCk4vWFv2MgzM3.jpg",
-      "posterShape": "poster",
-      "description": "Beneath the sunlit glamour of 1985 L.A. lurks a relentlessly evil serial killer. In this true-crime story, two detectives won't rest until they catch him.",
-      "genres": [
-        "Documentary",
-        "Crime",
-        "Mystery"
-      ],
-      "releaseInfo": "2021",
-      "imdb_id": "tt13651632"
     }
   ]
 }
