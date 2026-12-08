@@ -15,22 +15,6 @@
       "imdb_id": "tt13444408"
     },
     {
-      "id": "tt0078657",
-      "type": "series",
-      "name": "Minder",
-      "poster": "https://image.tmdb.org/t/p/w500/4s9hiyQvTaMe1bK91HRCTgDTAoF.jpg",
-      "posterShape": "poster",
-      "description": "Roguish comedy drama following the misadventures of small-time crook Arthur Daley.",
-      "genres": [
-        "Comedy",
-        "Drama",
-        "Action & Adventure",
-        "Crime"
-      ],
-      "releaseInfo": "1979",
-      "imdb_id": "tt0078657"
-    },
-    {
       "id": "tt0979432",
       "type": "series",
       "name": "Boardwalk Empire",
@@ -144,19 +128,18 @@
       "imdb_id": "tt5011816"
     },
     {
-      "id": "tt31842126",
+      "id": "tt1936532",
       "type": "series",
-      "name": "The Good Daughter",
-      "poster": "https://image.tmdb.org/t/p/w500/qJPvyo9Pxz3MQndd3tKSocLz1Nt.jpg",
+      "name": "Major Crimes",
+      "poster": "https://image.tmdb.org/t/p/w500/fZ502JXujnxVtprmigTO2jA205P.jpg",
       "posterShape": "poster",
-      "description": "Sisters Charlotte and Samantha Quinn have spent the last twenty-eight years trying to piece together the lives that were fractured by a single night of violence. When another attack splinters the small town of Pikeville, Charlotte is the first witness on the scene. Now a lawyer like her father, she’s forced to confront her own demons as the case twists through one shocking revelation after another. In the end, both she and Samantha find themselves wondering if the price of being the good daughter was worth it after all.",
+      "description": "Major Crimes explores how the American justice system approaches the art of the deals as law enforcement officers and prosecutors work together to score a conviction. Los Angeles Police Captain Sharon Raydor heads up a special squad within the LAPD that deals with high-profile or particularly sensitive crimes.",
       "genres": [
-        "Drama",
         "Crime",
-        "Mystery"
+        "Drama"
       ],
-      "releaseInfo": "2026",
-      "imdb_id": "tt31842126"
+      "releaseInfo": "2012",
+      "imdb_id": "tt1936532"
     },
     {
       "id": "tt1064899",
@@ -187,18 +170,19 @@
       "imdb_id": "tt11761194"
     },
     {
-      "id": "tt1936532",
+      "id": "tt14379784",
       "type": "series",
-      "name": "Major Crimes",
-      "poster": "https://image.tmdb.org/t/p/w500/fZ502JXujnxVtprmigTO2jA205P.jpg",
+      "name": "The Devil's Hour",
+      "poster": "https://image.tmdb.org/t/p/w500/na9wvf1AM1RUI6UuMYb6QmhKeg2.jpg",
       "posterShape": "poster",
-      "description": "Major Crimes explores how the American justice system approaches the art of the deals as law enforcement officers and prosecutors work together to score a conviction. Los Angeles Police Captain Sharon Raydor heads up a special squad within the LAPD that deals with high-profile or particularly sensitive crimes.",
+      "description": "Lucy wakes every night at exactly 3:33 am. Nothing in her life has made sense for a long time. But the answers are out there, somewhere, at the end of a trail of brutal murders.",
       "genres": [
+        "Mystery",
         "Crime",
         "Drama"
       ],
-      "releaseInfo": "2012",
-      "imdb_id": "tt1936532"
+      "releaseInfo": "2022",
+      "imdb_id": "tt14379784"
     },
     {
       "id": "tt6439752",
@@ -229,19 +213,18 @@
       "imdb_id": "tt1489428"
     },
     {
-      "id": "tt14379784",
+      "id": "tt13018148",
       "type": "series",
-      "name": "The Devil's Hour",
-      "poster": "https://image.tmdb.org/t/p/w500/na9wvf1AM1RUI6UuMYb6QmhKeg2.jpg",
+      "name": "Tell Me Lies",
+      "poster": "https://image.tmdb.org/t/p/w500/tc5c5X1ZbJx5guaQUo1Xqt24S8z.jpg",
       "posterShape": "poster",
-      "description": "Lucy wakes every night at exactly 3:33 am. Nothing in her life has made sense for a long time. But the answers are out there, somewhere, at the end of a trail of brutal murders.",
+      "description": "When Lucy Albright and Stephen DeMarco meet at college, they are at that formative age when seemingly mundane choices lead the way to irrevocable consequences. They quickly fall into an addictive entanglement that will permanently alter not only their lives, but the lives of everyone around them.",
       "genres": [
-        "Mystery",
-        "Crime",
-        "Drama"
+        "Drama",
+        "Mystery"
       ],
       "releaseInfo": "2022",
-      "imdb_id": "tt14379784"
+      "imdb_id": "tt13018148"
     },
     {
       "id": "tt30460310",
@@ -273,18 +256,32 @@
       "imdb_id": "tt5071412"
     },
     {
-      "id": "tt13018148",
+      "id": "tt5290382",
       "type": "series",
-      "name": "Tell Me Lies",
-      "poster": "https://image.tmdb.org/t/p/w500/tc5c5X1ZbJx5guaQUo1Xqt24S8z.jpg",
+      "name": "MINDHUNTER",
+      "poster": "https://image.tmdb.org/t/p/w500/fbKE87mojpIETWepSbD5Qt741fp.jpg",
       "posterShape": "poster",
-      "description": "When Lucy Albright and Stephen DeMarco meet at college, they are at that formative age when seemingly mundane choices lead the way to irrevocable consequences. They quickly fall into an addictive entanglement that will permanently alter not only their lives, but the lives of everyone around them.",
+      "description": "An agent in the FBI's Elite Serial Crime Unit develops profiling techniques as he pursues notorious serial killers and rapists.",
       "genres": [
         "Drama",
-        "Mystery"
+        "Crime"
       ],
-      "releaseInfo": "2022",
-      "imdb_id": "tt13018148"
+      "releaseInfo": "2017",
+      "imdb_id": "tt5290382"
+    },
+    {
+      "id": "tt0903747",
+      "type": "series",
+      "name": "Breaking Bad",
+      "poster": "https://image.tmdb.org/t/p/w500/anFx9aTOOYqgS3v7x3R84Kz67ly.jpg",
+      "posterShape": "poster",
+      "description": "Walter White, a New Mexico chemistry teacher, is diagnosed with Stage III cancer and given a prognosis of only two years left to live. He becomes filled with a sense of fearlessness and an unrelenting desire to secure his family's financial future at any cost as he enters the dangerous world of drugs and crime.",
+      "genres": [
+        "Drama",
+        "Crime"
+      ],
+      "releaseInfo": "2008",
+      "imdb_id": "tt0903747"
     }
   ]
 }
