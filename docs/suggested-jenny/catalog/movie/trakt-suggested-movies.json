@@ -40,19 +40,6 @@
       "imdb_id": "tt33763941"
     },
     {
-      "id": "tt22898462",
-      "type": "movie",
-      "name": "The Conjuring: Last Rites",
-      "poster": "https://image.tmdb.org/t/p/w500/byWgphT74ClOVa8EOGzYDkl8DVL.jpg",
-      "posterShape": "poster",
-      "description": "Paranormal investigators Ed and Lorraine Warren take on one last terrifying case involving mysterious entities they must confront.",
-      "genres": [
-        "Horror"
-      ],
-      "releaseInfo": "2025",
-      "imdb_id": "tt22898462"
-    },
-    {
       "id": "tt9213874",
       "type": "movie",
       "name": "Breeder",
@@ -118,6 +105,19 @@
       ],
       "releaseInfo": "2020",
       "imdb_id": "tt11242218"
+    },
+    {
+      "id": "tt22898462",
+      "type": "movie",
+      "name": "The Conjuring: Last Rites",
+      "poster": "https://image.tmdb.org/t/p/w500/byWgphT74ClOVa8EOGzYDkl8DVL.jpg",
+      "posterShape": "poster",
+      "description": "Paranormal investigators Ed and Lorraine Warren take on one last terrifying case involving mysterious entities they must confront.",
+      "genres": [
+        "Horror"
+      ],
+      "releaseInfo": "2025",
+      "imdb_id": "tt22898462"
     },
     {
       "id": "tt10374610",
