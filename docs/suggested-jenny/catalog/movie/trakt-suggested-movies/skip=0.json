@@ -40,6 +40,20 @@
       "imdb_id": "tt33763941"
     },
     {
+      "id": "tt9213874",
+      "type": "movie",
+      "name": "Breeder",
+      "poster": "https://image.tmdb.org/t/p/w500/1ru0fNB2dy6cjVXwGnzd8jgMQEn.jpg",
+      "posterShape": "poster",
+      "description": "An eccentric poodle breeder lures a broke college student to her remote ranch with a promise of research funding. But, as he soon learns, there’s a catch.",
+      "genres": [
+        "Horror",
+        "Thriller"
+      ],
+      "releaseInfo": "2026",
+      "imdb_id": "tt9213874"
+    },
+    {
       "id": "tt35050712",
       "type": "movie",
       "name": "Saccharine",
@@ -134,20 +148,6 @@
       ],
       "releaseInfo": "2026",
       "imdb_id": "tt34890576"
-    },
-    {
-      "id": "tt9213874",
-      "type": "movie",
-      "name": "Breeder",
-      "poster": "https://image.tmdb.org/t/p/w500/1ru0fNB2dy6cjVXwGnzd8jgMQEn.jpg",
-      "posterShape": "poster",
-      "description": "An eccentric poodle breeder lures a broke college student to her remote ranch with a promise of research funding. But, as he soon learns, there’s a catch.",
-      "genres": [
-        "Horror",
-        "Thriller"
-      ],
-      "releaseInfo": "2026",
-      "imdb_id": "tt9213874"
     },
     {
       "id": "tt8004664",
