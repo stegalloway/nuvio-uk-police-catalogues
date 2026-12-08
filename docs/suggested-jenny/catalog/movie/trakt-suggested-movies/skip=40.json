@@ -209,6 +209,20 @@
       "imdb_id": "tt39143902"
     },
     {
+      "id": "tt10515988",
+      "type": "movie",
+      "name": "Paranormal Activity: Next of Kin",
+      "poster": "https://image.tmdb.org/t/p/w500/wRy3SwJFE55iL2bfKqECzP2qyrd.jpg",
+      "posterShape": "poster",
+      "description": "Margot is a documentary filmmaker looking to meet her long-lost mother and extended family in a secluded Amish community. She and her film crew soon realize the family that welcomes them into their home might be hiding a sinister secret.",
+      "genres": [
+        "Horror",
+        "Mystery"
+      ],
+      "releaseInfo": "2021",
+      "imdb_id": "tt10515988"
+    },
+    {
       "id": "tt32358390",
       "type": "movie",
       "name": "The Cycle",
@@ -222,20 +236,6 @@
       ],
       "releaseInfo": "2026",
       "imdb_id": "tt32358390"
-    },
-    {
-      "id": "tt10515988",
-      "type": "movie",
-      "name": "Paranormal Activity: Next of Kin",
-      "poster": "https://image.tmdb.org/t/p/w500/wRy3SwJFE55iL2bfKqECzP2qyrd.jpg",
-      "posterShape": "poster",
-      "description": "Margot is a documentary filmmaker looking to meet her long-lost mother and extended family in a secluded Amish community. She and her film crew soon realize the family that welcomes them into their home might be hiding a sinister secret.",
-      "genres": [
-        "Horror",
-        "Mystery"
-      ],
-      "releaseInfo": "2021",
-      "imdb_id": "tt10515988"
     },
     {
       "id": "tt0070047",
