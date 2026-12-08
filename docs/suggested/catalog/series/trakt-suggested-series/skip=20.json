@@ -30,6 +30,21 @@
       "imdb_id": "tt10732104"
     },
     {
+      "id": "tt0439100",
+      "type": "series",
+      "name": "Weeds",
+      "poster": "https://image.tmdb.org/t/p/w500/gKUsBTa5b0GY7U4iWBseeBalfjO.jpg",
+      "posterShape": "poster",
+      "description": "After the unexpected death of her husband, a suburban mom resorts to selling weed to support her family.",
+      "genres": [
+        "Comedy",
+        "Crime",
+        "Drama"
+      ],
+      "releaseInfo": "2005",
+      "imdb_id": "tt0439100"
+    },
+    {
       "id": "tt26598805",
       "type": "series",
       "name": "Nocturne",
@@ -275,21 +290,6 @@
       ],
       "releaseInfo": "2015",
       "imdb_id": "tt4258440"
-    },
-    {
-      "id": "tt7491982",
-      "type": "series",
-      "name": "FBI",
-      "poster": "https://image.tmdb.org/t/p/w500/br3xWBUu7W0dXsMev0XXVvoMxuE.jpg",
-      "posterShape": "poster",
-      "description": "The New York office of the FBI brings to bear all their talents, intellect and technical expertise on major cases in order to keep their city and the country safe.",
-      "genres": [
-        "Crime",
-        "Action & Adventure",
-        "Drama"
-      ],
-      "releaseInfo": "2018",
-      "imdb_id": "tt7491982"
     }
   ]
 }
