@@ -107,6 +107,19 @@
       "imdb_id": "tt11242218"
     },
     {
+      "id": "tt22898462",
+      "type": "movie",
+      "name": "The Conjuring: Last Rites",
+      "poster": "https://image.tmdb.org/t/p/w500/byWgphT74ClOVa8EOGzYDkl8DVL.jpg",
+      "posterShape": "poster",
+      "description": "Paranormal investigators Ed and Lorraine Warren take on one last terrifying case involving mysterious entities they must confront.",
+      "genres": [
+        "Horror"
+      ],
+      "releaseInfo": "2025",
+      "imdb_id": "tt22898462"
+    },
+    {
       "id": "tt10374610",
       "type": "movie",
       "name": "The Long Walk",
@@ -120,19 +133,6 @@
       ],
       "releaseInfo": "2025",
       "imdb_id": "tt10374610"
-    },
-    {
-      "id": "tt22898462",
-      "type": "movie",
-      "name": "The Conjuring: Last Rites",
-      "poster": "https://image.tmdb.org/t/p/w500/byWgphT74ClOVa8EOGzYDkl8DVL.jpg",
-      "posterShape": "poster",
-      "description": "Paranormal investigators Ed and Lorraine Warren take on one last terrifying case involving mysterious entities they must confront.",
-      "genres": [
-        "Horror"
-      ],
-      "releaseInfo": "2025",
-      "imdb_id": "tt22898462"
     },
     {
       "id": "tt3515878",
@@ -204,6 +204,19 @@
       "imdb_id": "tt18412256"
     },
     {
+      "id": "tt13515258",
+      "type": "movie",
+      "name": "Oracle",
+      "poster": "https://image.tmdb.org/t/p/w500/laOpPREcTlDukttovlUGJ3Wmtb6.jpg",
+      "posterShape": "poster",
+      "description": "A young woman accepts a job on a property with a traumatic history. Upon her arrival, she soon realizes that the nightmares of her childhood are connected to the evil in the house.",
+      "genres": [
+        "Horror"
+      ],
+      "releaseInfo": "2023",
+      "imdb_id": "tt13515258"
+    },
+    {
       "id": "tt9100018",
       "type": "movie",
       "name": "Cobweb",
@@ -257,19 +270,6 @@
       ],
       "releaseInfo": "2026",
       "imdb_id": "tt32268156"
-    },
-    {
-      "id": "tt5737388",
-      "type": "movie",
-      "name": "The Accursed",
-      "poster": "https://image.tmdb.org/t/p/w500/kBPkV6Gqvbmq6z25bpw3ofsk5ue.jpg",
-      "posterShape": "poster",
-      "description": "Hana spends twenty years suppressing a maleficent curse that was placed upon her bloodline, only to have a family member knowingly release it forcing her to kill or to be killed.",
-      "genres": [
-        "Horror"
-      ],
-      "releaseInfo": "2021",
-      "imdb_id": "tt5737388"
     }
   ]
 }

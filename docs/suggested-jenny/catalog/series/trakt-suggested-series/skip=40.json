@@ -167,6 +167,20 @@
       "imdb_id": "tt35590630"
     },
     {
+      "id": "tt14865290",
+      "type": "series",
+      "name": "Heist",
+      "poster": "https://image.tmdb.org/t/p/w500/ttG7SIqtuYRLSHJWE27zdY71hJo.jpg",
+      "posterShape": "poster",
+      "description": "Millions in stolen cash. Missing luxury bourbon. Watch ordinary people almost get away with these extraordinary heists in this true crime series.",
+      "genres": [
+        "Documentary",
+        "Crime"
+      ],
+      "releaseInfo": "2021",
+      "imdb_id": "tt14865290"
+    },
+    {
       "id": "tt35629774",
       "type": "series",
       "name": "Gone Girls: The Long Island Serial Killer",
@@ -265,20 +279,6 @@
       ],
       "releaseInfo": "2022",
       "imdb_id": "tt13365348"
-    },
-    {
-      "id": "tt13444912",
-      "type": "series",
-      "name": "The Midnight Club",
-      "poster": "https://image.tmdb.org/t/p/w500/2Y4F9BHkacKIMnDBZI3GGKpG1If.jpg",
-      "posterShape": "poster",
-      "description": "Inside a hospice for terminally ill teens, members of an exclusive club make a chilling pact: The first to die must send a sign from beyond the grave.",
-      "genres": [
-        "Mystery",
-        "Drama"
-      ],
-      "releaseInfo": "2022",
-      "imdb_id": "tt13444912"
     }
   ]
 }
