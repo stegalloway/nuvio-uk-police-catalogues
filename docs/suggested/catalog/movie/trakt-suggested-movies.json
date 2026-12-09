@@ -148,6 +148,19 @@
       "imdb_id": "tt12593682"
     },
     {
+      "id": "tt8236336",
+      "type": "movie",
+      "name": "The Report",
+      "poster": "https://image.tmdb.org/t/p/w500/sG5NI6TMNR9ftOdTIXmG0hrBYSY.jpg",
+      "posterShape": "poster",
+      "description": "The story of Daniel Jones, lead investigator for the US Senate’s sweeping study into the CIA's Detention and Interrogation Program, which was found to be brutal, immoral and ineffective. With the truth at stake, Jones battled tirelessly to make public what many in power sought to keep hidden.",
+      "genres": [
+        "Drama"
+      ],
+      "releaseInfo": "2019",
+      "imdb_id": "tt8236336"
+    },
+    {
       "id": "tt1392214",
       "type": "movie",
       "name": "Prisoners",
@@ -161,19 +174,6 @@
       ],
       "releaseInfo": "2013",
       "imdb_id": "tt1392214"
-    },
-    {
-      "id": "tt8236336",
-      "type": "movie",
-      "name": "The Report",
-      "poster": "https://image.tmdb.org/t/p/w500/sG5NI6TMNR9ftOdTIXmG0hrBYSY.jpg",
-      "posterShape": "poster",
-      "description": "The story of Daniel Jones, lead investigator for the US Senate’s sweeping study into the CIA's Detention and Interrogation Program, which was found to be brutal, immoral and ineffective. With the truth at stake, Jones battled tirelessly to make public what many in power sought to keep hidden.",
-      "genres": [
-        "Drama"
-      ],
-      "releaseInfo": "2019",
-      "imdb_id": "tt8236336"
     },
     {
       "id": "tt9603208",
@@ -280,19 +280,19 @@
       "imdb_id": "tt7526136"
     },
     {
-      "id": "tt1130884",
+      "id": "tt15398776",
       "type": "movie",
-      "name": "Shutter Island",
-      "poster": "https://image.tmdb.org/t/p/w500/nrmXQ0zcZUL8jFLrakWc90IR8z9.jpg",
+      "name": "Oppenheimer",
+      "poster": "https://image.tmdb.org/t/p/w500/8Gxv8gSFCU0XGDykEGv7zR1n2ua.jpg",
       "posterShape": "poster",
-      "description": "World War II soldier-turned-U.S. Marshal Teddy Daniels investigates the disappearance of a patient from a hospital for the criminally insane, but his efforts are compromised by troubling visions and a mysterious doctor.",
+      "description": "The story of J. Robert Oppenheimer's role in the development of the atomic bomb during World War II.",
       "genres": [
         "Drama",
-        "Thriller",
-        "Mystery"
+        "History",
+        "War"
       ],
-      "releaseInfo": "2010",
-      "imdb_id": "tt1130884"
+      "releaseInfo": "2023",
+      "imdb_id": "tt15398776"
     }
   ]
 }
