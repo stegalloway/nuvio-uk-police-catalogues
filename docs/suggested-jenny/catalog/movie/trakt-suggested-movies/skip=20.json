@@ -54,21 +54,6 @@
       "imdb_id": "tt10638522"
     },
     {
-      "id": "tt7069210",
-      "type": "movie",
-      "name": "The Conjuring: The Devil Made Me Do It",
-      "poster": "https://image.tmdb.org/t/p/w500/xbSuFiJbbBWCkyCCKIMfuDCA4yV.jpg",
-      "posterShape": "poster",
-      "description": "Paranormal investigators Ed and Lorraine Warren encounter what would become one of the most sensational cases from their files. The fight for the soul of a young boy takes them beyond anything they'd ever seen before, to mark the first time in U.S. history that a murder suspect would claim demonic possession as a defense.",
-      "genres": [
-        "Horror",
-        "Mystery",
-        "Thriller"
-      ],
-      "releaseInfo": "2021",
-      "imdb_id": "tt7069210"
-    },
-    {
       "id": "tt50389959",
       "type": "movie",
       "name": "A Story of Derry",
@@ -82,6 +67,21 @@
       ],
       "releaseInfo": "2026",
       "imdb_id": "tt50389959"
+    },
+    {
+      "id": "tt7069210",
+      "type": "movie",
+      "name": "The Conjuring: The Devil Made Me Do It",
+      "poster": "https://image.tmdb.org/t/p/w500/xbSuFiJbbBWCkyCCKIMfuDCA4yV.jpg",
+      "posterShape": "poster",
+      "description": "Paranormal investigators Ed and Lorraine Warren encounter what would become one of the most sensational cases from their files. The fight for the soul of a young boy takes them beyond anything they'd ever seen before, to mark the first time in U.S. history that a murder suspect would claim demonic possession as a defense.",
+      "genres": [
+        "Horror",
+        "Mystery",
+        "Thriller"
+      ],
+      "releaseInfo": "2021",
+      "imdb_id": "tt7069210"
     },
     {
       "id": "tt12764628",
@@ -210,6 +210,19 @@
       "imdb_id": "tt34494076"
     },
     {
+      "id": "tt7413600",
+      "type": "movie",
+      "name": "Martyrs Lane",
+      "poster": "https://image.tmdb.org/t/p/w500/2p9ATFUEiXT75LmMsSCBicnpX8e.jpg",
+      "posterShape": "poster",
+      "description": "Leah, 10, has terrible nightmares. Her mother seems distant somehow, lost in her thoughts.  A small, nightly visitor brings Leah comfort, but soon Leah will realize that her little visitor offers knowledge that might be very, very dangerous.",
+      "genres": [
+        "Horror"
+      ],
+      "releaseInfo": "2022",
+      "imdb_id": "tt7413600"
+    },
+    {
       "id": "tt21807222",
       "type": "movie",
       "name": "Saw X",
@@ -223,19 +236,6 @@
       ],
       "releaseInfo": "2023",
       "imdb_id": "tt21807222"
-    },
-    {
-      "id": "tt7413600",
-      "type": "movie",
-      "name": "Martyrs Lane",
-      "poster": "https://image.tmdb.org/t/p/w500/2p9ATFUEiXT75LmMsSCBicnpX8e.jpg",
-      "posterShape": "poster",
-      "description": "Leah, 10, has terrible nightmares. Her mother seems distant somehow, lost in her thoughts.  A small, nightly visitor brings Leah comfort, but soon Leah will realize that her little visitor offers knowledge that might be very, very dangerous.",
-      "genres": [
-        "Horror"
-      ],
-      "releaseInfo": "2022",
-      "imdb_id": "tt7413600"
     },
     {
       "id": "tt33978029",
