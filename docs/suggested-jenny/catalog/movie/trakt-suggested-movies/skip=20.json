@@ -141,20 +141,6 @@
       "imdb_id": "tt36958312"
     },
     {
-      "id": "tt21201300",
-      "type": "movie",
-      "name": "Bagman",
-      "poster": "https://image.tmdb.org/t/p/w500/53IK9rlZJbwFYbNnJZiLq7UWxkT.jpg",
-      "posterShape": "poster",
-      "description": "For centuries and across cultures, parents have warned their children of the legendary Bagman, who snatches innocent children and stuffs them into his vile, rotting bag—never to be seen again. Patrick McKee narrowly escaped such an encounter as a boy, which left him with lasting scars throughout his adulthood. Now, Patrick’s childhood tormentor has returned, threatening the safety of his wife Karina and son Jake.",
-      "genres": [
-        "Horror",
-        "Thriller"
-      ],
-      "releaseInfo": "2024",
-      "imdb_id": "tt21201300"
-    },
-    {
       "id": "tt30274401",
       "type": "movie",
       "name": "Five Nights at Freddy's 2",
@@ -167,6 +153,20 @@
       ],
       "releaseInfo": "2025",
       "imdb_id": "tt30274401"
+    },
+    {
+      "id": "tt21201300",
+      "type": "movie",
+      "name": "Bagman",
+      "poster": "https://image.tmdb.org/t/p/w500/53IK9rlZJbwFYbNnJZiLq7UWxkT.jpg",
+      "posterShape": "poster",
+      "description": "For centuries and across cultures, parents have warned their children of the legendary Bagman, who snatches innocent children and stuffs them into his vile, rotting bag—never to be seen again. Patrick McKee narrowly escaped such an encounter as a boy, which left him with lasting scars throughout his adulthood. Now, Patrick’s childhood tormentor has returned, threatening the safety of his wife Karina and son Jake.",
+      "genres": [
+        "Horror",
+        "Thriller"
+      ],
+      "releaseInfo": "2024",
+      "imdb_id": "tt21201300"
     },
     {
       "id": "tt14509110",
@@ -210,19 +210,6 @@
       "imdb_id": "tt34494076"
     },
     {
-      "id": "tt7413600",
-      "type": "movie",
-      "name": "Martyrs Lane",
-      "poster": "https://image.tmdb.org/t/p/w500/2p9ATFUEiXT75LmMsSCBicnpX8e.jpg",
-      "posterShape": "poster",
-      "description": "Leah, 10, has terrible nightmares. Her mother seems distant somehow, lost in her thoughts.  A small, nightly visitor brings Leah comfort, but soon Leah will realize that her little visitor offers knowledge that might be very, very dangerous.",
-      "genres": [
-        "Horror"
-      ],
-      "releaseInfo": "2022",
-      "imdb_id": "tt7413600"
-    },
-    {
       "id": "tt21807222",
       "type": "movie",
       "name": "Saw X",
@@ -236,6 +223,19 @@
       ],
       "releaseInfo": "2023",
       "imdb_id": "tt21807222"
+    },
+    {
+      "id": "tt7413600",
+      "type": "movie",
+      "name": "Martyrs Lane",
+      "poster": "https://image.tmdb.org/t/p/w500/2p9ATFUEiXT75LmMsSCBicnpX8e.jpg",
+      "posterShape": "poster",
+      "description": "Leah, 10, has terrible nightmares. Her mother seems distant somehow, lost in her thoughts.  A small, nightly visitor brings Leah comfort, but soon Leah will realize that her little visitor offers knowledge that might be very, very dangerous.",
+      "genres": [
+        "Horror"
+      ],
+      "releaseInfo": "2022",
+      "imdb_id": "tt7413600"
     },
     {
       "id": "tt33978029",
