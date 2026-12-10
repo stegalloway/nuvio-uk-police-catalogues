@@ -240,6 +240,20 @@
       "imdb_id": "tt22084616"
     },
     {
+      "id": "tt0266697",
+      "type": "movie",
+      "name": "Kill Bill: Vol. 1",
+      "poster": "https://image.tmdb.org/t/p/w500/v7TaX8kXMXs5yFFGR41guUDNcnB.jpg",
+      "posterShape": "poster",
+      "description": "An assassin is shot by her ruthless employer, Bill, and other members of their assassination circle – but she lives to plot her vengeance.",
+      "genres": [
+        "Action",
+        "Crime"
+      ],
+      "releaseInfo": "2003",
+      "imdb_id": "tt0266697"
+    },
+    {
       "id": "tt5950044",
       "type": "movie",
       "name": "Superman",
@@ -255,18 +269,19 @@
       "imdb_id": "tt5950044"
     },
     {
-      "id": "tt0266697",
+      "id": "tt1345836",
       "type": "movie",
-      "name": "Kill Bill: Vol. 1",
-      "poster": "https://image.tmdb.org/t/p/w500/v7TaX8kXMXs5yFFGR41guUDNcnB.jpg",
+      "name": "The Dark Knight Rises",
+      "poster": "https://image.tmdb.org/t/p/w500/hr0L2aueqlP2BYUblTTjmtn0hw4.jpg",
       "posterShape": "poster",
-      "description": "An assassin is shot by her ruthless employer, Bill, and other members of their assassination circle – but she lives to plot her vengeance.",
+      "description": "Following the death of District Attorney Harvey Dent, Batman assumes responsibility for Dent's crimes to protect the late attorney's reputation and is subsequently hunted by the Gotham City Police Department. Eight years later, Batman encounters the mysterious Selina Kyle and the villainous Bane, a new terrorist leader who overwhelms Gotham's finest. The Dark Knight resurfaces to protect a city that has branded him an enemy.",
       "genres": [
         "Action",
-        "Crime"
+        "Crime",
+        "Thriller"
       ],
-      "releaseInfo": "2003",
-      "imdb_id": "tt0266697"
+      "releaseInfo": "2012",
+      "imdb_id": "tt1345836"
     },
     {
       "id": "tt36413910",
@@ -281,21 +296,6 @@
       ],
       "releaseInfo": "2026",
       "imdb_id": "tt36413910"
-    },
-    {
-      "id": "tt1345836",
-      "type": "movie",
-      "name": "The Dark Knight Rises",
-      "poster": "https://image.tmdb.org/t/p/w500/hr0L2aueqlP2BYUblTTjmtn0hw4.jpg",
-      "posterShape": "poster",
-      "description": "Following the death of District Attorney Harvey Dent, Batman assumes responsibility for Dent's crimes to protect the late attorney's reputation and is subsequently hunted by the Gotham City Police Department. Eight years later, Batman encounters the mysterious Selina Kyle and the villainous Bane, a new terrorist leader who overwhelms Gotham's finest. The Dark Knight resurfaces to protect a city that has branded him an enemy.",
-      "genres": [
-        "Action",
-        "Crime",
-        "Thriller"
-      ],
-      "releaseInfo": "2012",
-      "imdb_id": "tt1345836"
     }
   ]
 }
