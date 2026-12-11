@@ -16,7 +16,7 @@ import urllib.error
 from trakt_suggested_runtime.publisher import (
     CATALOGUES, INPUT_FILES, SNAPSHOT_FILES, JsonHttpClient, JsonResponse, MdbListClient, MissingSource, RefreshError,
     SourceError, SourceFailures, TmdbClient, TraktClient, atomic_json, capped_sources,
-    load_trakt_snapshot, merge_histories, drop_not_mine, load_not_mine,
+    load_trakt_snapshot, merge_histories, drop_not_mine, load_not_mine, undate_marked,
     generate_and_publish, listed_titles, load_history_snapshots, main, manifest,
     pagination_offsets, publish_result, read_page, validate_output,
     write_catalog_pages,
@@ -944,6 +944,21 @@ class TraktSnapshotContracts(unittest.TestCase):
             path.write_text(json.dumps({"someone": [{"title": "no id"}]}), encoding="utf-8")
             with self.assertRaises(RefreshError):
                 load_not_mine(path, "someone")
+
+    def test_bulk_marked_dates_become_undated_and_real_watches_keep_theirs(self):
+        films = [self.movie(n, "2026-12-11T18:31:00.000Z") for n in range(1, 4)] + [self.movie(9, "2026-12-01T21:10:00.000Z")]
+        bulk = [self.play(n, "2026-10-27T10:00:00.000Z") for n in range(1, 6)]
+        show = {"plays": 5, "last_watched_at": "2026-10-27T10:00:00.000Z", "show": {"title": "S", "ids": {"trakt": 7}}}
+        single = {"plays": 1, "last_watched_at": "2026-12-02T20:00:00.000Z", "show": {"title": "T", "ids": {"trakt": 8}}}
+        watched = {"id": 99, "watched_at": "2026-12-02T20:00:00.000Z", "type": "episode",
+                   "episode": {"season": 1, "number": 1}, "show": {"title": "T", "ids": {"trakt": 8}}}
+        out, counts = undate_marked({"watched_movies": films, "watched_shows": [show, single],
+                                     "watched_episode_history": bulk + [watched]})
+        self.assertEqual(counts, {"films": 3, "shows": 1})
+        self.assertEqual(out["watched_movies"][3]["last_watched_at"], "2026-12-01T21:10:00.000Z")
+        self.assertIsNone(out["watched_shows"][0]["last_watched_at"])
+        self.assertEqual(out["watched_shows"][1]["last_watched_at"], "2026-12-02T20:00:00.000Z")
+        self.assertEqual(films[0]["last_watched_at"], "2026-12-11T18:31:00.000Z")  # inputs untouched
 
     def test_stale_or_broken_snapshot_stops_the_refresh(self):
         with tempfile.TemporaryDirectory() as tmp:

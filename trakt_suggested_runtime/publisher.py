@@ -8,6 +8,7 @@ Any required source failure leaves the previous published output unchanged.
 from __future__ import annotations
 
 import argparse
+from collections import Counter
 from concurrent.futures import ThreadPoolExecutor
 from dataclasses import dataclass
 from datetime import datetime, timedelta, timezone
@@ -775,6 +776,40 @@ def drop_not_mine(histories: Mapping[str, Any], imdb_ids: set[str]) -> tuple[dic
     return out, len(removed)
 
 
+MARK_BURST = 3
+
+
+def undate_marked(histories: Mapping[str, Any]) -> tuple[dict[str, Any], dict[str, int]]:
+    """Drop the watch date of titles marked in bulk, so the taste profile's recency decay
+    treats them as undated (the engine's neutral 0.5) instead of as freshly watched.
+
+    Most of Ste's history is marked, not watched: on 11 Dec 61 of 156 films carried that
+    day's date from re-marking and outweighed the rest up to tenfold. A film is
+    bulk-marked when MARK_BURST or more films share its last-watched minute; a show when
+    MARK_BURST or more of its own episode plays share its last-watched minute. Episode
+    history is untouched, so viewing patterns and returning seasons are unchanged.
+    """
+    out = dict(histories)
+    films = histories.get("watched_movies") or []
+    per_minute = Counter(str(r.get("last_watched_at") or "")[:16] for r in films)
+    out["watched_movies"] = [dict(r, last_watched_at=None)
+                             if r.get("last_watched_at") and per_minute[str(r["last_watched_at"])[:16]] >= MARK_BURST
+                             else r for r in films]
+    plays: Counter = Counter()
+    for play in histories.get("watched_episode_history") or []:
+        show = play.get("show") if isinstance(play.get("show"), dict) else {}
+        plays[((show.get("ids") or {}).get("trakt"), str(play.get("watched_at") or "")[:16])] += 1
+    shows = []
+    for row in histories.get("watched_shows") or []:
+        trakt_id = ((row.get("show") or {}).get("ids") or {}).get("trakt")
+        minute = str(row.get("last_watched_at") or "")[:16]
+        shows.append(dict(row, last_watched_at=None) if minute and plays[(trakt_id, minute)] >= MARK_BURST else row)
+    out["watched_shows"] = shows
+    counts = {"films": sum(r.get("last_watched_at") is None for r in out["watched_movies"]),
+              "shows": sum(r.get("last_watched_at") is None for r in shows)}
+    return out, counts
+
+
 def capped_sources(histories: Mapping[str, Any]) -> list[str]:
     """Public lists holding exactly Trakt's public cap: probably truncated."""
     return [name for name in (*INPUT_FILES, "watchlist")
@@ -1028,6 +1063,8 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("--trakt-snapshot-dir", type=Path,
                         help="Folder of the tablet's full Trakt export, merged over the capped public reads")
     parser.add_argument("--trakt-snapshot-max-age-hours", type=float, default=48)
+    parser.add_argument("--undate-marked", action="store_true",
+                        help="Treat bulk-marked watch dates as undated in the taste profile")
     parser.add_argument("--not-mine", type=Path,
                         help="JSON of titles someone else watched on the account, per Trakt username")
     parser.add_argument("--validate-only", action="store_true")
@@ -1089,6 +1126,9 @@ def main(argv: list[str] | None = None) -> int:
                              f"{snapshot['_age_hours']:.1f} h")
         else:
             snapshot_note = "not used"
+        if args.undate_marked:
+            histories, undated = undate_marked(histories)
+            snapshot_note += f", undated marks: films {undated['films']}, shows {undated['shows']}"
         if args.not_mine:
             histories, dropped = drop_not_mine(histories, load_not_mine(args.not_mine, username))
             snapshot_note += f", not mine {dropped}"
