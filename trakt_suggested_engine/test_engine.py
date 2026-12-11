@@ -1428,7 +1428,7 @@ class AcclaimedFilmContracts(unittest.TestCase):
     def films(result):
         return [m["id"] for m in result["catalogues"]["movie"]["payload"]["metas"]]
 
-    def test_another_genre_joins_only_when_both_scores_reach_80(self):
+    def test_another_genre_joins_only_when_the_two_scores_average_80(self):
         acclaimed = {"tt710": {"tomatometer": 85., "popcornmeter": 90.}, "tt711": {"tomatometer": 95., "popcornmeter": 95.}}
         result = self.run_engine(acclaimed)
         self.assertIn("tt710", self.films(result))
@@ -1436,7 +1436,9 @@ class AcclaimedFilmContracts(unittest.TestCase):
         report = result["diagnostics"]["media"]["movie"]["acclaimed"]
         self.assertEqual([k["title"] for k in report["kept"]], ["Movie 710"])
         self.assertEqual([p["title"] for p in report["positions"]], ["Movie 710"])
-        for scores in ({"tomatometer": 85., "popcornmeter": 70.}, {"tomatometer": 70., "popcornmeter": 95.},
+        # Average 80 or more joins (Interstellar 73/87 does); under it, or a score missing, stays out.
+        self.assertIn("tt710", self.films(self.run_engine({"tt710": {"tomatometer": 70., "popcornmeter": 95.}})))
+        for scores in ({"tomatometer": 85., "popcornmeter": 70.}, {"tomatometer": 84., "popcornmeter": 66.},
                        {"tomatometer": 85., "popcornmeter": None}):
             self.assertNotIn("tt710", self.films(self.run_engine({"tt710": scores})), scores)
         self.assertNotIn("tt710", self.films(self.run_engine(None)), "Without MDBList only the core genres")
@@ -1467,7 +1469,7 @@ class AcclaimedFilmContracts(unittest.TestCase):
         result = run({"tt712": {"tomatometer": 91., "popcornmeter": 91.}})
         self.assertIn("tt712", self.films(result))
         self.assertIn("Movie 712", [r["title"] for r in result["diagnostics"]["media"]["movie"]["acclaimed"]["ranked"]])
-        self.assertNotIn("tt712", self.films(run({"tt712": {"tomatometer": 91., "popcornmeter": 79.}})))
+        self.assertNotIn("tt712", self.films(run({"tt712": {"tomatometer": 81., "popcornmeter": 77.}})))
         core = [i for i in self.films(result) if i != "tt712"]
         self.assertEqual(core, self.films(run({})), "The wider queries never change the core films")
 

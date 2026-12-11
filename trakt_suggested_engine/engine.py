@@ -1029,8 +1029,9 @@ class SteProfile:
     # Films (Ste, 27 October 2026): one Loved vote is enough when the critics
     # score (Tomatometer, or Metacritic when Rotten Tomatoes has none) is at
     # least rt_single_vote_minimum; with less, or none, the film stays out.
+    # 80 until 11 December 2026, then 75 to fill the films row (Greyhound 77).
     rt_single_vote_kinds = frozenset({"movie"})
-    rt_single_vote_minimum = 80.
+    rt_single_vote_minimum = 75.
     # Films looked up on Rotten Tomatoes, and an optional floor: with it, a film
     # stays only when it was looked up and neither known score (critics,
     # audience) is under the floor (preview, 27 October 2026).
@@ -1042,10 +1043,15 @@ class SteProfile:
     # of them by profile score are enriched and looked up on their own, so they
     # never take an enrichment or lookup place from a core film, and the core
     # films' scores are scaled as if they were not there.
+    # From 11 December 2026 the two scores' average must reach acclaimed_minimum
+    # (acclaimed_average; both still needed), and the best 70, not 40, are
+    # tried: at 80/80 the films row ran out at 47 of 60, losing Interstellar
+    # 73/87 and The Prestige 77/92 while romcoms such as Mean Girls 84/66 still fail.
     acclaimed_kinds = frozenset({"movie"})
     acclaimed_excluded_genres = (16, 10751, 27)
     acclaimed_minimum = 80.
-    acclaimed_candidates = 40
+    acclaimed_average = True
+    acclaimed_candidates = 70
     # Rotten Tomatoes (Ste, 27 October 2026): the best rt_candidates
     # cards of each kind gain up to rt_critic_weight for the Tomatometer and up
     # to rt_audience_weight for the Popcornmeter, scaled from rt_floor (nothing)
@@ -1799,8 +1805,10 @@ def generate_catalogues(
             for card in cards:
                 if card.get("acclaimed_trial"):
                     scores = card.get("rotten_tomatoes") or {}
-                    passed = all(scores.get(k) is not None and scores[k] >= taste.acclaimed_minimum
-                                 for k in ("tomatometer", "popcornmeter"))
+                    pair = [scores.get(k) for k in ("tomatometer", "popcornmeter")]
+                    passed = all(v is not None for v in pair) and (
+                        sum(pair) / 2 >= taste.acclaimed_minimum if taste.acclaimed_average
+                        else min(pair) >= taste.acclaimed_minimum)
                     acclaimed_result["kept" if passed else "dropped"].append(
                         {"title": card.get("title"), "tomatometer": scores.get("tomatometer"),
                          "popcornmeter": scores.get("popcornmeter"), "genres": card.get("genres")})
