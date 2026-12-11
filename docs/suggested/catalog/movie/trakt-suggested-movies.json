@@ -31,20 +31,6 @@
       "imdb_id": "tt4154796"
     },
     {
-      "id": "tt0208092",
-      "type": "movie",
-      "name": "Snatch",
-      "poster": "https://image.tmdb.org/t/p/w500/kIBMvdZ3qLUycHLbT6IFs7UtaCq.jpg",
-      "posterShape": "poster",
-      "description": "Unscrupulous boxing promoters, violent bookies, a Russian gangster, incompetent amateur robbers, and supposedly Jewish jewellers fight to track down a priceless stolen diamond.",
-      "genres": [
-        "Crime",
-        "Comedy"
-      ],
-      "releaseInfo": "2000",
-      "imdb_id": "tt0208092"
-    },
-    {
       "id": "tt6791350",
       "type": "movie",
       "name": "Guardians of the Galaxy Vol. 3",
@@ -75,20 +61,6 @@
       "imdb_id": "tt31050020"
     },
     {
-      "id": "tt6019206",
-      "type": "movie",
-      "name": "Kill Bill: The Whole Bloody Affair",
-      "poster": "https://image.tmdb.org/t/p/w500/nSOJfWJCdVFZQwXQA7RXn7FIIiY.jpg",
-      "posterShape": "poster",
-      "description": "A former assassin, known simply as The Bride, wakes from a coma four years after her jealous ex-lover Bill attempts to murder her on her wedding day. Fueled by an insatiable desire for revenge, she vows to get even with every person who contributed to the loss of her unborn child, her entire wedding party, and four years of her life.  After devising a hit list, The Bride sets off on her quest, enduring unspeakable injury and unscrupulous enemies.",
-      "genres": [
-        "Action",
-        "Crime"
-      ],
-      "releaseInfo": "2011",
-      "imdb_id": "tt6019206"
-    },
-    {
       "id": "tt1638355",
       "type": "movie",
       "name": "The Man from U.N.C.L.E.",
@@ -102,6 +74,50 @@
       ],
       "releaseInfo": "2015",
       "imdb_id": "tt1638355"
+    },
+    {
+      "id": "tt4912910",
+      "type": "movie",
+      "name": "Mission: Impossible - Fallout",
+      "poster": "https://image.tmdb.org/t/p/w500/AkJQpZp9WoNdj7pLYSj1L0RcMMN.jpg",
+      "posterShape": "poster",
+      "description": "When an IMF mission ends badly, the world is faced with dire consequences. As Ethan Hunt takes it upon himself to fulfill his original briefing, the CIA begin to question his loyalty and his motives. The IMF team find themselves in a race against time, hunted by assassins while trying to prevent a global catastrophe.",
+      "genres": [
+        "Action",
+        "Adventure"
+      ],
+      "releaseInfo": "2018",
+      "imdb_id": "tt4912910"
+    },
+    {
+      "id": "tt6334354",
+      "type": "movie",
+      "name": "The Suicide Squad",
+      "poster": "https://image.tmdb.org/t/p/w500/q61qEyssk2ku3okWICKArlAdhBn.jpg",
+      "posterShape": "poster",
+      "description": "Supervillains Harley Quinn, Bloodsport, Peacemaker and a collection of nutty cons at Belle Reve prison join the super-secret, super-shady Task Force X as they are dropped off at the remote, enemy-infused island of Corto Maltese.",
+      "genres": [
+        "Action",
+        "Comedy",
+        "Adventure"
+      ],
+      "releaseInfo": "2021",
+      "imdb_id": "tt6334354"
+    },
+    {
+      "id": "tt5950044",
+      "type": "movie",
+      "name": "Superman",
+      "poster": "https://image.tmdb.org/t/p/w500/ombsmhYUqR4qqOLOxAyr5V8hbyv.jpg",
+      "posterShape": "poster",
+      "description": "Superman, a journalist in Metropolis, embarks on a journey to reconcile his Kryptonian heritage with his human upbringing as Clark Kent.",
+      "genres": [
+        "Science Fiction",
+        "Adventure",
+        "Action"
+      ],
+      "releaseInfo": "2025",
+      "imdb_id": "tt5950044"
     },
     {
       "id": "tt0440963",
@@ -120,6 +136,21 @@
       "imdb_id": "tt0440963"
     },
     {
+      "id": "tt22084616",
+      "type": "movie",
+      "name": "Spider-Man: Brand New Day",
+      "poster": "https://image.tmdb.org/t/p/w500/bjiS5ipwxb9JFy3XRRN4OAilSeX.jpg",
+      "posterShape": "poster",
+      "description": "Fighting crime full-time as Spider-Man in a world that doesn't remember him—and the pressure of seeing his old friends move on without him—sparks a change in Peter Parker he may not have the power to control. But that transformation might also be the only thing that can stop a shocking new threat to the city and those he loves - a powerful villain no one can even see.",
+      "genres": [
+        "Science Fiction",
+        "Action",
+        "Adventure"
+      ],
+      "releaseInfo": "2026",
+      "imdb_id": "tt22084616"
+    },
+    {
       "id": "tt1950186",
       "type": "movie",
       "name": "Ford v Ferrari",
@@ -133,20 +164,6 @@
       ],
       "releaseInfo": "2019",
       "imdb_id": "tt1950186"
-    },
-    {
-      "id": "tt4912910",
-      "type": "movie",
-      "name": "Mission: Impossible - Fallout",
-      "poster": "https://image.tmdb.org/t/p/w500/AkJQpZp9WoNdj7pLYSj1L0RcMMN.jpg",
-      "posterShape": "poster",
-      "description": "When an IMF mission ends badly, the world is faced with dire consequences. As Ethan Hunt takes it upon himself to fulfill his original briefing, the CIA begin to question his loyalty and his motives. The IMF team find themselves in a race against time, hunted by assassins while trying to prevent a global catastrophe.",
-      "genres": [
-        "Action",
-        "Adventure"
-      ],
-      "releaseInfo": "2018",
-      "imdb_id": "tt4912910"
     },
     {
       "id": "tt1229238",
@@ -164,21 +181,6 @@
       "imdb_id": "tt1229238"
     },
     {
-      "id": "tt0378194",
-      "type": "movie",
-      "name": "Kill Bill: Vol. 2",
-      "poster": "https://image.tmdb.org/t/p/w500/2yhg0mZQMhDyvUQ4rG1IZ4oIA8L.jpg",
-      "posterShape": "poster",
-      "description": "The Bride unwaveringly continues on her roaring rampage of revenge against the band of assassins who had tried to kill her and her unborn child. She visits each of her former associates one-by-one, checking off the victims on her Death List Five until there's nothing left to do … but kill Bill.",
-      "genres": [
-        "Action",
-        "Crime",
-        "Thriller"
-      ],
-      "releaseInfo": "2004",
-      "imdb_id": "tt0378194"
-    },
-    {
       "id": "tt2250912",
       "type": "movie",
       "name": "Spider-Man: Homecoming",
@@ -192,21 +194,6 @@
       ],
       "releaseInfo": "2017",
       "imdb_id": "tt2250912"
-    },
-    {
-      "id": "tt0381061",
-      "type": "movie",
-      "name": "Casino Royale",
-      "poster": "https://image.tmdb.org/t/p/w500/lMrxYKKhd4lqRzwUHAy5gcx9PSO.jpg",
-      "posterShape": "poster",
-      "description": "Le Chiffre, a banker to the world's terrorists, is scheduled to participate in a high-stakes poker game in Montenegro, where he intends to use his winnings to establish his financial grip on the terrorist market. M sends Bond—on his maiden mission as a 00 Agent—to attend this game and prevent Le Chiffre from winning. With the help of Vesper Lynd and Felix Leiter, Bond enters the most important poker game in his already dangerous career.",
-      "genres": [
-        "Adventure",
-        "Action",
-        "Thriller"
-      ],
-      "releaseInfo": "2006",
-      "imdb_id": "tt0381061"
     },
     {
       "id": "tt3501632",
@@ -225,48 +212,19 @@
       "imdb_id": "tt3501632"
     },
     {
-      "id": "tt22084616",
+      "id": "tt10872600",
       "type": "movie",
-      "name": "Spider-Man: Brand New Day",
-      "poster": "https://image.tmdb.org/t/p/w500/bjiS5ipwxb9JFy3XRRN4OAilSeX.jpg",
+      "name": "Spider-Man: No Way Home",
+      "poster": "https://image.tmdb.org/t/p/w500/1g0dhYtq4irTY1GPXvft6k4YLjm.jpg",
       "posterShape": "poster",
-      "description": "Fighting crime full-time as Spider-Man in a world that doesn't remember him—and the pressure of seeing his old friends move on without him—sparks a change in Peter Parker he may not have the power to control. But that transformation might also be the only thing that can stop a shocking new threat to the city and those he loves - a powerful villain no one can even see.",
-      "genres": [
-        "Science Fiction",
-        "Action",
-        "Adventure"
-      ],
-      "releaseInfo": "2026",
-      "imdb_id": "tt22084616"
-    },
-    {
-      "id": "tt0266697",
-      "type": "movie",
-      "name": "Kill Bill: Vol. 1",
-      "poster": "https://image.tmdb.org/t/p/w500/v7TaX8kXMXs5yFFGR41guUDNcnB.jpg",
-      "posterShape": "poster",
-      "description": "An assassin is shot by her ruthless employer, Bill, and other members of their assassination circle – but she lives to plot her vengeance.",
+      "description": "Peter Parker is unmasked and no longer able to separate his normal life from the high-stakes of being a super-hero. When he asks for help from Doctor Strange the stakes become even more dangerous, forcing him to discover what it truly means to be Spider-Man.",
       "genres": [
         "Action",
-        "Crime"
-      ],
-      "releaseInfo": "2003",
-      "imdb_id": "tt0266697"
-    },
-    {
-      "id": "tt5950044",
-      "type": "movie",
-      "name": "Superman",
-      "poster": "https://image.tmdb.org/t/p/w500/ombsmhYUqR4qqOLOxAyr5V8hbyv.jpg",
-      "posterShape": "poster",
-      "description": "Superman, a journalist in Metropolis, embarks on a journey to reconcile his Kryptonian heritage with his human upbringing as Clark Kent.",
-      "genres": [
-        "Science Fiction",
         "Adventure",
-        "Action"
+        "Science Fiction"
       ],
-      "releaseInfo": "2025",
-      "imdb_id": "tt5950044"
+      "releaseInfo": "2021",
+      "imdb_id": "tt10872600"
     },
     {
       "id": "tt36413910",
@@ -283,19 +241,63 @@
       "imdb_id": "tt36413910"
     },
     {
-      "id": "tt1345836",
+      "id": "tt0381061",
       "type": "movie",
-      "name": "The Dark Knight Rises",
-      "poster": "https://image.tmdb.org/t/p/w500/hr0L2aueqlP2BYUblTTjmtn0hw4.jpg",
+      "name": "Casino Royale",
+      "poster": "https://image.tmdb.org/t/p/w500/lMrxYKKhd4lqRzwUHAy5gcx9PSO.jpg",
       "posterShape": "poster",
-      "description": "Following the death of District Attorney Harvey Dent, Batman assumes responsibility for Dent's crimes to protect the late attorney's reputation and is subsequently hunted by the Gotham City Police Department. Eight years later, Batman encounters the mysterious Selina Kyle and the villainous Bane, a new terrorist leader who overwhelms Gotham's finest. The Dark Knight resurfaces to protect a city that has branded him an enemy.",
+      "description": "Le Chiffre, a banker to the world's terrorists, is scheduled to participate in a high-stakes poker game in Montenegro, where he intends to use his winnings to establish his financial grip on the terrorist market. M sends Bond—on his maiden mission as a 00 Agent—to attend this game and prevent Le Chiffre from winning. With the help of Vesper Lynd and Felix Leiter, Bond enters the most important poker game in his already dangerous career.",
       "genres": [
+        "Adventure",
         "Action",
-        "Crime",
         "Thriller"
       ],
-      "releaseInfo": "2012",
-      "imdb_id": "tt1345836"
+      "releaseInfo": "2006",
+      "imdb_id": "tt0381061"
+    },
+    {
+      "id": "tt0478970",
+      "type": "movie",
+      "name": "Ant-Man",
+      "poster": "https://image.tmdb.org/t/p/w500/rQRnQfUl3kfp78nCWq8Ks04vnq1.jpg",
+      "posterShape": "poster",
+      "description": "Armed with the astonishing ability to shrink in scale but increase in strength, master thief Scott Lang must embrace his inner-hero and help his mentor, Doctor Hank Pym, protect the secret behind his spectacular Ant-Man suit from a new generation of towering threats. Against seemingly insurmountable obstacles, Pym and Lang must plan and pull off a heist that will save the world.",
+      "genres": [
+        "Science Fiction",
+        "Adventure",
+        "Action"
+      ],
+      "releaseInfo": "2015",
+      "imdb_id": "tt0478970"
+    },
+    {
+      "id": "tt0266697",
+      "type": "movie",
+      "name": "Kill Bill: Vol. 1",
+      "poster": "https://image.tmdb.org/t/p/w500/v7TaX8kXMXs5yFFGR41guUDNcnB.jpg",
+      "posterShape": "poster",
+      "description": "An assassin is shot by her ruthless employer, Bill, and other members of their assassination circle – but she lives to plot her vengeance.",
+      "genres": [
+        "Action",
+        "Crime"
+      ],
+      "releaseInfo": "2003",
+      "imdb_id": "tt0266697"
+    },
+    {
+      "id": "tt12593682",
+      "type": "movie",
+      "name": "Bullet Train",
+      "poster": "https://image.tmdb.org/t/p/w500/j8szC8OgrejDQjjMKSVXyaAjw3V.jpg",
+      "posterShape": "poster",
+      "description": "Unlucky assassin Ladybug is determined to do his job peacefully after one too many gigs gone off the rails. Fate, however, may have other plans, as Ladybug's latest mission puts him on a collision course with lethal adversaries from around the globe—all with connected, yet conflicting, objectives—on the world's fastest train.",
+      "genres": [
+        "Action",
+        "Comedy",
+        "Thriller"
+      ],
+      "releaseInfo": "2022",
+      "imdb_id": "tt12593682"
     }
   ]
 }

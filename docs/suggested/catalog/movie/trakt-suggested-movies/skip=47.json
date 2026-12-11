@@ -1,48 +1,6 @@
 {
   "metas": [
     {
-      "id": "tt3890160",
-      "type": "movie",
-      "name": "Baby Driver",
-      "poster": "https://image.tmdb.org/t/p/w500/tYzFuYXmT8LOYASlFCkaPiAFAl0.jpg",
-      "posterShape": "poster",
-      "description": "After being coerced into working for a crime boss, a young getaway driver finds himself taking part in a heist doomed to fail.",
-      "genres": [
-        "Action",
-        "Crime"
-      ],
-      "releaseInfo": "2017",
-      "imdb_id": "tt3890160"
-    },
-    {
-      "id": "tt8367814",
-      "type": "movie",
-      "name": "The Gentlemen",
-      "poster": "https://image.tmdb.org/t/p/w500/jtrhTYB7xSrJxR1vusu99nvnZ1g.jpg",
-      "posterShape": "poster",
-      "description": "American expat Mickey Pearson has built a highly profitable marijuana empire in London. When word gets out that he’s looking to cash out of the business forever it triggers plots, schemes, bribery and blackmail in an attempt to steal his domain out from under him.",
-      "genres": [
-        "Comedy",
-        "Crime"
-      ],
-      "releaseInfo": "2020",
-      "imdb_id": "tt8367814"
-    },
-    {
-      "id": "tt31434639",
-      "type": "movie",
-      "name": "Warfare",
-      "poster": "https://image.tmdb.org/t/p/w500/l39TlELomwysfsr37vrvCV6rmaQ.jpg",
-      "posterShape": "poster",
-      "description": "A platoon of Navy SEALs embarks on a dangerous mission in Ramadi, Iraq, with the chaos and brotherhood of war retold through their memories of the event.",
-      "genres": [
-        "War",
-        "Action"
-      ],
-      "releaseInfo": "2025",
-      "imdb_id": "tt31434639"
-    },
-    {
       "id": "tt0993846",
       "type": "movie",
       "name": "The Wolf of Wall Street",
@@ -73,36 +31,6 @@
       "imdb_id": "tt1392190"
     },
     {
-      "id": "tt15398776",
-      "type": "movie",
-      "name": "Oppenheimer",
-      "poster": "https://image.tmdb.org/t/p/w500/8Gxv8gSFCU0XGDykEGv7zR1n2ua.jpg",
-      "posterShape": "poster",
-      "description": "The story of J. Robert Oppenheimer's role in the development of the atomic bomb during World War II.",
-      "genres": [
-        "Drama",
-        "History",
-        "War"
-      ],
-      "releaseInfo": "2023",
-      "imdb_id": "tt15398776"
-    },
-    {
-      "id": "tt7349662",
-      "type": "movie",
-      "name": "BlacKkKlansman",
-      "poster": "https://image.tmdb.org/t/p/w500/8jxqAvSDoneSKRczaK8v9X5gqBp.jpg",
-      "posterShape": "poster",
-      "description": "Colorado Springs, late 1970s. Ron Stallworth, an African American police officer, and Flip Zimmerman, his Jewish colleague, run an undercover operation to infiltrate the Ku Klux Klan.",
-      "genres": [
-        "Crime",
-        "Drama",
-        "History"
-      ],
-      "releaseInfo": "2018",
-      "imdb_id": "tt7349662"
-    },
-    {
       "id": "tt0373469",
       "type": "movie",
       "name": "Kiss Kiss Bang Bang",
@@ -119,33 +47,36 @@
       "imdb_id": "tt0373469"
     },
     {
-      "id": "tt6924650",
+      "id": "tt0320661",
       "type": "movie",
-      "name": "Midway",
-      "poster": "https://image.tmdb.org/t/p/w500/hj8pyoNnynGeJTAbl7jcLZO8Uhx.jpg",
+      "name": "Kingdom of Heaven",
+      "poster": "https://image.tmdb.org/t/p/w500/2NaFdWy9hkM35vZB1hkqsnTcms8.jpg",
       "posterShape": "poster",
-      "description": "The story of the Battle of Midway, and the leaders and soldiers who used their instincts, fortitude and bravery to overcome massive odds.",
-      "genres": [
-        "War",
-        "History",
-        "Action"
-      ],
-      "releaseInfo": "2019",
-      "imdb_id": "tt6924650"
-    },
-    {
-      "id": "tt0264464",
-      "type": "movie",
-      "name": "Catch Me If You Can",
-      "poster": "https://image.tmdb.org/t/p/w500/ctjEj2xM32OvBXCq8zAdK3ZrsAj.jpg",
-      "posterShape": "poster",
-      "description": "A true story about Frank Abagnale Jr. who, before his 19th birthday, successfully conned millions of dollars worth of checks as a Pan Am pilot, doctor, and legal prosecutor. An FBI agent makes it his mission to put him behind bars. But Frank not only eludes capture, he revels in the pursuit.",
+      "description": "After his wife dies, a blacksmith named Balian is thrust into royalty, political intrigue and bloody holy wars during the Crusades.",
       "genres": [
         "Drama",
+        "Action",
+        "Adventure",
+        "History",
+        "War"
+      ],
+      "releaseInfo": "2005",
+      "imdb_id": "tt0320661"
+    },
+    {
+      "id": "tt4425200",
+      "type": "movie",
+      "name": "John Wick: Chapter 2",
+      "poster": "https://image.tmdb.org/t/p/w500/hXWBc0ioZP3cN4zCu6SN3YHXZVO.jpg",
+      "posterShape": "poster",
+      "description": "John Wick is forced out of retirement by a former associate looking to seize control of a shadowy international assassins’ guild. Bound by a blood oath to aid him, Wick travels to Rome and does battle against some of the world’s most dangerous killers.",
+      "genres": [
+        "Action",
+        "Thriller",
         "Crime"
       ],
-      "releaseInfo": "2002",
-      "imdb_id": "tt0264464"
+      "releaseInfo": "2017",
+      "imdb_id": "tt4425200"
     },
     {
       "id": "tt0499549",
@@ -163,34 +94,107 @@
       "imdb_id": "tt0499549"
     },
     {
-      "id": "tt0988045",
+      "id": "tt7349662",
       "type": "movie",
-      "name": "Sherlock Holmes",
-      "poster": "https://image.tmdb.org/t/p/w500/momkKuWburNTqKBF6ez7rvhYVhE.jpg",
+      "name": "BlacKkKlansman",
+      "poster": "https://image.tmdb.org/t/p/w500/8jxqAvSDoneSKRczaK8v9X5gqBp.jpg",
       "posterShape": "poster",
-      "description": "Eccentric consulting detective Sherlock Holmes and Doctor John Watson battle to bring down a new nemesis and unravel a deadly plot that could destroy England.",
+      "description": "Colorado Springs, late 1970s. Ron Stallworth, an African American police officer, and Flip Zimmerman, his Jewish colleague, run an undercover operation to infiltrate the Ku Klux Klan.",
       "genres": [
-        "Action",
-        "Mystery",
-        "Crime"
-      ],
-      "releaseInfo": "2009",
-      "imdb_id": "tt0988045"
-    },
-    {
-      "id": "tt7693316",
-      "type": "movie",
-      "name": "Devotion",
-      "poster": "https://image.tmdb.org/t/p/w500/26yQPXymbWeCLKwcmyL8dRjAzth.jpg",
-      "posterShape": "poster",
-      "description": "The harrowing true story of two elite US Navy fighter pilots during the Korean War. Their heroic sacrifices would ultimately make them the Navy's most celebrated wingmen.",
-      "genres": [
-        "War",
+        "Crime",
         "Drama",
         "History"
       ],
-      "releaseInfo": "2022",
-      "imdb_id": "tt7693316"
+      "releaseInfo": "2018",
+      "imdb_id": "tt7349662"
+    },
+    {
+      "id": "tt0264464",
+      "type": "movie",
+      "name": "Catch Me If You Can",
+      "poster": "https://image.tmdb.org/t/p/w500/ctjEj2xM32OvBXCq8zAdK3ZrsAj.jpg",
+      "posterShape": "poster",
+      "description": "A true story about Frank Abagnale Jr. who, before his 19th birthday, successfully conned millions of dollars worth of checks as a Pan Am pilot, doctor, and legal prosecutor. An FBI agent makes it his mission to put him behind bars. But Frank not only eludes capture, he revels in the pursuit.",
+      "genres": [
+        "Drama",
+        "Crime"
+      ],
+      "releaseInfo": "2002",
+      "imdb_id": "tt0264464"
+    },
+    {
+      "id": "tt30144839",
+      "type": "movie",
+      "name": "One Battle After Another",
+      "poster": "https://image.tmdb.org/t/p/w500/lbBWwxBht4JFP5PsuJ5onpMqugW.jpg",
+      "posterShape": "poster",
+      "description": "Washed-up revolutionary Bob exists in a state of stoned paranoia, surviving off-grid with his spirited, self-reliant daughter, Willa. When his evil nemesis resurfaces after 16 years and she goes missing, the former radical scrambles to find her, father and daughter both battling the consequences of his past.",
+      "genres": [
+        "Thriller",
+        "Crime",
+        "Comedy"
+      ],
+      "releaseInfo": "2025",
+      "imdb_id": "tt30144839"
+    },
+    {
+      "id": "tt19864802",
+      "type": "movie",
+      "name": "Land of Bad",
+      "poster": "https://image.tmdb.org/t/p/w500/h3jYanWMEJq6JJsCopy1h7cT2Hs.jpg",
+      "posterShape": "poster",
+      "description": "When a Delta Force special ops mission goes terribly wrong, Air Force drone pilot Reaper has 48 hours to remedy what has devolved into a wild rescue operation. With no weapons and no communication other than the drone above, the ground mission suddenly becomes a full-scale battle when the team is discovered by the enemy.",
+      "genres": [
+        "Action",
+        "War",
+        "Thriller"
+      ],
+      "releaseInfo": "2024",
+      "imdb_id": "tt19864802"
+    },
+    {
+      "id": "tt6924650",
+      "type": "movie",
+      "name": "Midway",
+      "poster": "https://image.tmdb.org/t/p/w500/hj8pyoNnynGeJTAbl7jcLZO8Uhx.jpg",
+      "posterShape": "poster",
+      "description": "The story of the Battle of Midway, and the leaders and soldiers who used their instincts, fortitude and bravery to overcome massive odds.",
+      "genres": [
+        "War",
+        "History",
+        "Action"
+      ],
+      "releaseInfo": "2019",
+      "imdb_id": "tt6924650"
+    },
+    {
+      "id": "tt1160419",
+      "type": "movie",
+      "name": "Dune",
+      "poster": "https://image.tmdb.org/t/p/w500/v1tRXZ4JtD2Iv6fjkPvT4GiwslV.jpg",
+      "posterShape": "poster",
+      "description": "Paul Atreides, a brilliant and gifted young man born into a great destiny beyond his understanding, must travel to the most dangerous planet in the universe to ensure the future of his family and his people. As malevolent forces explode into conflict over the planet's exclusive supply of the most precious resource in existence - a commodity capable of unlocking humanity's greatest potential - only those who can conquer their fear will survive.",
+      "genres": [
+        "Science Fiction",
+        "Adventure"
+      ],
+      "releaseInfo": "2021",
+      "imdb_id": "tt1160419"
+    },
+    {
+      "id": "tt36042156",
+      "type": "movie",
+      "name": "The Punisher: One Last Kill",
+      "poster": "https://image.tmdb.org/t/p/w500/qQclTgLMDvGBuUBFGHRipxkEwWR.jpg",
+      "posterShape": "poster",
+      "description": "As Frank Castle searches for meaning beyond revenge, an unexpected force pulls him back into the fight.",
+      "genres": [
+        "Action",
+        "Drama",
+        "Crime"
+      ],
+      "releaseInfo": "2026",
+      "imdb_id": "tt36042156"
     }
   ]
 }
