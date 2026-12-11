@@ -1,184 +1,6 @@
 {
   "metas": [
     {
-      "id": "tt30144839",
-      "type": "movie",
-      "name": "One Battle After Another",
-      "poster": "https://image.tmdb.org/t/p/w500/lbBWwxBht4JFP5PsuJ5onpMqugW.jpg",
-      "posterShape": "poster",
-      "description": "Washed-up revolutionary Bob exists in a state of stoned paranoia, surviving off-grid with his spirited, self-reliant daughter, Willa. When his evil nemesis resurfaces after 16 years and she goes missing, the former radical scrambles to find her, father and daughter both battling the consequences of his past.",
-      "genres": [
-        "Thriller",
-        "Crime",
-        "Comedy"
-      ],
-      "releaseInfo": "2025",
-      "imdb_id": "tt30144839"
-    },
-    {
-      "id": "tt15574124",
-      "type": "movie",
-      "name": "Peaky Blinders: The Immortal Man",
-      "poster": "https://image.tmdb.org/t/p/w500/gRMalasZEzsZi4w2VFuYusfSfqf.jpg",
-      "posterShape": "poster",
-      "description": "After his estranged son gets embroiled in a Nazi plot, self-exiled gangster Tommy Shelby must return to Birmingham to save his family — and his nation.",
-      "genres": [
-        "Crime",
-        "Drama"
-      ],
-      "releaseInfo": "2026",
-      "imdb_id": "tt15574124"
-    },
-    {
-      "id": "tt19864802",
-      "type": "movie",
-      "name": "Land of Bad",
-      "poster": "https://image.tmdb.org/t/p/w500/h3jYanWMEJq6JJsCopy1h7cT2Hs.jpg",
-      "posterShape": "poster",
-      "description": "When a Delta Force special ops mission goes terribly wrong, Air Force drone pilot Reaper has 48 hours to remedy what has devolved into a wild rescue operation. With no weapons and no communication other than the drone above, the ground mission suddenly becomes a full-scale battle when the team is discovered by the enemy.",
-      "genres": [
-        "Action",
-        "War",
-        "Thriller"
-      ],
-      "releaseInfo": "2024",
-      "imdb_id": "tt19864802"
-    },
-    {
-      "id": "tt15799564",
-      "type": "movie",
-      "name": "Wild Horse Nine",
-      "poster": "https://image.tmdb.org/t/p/w500/dNJFRtVg3xLQ7dbNIQ55cmmIniD.jpg",
-      "posterShape": "poster",
-      "description": "Shortly before the 1973 Chilean coup, CIA agents Chris and Lee are dispatched from Santiago to Easter Island by their bureau chief, MJ. Amongst the Island's iconic statues, and as the longtime partners wrestle with their dark pasts and present conspiracies, Chris's newfound bond with a pair of rebellious students threatens to send everyone’s trip to this remote paradise sideways.",
-      "genres": [
-        "Comedy",
-        "Crime",
-        "Thriller"
-      ],
-      "releaseInfo": "2026",
-      "imdb_id": "tt15799564"
-    },
-    {
-      "id": "tt1392190",
-      "type": "movie",
-      "name": "Mad Max: Fury Road",
-      "poster": "https://image.tmdb.org/t/p/w500/ulcAi4dKpAjHwYGS08vNyx9H6I9.jpg",
-      "posterShape": "poster",
-      "description": "An apocalyptic story set in the furthest reaches of our planet, in a stark desert landscape where humanity is broken, and most everyone is crazed fighting for the necessities of life. Within this world exist two rebels on the run who just might be able to restore order.",
-      "genres": [
-        "Action",
-        "Adventure",
-        "Science Fiction"
-      ],
-      "releaseInfo": "2015",
-      "imdb_id": "tt1392190"
-    },
-    {
-      "id": "tt2543164",
-      "type": "movie",
-      "name": "Arrival",
-      "poster": "https://image.tmdb.org/t/p/w500/pEzNVQfdzYDzVK0XqxERIw2x2se.jpg",
-      "posterShape": "poster",
-      "description": "Taking place after alien crafts land around the world, an expert linguist is recruited by the military to determine whether they come in peace or are a threat.",
-      "genres": [
-        "Drama",
-        "Science Fiction",
-        "Mystery"
-      ],
-      "releaseInfo": "2016",
-      "imdb_id": "tt2543164"
-    },
-    {
-      "id": "tt5431890",
-      "type": "movie",
-      "name": "Official Secrets",
-      "poster": "https://image.tmdb.org/t/p/w500/lyCGqSkT3PqLYQXiWs4FCVJBAYW.jpg",
-      "posterShape": "poster",
-      "description": "The true story of British intelligence whistleblower Katharine Gun who—prior to the 2003 Iraq invasion—leaked a top-secret NSA memo exposing a joint US-UK illegal spying operation against members of the UN Security Council. The memo proposed blackmailing member states into voting for war.",
-      "genres": [
-        "Thriller",
-        "History",
-        "Drama"
-      ],
-      "releaseInfo": "2019",
-      "imdb_id": "tt5431890"
-    },
-    {
-      "id": "tt29028515",
-      "type": "movie",
-      "name": "Wasteman",
-      "poster": "https://image.tmdb.org/t/p/w500/lKK9ImwpoTCwDZKgYpjIIJCnlf0.jpg",
-      "posterShape": "poster",
-      "description": "Taylor's hopes for a fresh start post-parole are jeopardised by cellmate Dee's arrival. As Dee takes Taylor under his wing, a vicious attack tests their bond, forcing Taylor to choose between protecting Dee and his own chances at freedom.",
-      "genres": [
-        "Crime",
-        "Drama",
-        "Thriller"
-      ],
-      "releaseInfo": "2026",
-      "imdb_id": "tt29028515"
-    },
-    {
-      "id": "tt31434639",
-      "type": "movie",
-      "name": "Warfare",
-      "poster": "https://image.tmdb.org/t/p/w500/l39TlELomwysfsr37vrvCV6rmaQ.jpg",
-      "posterShape": "poster",
-      "description": "A platoon of Navy SEALs embarks on a dangerous mission in Ramadi, Iraq, with the chaos and brotherhood of war retold through their memories of the event.",
-      "genres": [
-        "War",
-        "Action"
-      ],
-      "releaseInfo": "2025",
-      "imdb_id": "tt31434639"
-    },
-    {
-      "id": "tt0416449",
-      "type": "movie",
-      "name": "300",
-      "poster": "https://image.tmdb.org/t/p/w500/h7Lcio0c9ohxPhSZg42eTlKIVVY.jpg",
-      "posterShape": "poster",
-      "description": "A story very loosely based the 480 B.C. Battle of Thermopylae, where the King of Sparta led his army against the advancing Persians.",
-      "genres": [
-        "Action",
-        "Adventure",
-        "War"
-      ],
-      "releaseInfo": "2007",
-      "imdb_id": "tt0416449"
-    },
-    {
-      "id": "tt7693316",
-      "type": "movie",
-      "name": "Devotion",
-      "poster": "https://image.tmdb.org/t/p/w500/26yQPXymbWeCLKwcmyL8dRjAzth.jpg",
-      "posterShape": "poster",
-      "description": "The harrowing true story of two elite US Navy fighter pilots during the Korean War. Their heroic sacrifices would ultimately make them the Navy's most celebrated wingmen.",
-      "genres": [
-        "War",
-        "Drama",
-        "History"
-      ],
-      "releaseInfo": "2022",
-      "imdb_id": "tt7693316"
-    },
-    {
-      "id": "tt6924650",
-      "type": "movie",
-      "name": "Midway",
-      "poster": "https://image.tmdb.org/t/p/w500/hj8pyoNnynGeJTAbl7jcLZO8Uhx.jpg",
-      "posterShape": "poster",
-      "description": "The story of the Battle of Midway, and the leaders and soldiers who used their instincts, fortitude and bravery to overcome massive odds.",
-      "genres": [
-        "War",
-        "History",
-        "Action"
-      ],
-      "releaseInfo": "2019",
-      "imdb_id": "tt6924650"
-    },
-    {
       "id": "tt0945513",
       "type": "movie",
       "name": "Source Code",
@@ -207,21 +29,6 @@
       ],
       "releaseInfo": "2019",
       "imdb_id": "tt8579674"
-    },
-    {
-      "id": "tt12758060",
-      "type": "movie",
-      "name": "Tetris",
-      "poster": "https://image.tmdb.org/t/p/w500/4F2QwCOYHJJjecSvdOjStuVLkpu.jpg",
-      "posterShape": "poster",
-      "description": "In 1988, American video game salesman Henk Rogers discovers the video game Tetris. When he sets out to bring the game to the world, he enters a dangerous web of lies and corruption behind the Iron Curtain.",
-      "genres": [
-        "Thriller",
-        "History",
-        "Drama"
-      ],
-      "releaseInfo": "2023",
-      "imdb_id": "tt12758060"
     },
     {
       "id": "tt5726616",
@@ -265,6 +72,19 @@
       ],
       "releaseInfo": "2022",
       "imdb_id": "tt12003946"
+    },
+    {
+      "id": "tt1226774",
+      "type": "movie",
+      "name": "In the Loop",
+      "poster": "https://image.tmdb.org/t/p/w500/jL6txnziFSeEifQkqnPBtaPaiXU.jpg",
+      "posterShape": "poster",
+      "description": "The US President and the UK Prime Minister are planning on launching a war in the Middle East, but—behind the scenes—government officials and advisers are either promoting the war or are trying to prevent it.",
+      "genres": [
+        "Comedy"
+      ],
+      "releaseInfo": "2009",
+      "imdb_id": "tt1226774"
     },
     {
       "id": "tt33296751",

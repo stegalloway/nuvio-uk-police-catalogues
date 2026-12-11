@@ -1,33 +1,3 @@
 {
-  "metas": [
-    {
-      "id": "tt12003946",
-      "type": "movie",
-      "name": "Violent Night",
-      "poster": "https://image.tmdb.org/t/p/w500/e8CpMgdyihz9Td7amQDqubPuzfN.jpg",
-      "posterShape": "poster",
-      "description": "When a team of mercenaries breaks into a wealthy family compound on Christmas Eve, taking everyone inside hostage, the team isn’t prepared for a surprise combatant: Santa Claus is on the grounds, and he’s about to show why this Nick is no saint.",
-      "genres": [
-        "Action",
-        "Comedy"
-      ],
-      "releaseInfo": "2022",
-      "imdb_id": "tt12003946"
-    },
-    {
-      "id": "tt33296751",
-      "type": "movie",
-      "name": "Tuner",
-      "poster": "https://image.tmdb.org/t/p/w500/5OvA3i9wZs5jHu0DCrfmXlzAM67.jpg",
-      "posterShape": "poster",
-      "description": "A gifted piano tuner's meticulous skills for tuning pianos lead him to discover an unexpected aptitude for cracking safes, turning his life upside down.",
-      "genres": [
-        "Crime",
-        "Romance",
-        "Music"
-      ],
-      "releaseInfo": "2026",
-      "imdb_id": "tt33296751"
-    }
-  ]
+  "metas": []
 }

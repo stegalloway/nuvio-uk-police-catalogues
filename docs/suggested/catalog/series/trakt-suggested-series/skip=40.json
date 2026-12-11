@@ -1,64 +1,6 @@
 {
   "metas": [
     {
-      "id": "tt2017109",
-      "type": "series",
-      "name": "Banshee",
-      "poster": "https://image.tmdb.org/t/p/w500/5nXFiz8Rn8eezVjSTZBd7HmnF1G.jpg",
-      "posterShape": "poster",
-      "description": "Banshee is an American drama television series set in a small town in Pennsylvania Amish country and features an enigmatic ex-con posing as a murdered sheriff who imposes his own brand of justice while also cooking up plans that serve his own interests.",
-      "genres": [
-        "Crime",
-        "Drama"
-      ],
-      "releaseInfo": "2013",
-      "imdb_id": "tt2017109"
-    },
-    {
-      "id": "tt6486762",
-      "type": "series",
-      "name": "The Continental: From the World of John Wick",
-      "poster": "https://image.tmdb.org/t/p/w500/2urdwqEL9FRkGMKAkhfvWTALG00.jpg",
-      "posterShape": "poster",
-      "description": "The origin behind the iconic hotel-for-assassins through the eyes and actions of a young Winston Scott, as he's dragged into the Hell-scape of 1970's New York City to face a past he thought he'd left behind. Winston charts a deadly course through the hotel's mysterious underworld in a harrowing attempt to seize the hotel where he will eventually take his future throne.",
-      "genres": [
-        "Crime",
-        "Drama",
-        "Action & Adventure"
-      ],
-      "releaseInfo": "2023",
-      "imdb_id": "tt6486762"
-    },
-    {
-      "id": "tt2802850",
-      "type": "series",
-      "name": "Fargo",
-      "poster": "https://image.tmdb.org/t/p/w500/a3VW6khsyUVKrG0GBCWFG3NzWPX.jpg",
-      "posterShape": "poster",
-      "description": "A close-knit anthology series dealing with stories involving malice, violence and murder based in and around Minnesota.",
-      "genres": [
-        "Crime",
-        "Drama"
-      ],
-      "releaseInfo": "2014",
-      "imdb_id": "tt2802850"
-    },
-    {
-      "id": "tt33043892",
-      "type": "series",
-      "name": "Dexter: Resurrection",
-      "poster": "https://image.tmdb.org/t/p/w500/o2Oyi3boT100bY5kCP4MBiTeetO.jpg",
-      "posterShape": "poster",
-      "description": "Set 10 weeks after Dexter: New Blood, Dexter Morgan chases a missing Harrison to New York City, where Captain Angel Batista is hot on their trail from way down in Miami.",
-      "genres": [
-        "Crime",
-        "Drama",
-        "Mystery"
-      ],
-      "releaseInfo": "2025",
-      "imdb_id": "tt33043892"
-    },
-    {
       "id": "tt32268630",
       "type": "series",
       "name": "Sheriff Country",
@@ -71,6 +13,20 @@
       ],
       "releaseInfo": "2025",
       "imdb_id": "tt32268630"
+    },
+    {
+      "id": "tt6964748",
+      "type": "series",
+      "name": "Alex Rider",
+      "poster": "https://image.tmdb.org/t/p/w500/7VkzkvA0XckUClWrlkt4fnmTrkL.jpg",
+      "posterShape": "poster",
+      "description": "Alex Rider is an ordinary teenager enlisted to work on behalf of MI6, where he uses skills he didn't know he had to become an extraordinary spy.",
+      "genres": [
+        "Drama",
+        "Action & Adventure"
+      ],
+      "releaseInfo": "2020",
+      "imdb_id": "tt6964748"
     },
     {
       "id": "tt8014982",
@@ -87,34 +43,6 @@
       "imdb_id": "tt8014982"
     },
     {
-      "id": "tt0460627",
-      "type": "series",
-      "name": "Bones",
-      "poster": "https://image.tmdb.org/t/p/w500/eyTu5c8LniVciRZIOSHTvvkkgJa.jpg",
-      "posterShape": "poster",
-      "description": "Dr. Temperance Brennan and her colleagues at the Jeffersonian's Medico-Legal Lab assist Special Agent Seeley Booth with murder investigations when the remains are so badly decomposed, burned or destroyed that the standard identification methods are useless.",
-      "genres": [
-        "Crime",
-        "Drama"
-      ],
-      "releaseInfo": "2005",
-      "imdb_id": "tt0460627"
-    },
-    {
-      "id": "tt1439741",
-      "type": "series",
-      "name": "Human Target",
-      "poster": "https://image.tmdb.org/t/p/w500/28DQmHuzVetpvq3dcK0snfEXflG.jpg",
-      "posterShape": "poster",
-      "description": "It takes a brave, selfless man to make himself a \"human target\" in order to save the lives of those in danger. Based on the popular DC Comics comic book and graphic novel, Human Target is a full-throttle action drama centered on Christopher Chance, a unique private contractor/security expert/bodyguard hired to protect.",
-      "genres": [
-        "Action & Adventure",
-        "Drama"
-      ],
-      "releaseInfo": "2010",
-      "imdb_id": "tt1439741"
-    },
-    {
       "id": "tt3340712",
       "type": "series",
       "name": "19-2",
@@ -127,20 +55,6 @@
       ],
       "releaseInfo": "2014",
       "imdb_id": "tt3340712"
-    },
-    {
-      "id": "tt6964748",
-      "type": "series",
-      "name": "Alex Rider",
-      "poster": "https://image.tmdb.org/t/p/w500/7VkzkvA0XckUClWrlkt4fnmTrkL.jpg",
-      "posterShape": "poster",
-      "description": "Alex Rider is an ordinary teenager enlisted to work on behalf of MI6, where he uses skills he didn't know he had to become an extraordinary spy.",
-      "genres": [
-        "Drama",
-        "Action & Adventure"
-      ],
-      "releaseInfo": "2020",
-      "imdb_id": "tt6964748"
     },
     {
       "id": "tt5743796",
@@ -159,19 +73,19 @@
       "imdb_id": "tt5743796"
     },
     {
-      "id": "tt5348176",
+      "id": "tt31512256",
       "type": "series",
-      "name": "Barry",
-      "poster": "https://image.tmdb.org/t/p/w500/j1XpwD11f0BAEI7pX6UdMhUVX2F.jpg",
+      "name": "NCIS: Tony & Ziva",
+      "poster": "https://image.tmdb.org/t/p/w500/zNIANQsAs2kbxbzbTTe5dTBzhKe.jpg",
       "posterShape": "poster",
-      "description": "A hit man from the Midwest moves to Los Angeles and gets caught up in the city's theatre arts scene.",
+      "description": "When his security company is attacked, Tony and Ziva must go on the run across Europe, try to figure out who is after them and maybe even learn to trust each other again so that they can finally have their unconventional happily ever after.",
       "genres": [
-        "Comedy",
-        "Crime",
-        "Drama"
+        "Action & Adventure",
+        "Drama",
+        "Crime"
       ],
-      "releaseInfo": "2018",
-      "imdb_id": "tt5348176"
+      "releaseInfo": "2025",
+      "imdb_id": "tt31512256"
     },
     {
       "id": "tt6794990",
@@ -189,19 +103,18 @@
       "imdb_id": "tt6794990"
     },
     {
-      "id": "tt0773262",
+      "id": "tt35707374",
       "type": "series",
-      "name": "Dexter",
-      "poster": "https://image.tmdb.org/t/p/w500/i8ORB1biusVy703lGxUi5Rle6zA.jpg",
+      "name": "Memory of a Killer",
+      "poster": "https://image.tmdb.org/t/p/w500/3kpXrWW6gmlngwgSa52IhBpjPuz.jpg",
       "posterShape": "poster",
-      "description": "Dexter Morgan, a blood spatter pattern analyst for the Miami Metro Police also leads a secret life as a serial killer, hunting down criminals who have slipped through the cracks of justice.",
+      "description": "Angelo Doyle lives two totally separate lives — fearsome NYC hitman and sleepy upstate Cooperstown photocopier salesman and father. Both of them are threatened when he is diagnosed with Alzheimer's, a disease he already lost his older brother to.",
       "genres": [
         "Crime",
-        "Drama",
-        "Mystery"
+        "Drama"
       ],
-      "releaseInfo": "2006",
-      "imdb_id": "tt0773262"
+      "releaseInfo": "2026",
+      "imdb_id": "tt35707374"
     },
     {
       "id": "tt0364845",
@@ -219,77 +132,158 @@
       "imdb_id": "tt0364845"
     },
     {
-      "id": "tt35707374",
+      "id": "tt0773262",
       "type": "series",
-      "name": "Memory of a Killer",
-      "poster": "https://image.tmdb.org/t/p/w500/3kpXrWW6gmlngwgSa52IhBpjPuz.jpg",
+      "name": "Dexter",
+      "poster": "https://image.tmdb.org/t/p/w500/i8ORB1biusVy703lGxUi5Rle6zA.jpg",
       "posterShape": "poster",
-      "description": "Angelo Doyle lives two totally separate lives — fearsome NYC hitman and sleepy upstate Cooperstown photocopier salesman and father. Both of them are threatened when he is diagnosed with Alzheimer's, a disease he already lost his older brother to.",
+      "description": "Dexter Morgan, a blood spatter pattern analyst for the Miami Metro Police also leads a secret life as a serial killer, hunting down criminals who have slipped through the cracks of justice.",
       "genres": [
         "Crime",
-        "Drama"
+        "Drama",
+        "Mystery"
+      ],
+      "releaseInfo": "2006",
+      "imdb_id": "tt0773262"
+    },
+    {
+      "id": "tt15469618",
+      "type": "series",
+      "name": "Bad Sisters",
+      "poster": "https://image.tmdb.org/t/p/w500/z63D1Y8udrrFOhLFCT9YElcTr0w.jpg",
+      "posterShape": "poster",
+      "description": "The tight-knit Garvey sisters have always looked out for one another. But when the toxic brother-in-law they all wanted dead actually dies, it turns their lives upside down and tests their bond like nothing before.",
+      "genres": [
+        "Drama",
+        "Crime"
+      ],
+      "releaseInfo": "2022",
+      "imdb_id": "tt15469618"
+    },
+    {
+      "id": "tt2188671",
+      "type": "series",
+      "name": "Bates Motel",
+      "poster": "https://image.tmdb.org/t/p/w500/xXKcfZE7ulYxgjjYv51s0zDG69s.jpg",
+      "posterShape": "poster",
+      "description": "A \"contemporary prequel\" to the 1960 film Psycho, depicting the life of Norman Bates and his mother Norma prior to the events portrayed in Hitchcock's film, albeit in a different fictional town and in a modern setting. The series begins after the death of Norma's husband, when she purchases a motel located in a coastal Oregon town so she and Norman can start a new life.",
+      "genres": [
+        "Drama",
+        "Crime",
+        "Mystery"
+      ],
+      "releaseInfo": "2013",
+      "imdb_id": "tt2188671"
+    },
+    {
+      "id": "tt27331527",
+      "type": "series",
+      "name": "Man on Fire",
+      "poster": "https://image.tmdb.org/t/p/w500/9cZzmT8rhBXbZ1QFBPs3ggABYB3.jpg",
+      "posterShape": "poster",
+      "description": "Haunted by his past and hunted by his enemies, a Special Forces veteran fights to keep a teenage girl alive on the deadly streets of Rio de Janeiro.",
+      "genres": [
+        "Action & Adventure",
+        "Crime"
       ],
       "releaseInfo": "2026",
-      "imdb_id": "tt35707374"
+      "imdb_id": "tt27331527"
     },
     {
-      "id": "tt5722298",
+      "id": "tt0118437",
       "type": "series",
-      "name": "Private Eyes",
-      "poster": "https://image.tmdb.org/t/p/w500/yPt9IuY2D8g6Lpwh8O8wCDixzt9.jpg",
+      "name": "The Practice",
+      "poster": "https://image.tmdb.org/t/p/w500/7OKZSUIWhjFP0F2s478zTrAYwDB.jpg",
       "posterShape": "poster",
-      "description": "Ex-pro hockey player Matt Shade irrevocably changes his life when he teams up with fierce P.I. Angie Everett to form an unlikely investigative powerhouse.",
+      "description": "A provocative legal drama focused on young associates at a bare-bones Boston firm and their scrappy boss, Bobby Donnell. The show's forte is its storylines about “people who walk a moral tightrope.”",
       "genres": [
-        "Crime",
-        "Drama",
-        "Comedy"
+        "Drama"
       ],
-      "releaseInfo": "2016",
-      "imdb_id": "tt5722298"
+      "releaseInfo": "1997",
+      "imdb_id": "tt0118437"
     },
     {
-      "id": "tt3647998",
+      "id": "tt1442065",
       "type": "series",
-      "name": "Taboo",
-      "poster": "https://image.tmdb.org/t/p/w500/om1wVOuEtwH3krHutIWO9sJzkS5.jpg",
+      "name": "Rookie Blue",
+      "poster": "https://image.tmdb.org/t/p/w500/rUINbQ8JKiQwN9g9PYJ6Nu0Iap1.jpg",
       "posterShape": "poster",
-      "description": "Adventurer James Keziah Delaney returns to London from Africa in 1814 along with fourteen stolen diamonds to seek vengeance after the death of his father.",
+      "description": "Ambitious young cops try to prove themselves in their high-stakes careers, in which the smallest mistake can have deadly consequences. At the core of the close-knit group is perfectionist Andy McNally, whose father was a homicide detective before he burned out on the job. The series follows Andy and her four colleagues -- Dov Epstein, Gail Peck, Traci Nash and Chris Diaz -- as they experience the trials, triumphs and tribulations of police work, as well as its effect on their personal lives.",
+      "genres": [
+        "Drama",
+        "Crime"
+      ],
+      "releaseInfo": "2010",
+      "imdb_id": "tt1442065"
+    },
+    {
+      "id": "tt17491088",
+      "type": "series",
+      "name": "The Diplomat",
+      "poster": "https://image.tmdb.org/t/p/w500/cUy0ZYme43lop08nOtbQLWL0dX.jpg",
+      "posterShape": "poster",
+      "description": "Amid an international crisis, a US diplomat contends with her high-profile job as ambassador to the UK and her strained marriage to a political star.",
+      "genres": [
+        "Drama",
+        "War & Politics"
+      ],
+      "releaseInfo": "2023",
+      "imdb_id": "tt17491088"
+    },
+    {
+      "id": "tt15203646",
+      "type": "series",
+      "name": "Bad Monkey",
+      "poster": "https://image.tmdb.org/t/p/w500/6M74FnsJEB2cl6w5tUMKgxvmUSm.jpg",
+      "posterShape": "poster",
+      "description": "A detective turned restaurant inspector in Southern Florida is pulled into a world of greed and corruption after a tourist finds a severed arm while fishing. And yes, there's a monkey.",
+      "genres": [
+        "Comedy",
+        "Crime"
+      ],
+      "releaseInfo": "2024",
+      "imdb_id": "tt15203646"
+    },
+    {
+      "id": "tt0460690",
+      "type": "series",
+      "name": "The Unit",
+      "poster": "https://image.tmdb.org/t/p/w500/ftwhXqizcVRo4pgqFnTysR9tAIM.jpg",
+      "posterShape": "poster",
+      "description": "A covert team of special forces operatives risk their lives on undercover missions around the globe, while their wives maintain the homefront, protecting their husbands' secrets.",
+      "genres": [
+        "Action & Adventure",
+        "Drama"
+      ],
+      "releaseInfo": "2006",
+      "imdb_id": "tt0460690"
+    },
+    {
+      "id": "tt23148340",
+      "type": "series",
+      "name": "Crystal Lake",
+      "poster": "https://image.tmdb.org/t/p/w500/3ENhExiD2fcjk5FX0AcAXcvLu9N.jpg",
+      "posterShape": "poster",
+      "description": "Single mother Pam Voorhees has been unable to shake her grief after her young, sickly son Jason tragically drowned in the town lake almost a year before. When two strangers arrive at Pam's door digging into her past, a disturbing chain of events is set into motion, leaving the townspeople of Crystal Lake wondering: just who is Pam Voorhees?",
       "genres": [
         "Drama",
         "Mystery"
       ],
-      "releaseInfo": "2017",
-      "imdb_id": "tt3647998"
+      "releaseInfo": "2026",
+      "imdb_id": "tt23148340"
     },
     {
-      "id": "tt0368479",
+      "id": "tt6437276",
       "type": "series",
-      "name": "Cold Case",
-      "poster": "https://image.tmdb.org/t/p/w500/5dmiNE8UdAqIyjjwZZWsjMhhV0b.jpg",
+      "name": "For the People",
+      "poster": "https://image.tmdb.org/t/p/w500/a8QtXdn8d6yyoaCH2m5ZVrlJczk.jpg",
       "posterShape": "poster",
-      "description": "The Philadelphia homicide squad's lone female detective finds her calling when she is assigned cases that have never been solved. Detective Lilly Rush combines her natural instincts with the updated technology available today to bring about justice for all the victims she can.",
+      "description": "Brand new lawyers work for both the defense and the prosecution as they handle the most high profile and high stakes cases in the country – all as their personal lives intersect.",
       "genres": [
-        "Crime",
-        "Drama",
-        "Mystery"
+        "Drama"
       ],
-      "releaseInfo": "2003",
-      "imdb_id": "tt0368479"
-    },
-    {
-      "id": "tt8332798",
-      "type": "series",
-      "name": "Long Bright River",
-      "poster": "https://image.tmdb.org/t/p/w500/tQHOmmDXtDSsmXn55GcdtSOLMAc.jpg",
-      "posterShape": "poster",
-      "description": "A police officer patrols a Philadelphia neighborhood hard-hit by the opioid crisis. When a series of murders begins in the neighborhood, Mickey realizes that her personal history might be related to the case.",
-      "genres": [
-        "Drama",
-        "Crime",
-        "Mystery"
-      ],
-      "releaseInfo": "2025",
-      "imdb_id": "tt8332798"
+      "releaseInfo": "2018",
+      "imdb_id": "tt6437276"
     }
   ]
 }
