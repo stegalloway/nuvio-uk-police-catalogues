@@ -1,3 +1,33 @@
 {
-  "metas": []
+  "metas": [
+    {
+      "id": "tt7587890",
+      "type": "series",
+      "name": "The Rookie",
+      "poster": "https://image.tmdb.org/t/p/w500/70kTz0OmjjZe7zHvIDrq2iKW7PJ.jpg",
+      "posterShape": "poster",
+      "description": "S9 E1 · Wed 6 Jan 2027\n\nStarting over isn't easy, especially for small-town guy John Nolan who, after a life-altering incident, is pursuing his dream of being an LAPD officer. As the force's oldest rookie, he's met with skepticism from some higher-ups who see him as just a walking midlife crisis.",
+      "genres": [
+        "Crime",
+        "Drama",
+        "Comedy"
+      ],
+      "releaseInfo": "Wed 6 Jan · S9 E1",
+      "imdb_id": "tt7587890"
+    },
+    {
+      "id": "tt26676904",
+      "type": "series",
+      "name": "Ballard",
+      "poster": "https://image.tmdb.org/t/p/w500/vHQGu6ducKC7JcDU6lqWyx7tWW5.jpg",
+      "posterShape": "poster",
+      "description": "On your watchlist · S2 E1 · Wed 24 Feb 2027 · start at S1 E1\n\nDetective Renée Ballard plunges into a web of murder and corruption as she hunts a ruthless serial killer and uncovers a sinister police conspiracy that threatens everything she stands for. With her own demons nipping at her heels, Ballard must outwit both criminals and colleagues to bring long-overdue justice to the victims and their families.",
+      "genres": [
+        "Drama",
+        "Crime"
+      ],
+      "releaseInfo": "Wed 24 Feb · S2 E1",
+      "imdb_id": "tt26676904"
+    }
+  ]
 }

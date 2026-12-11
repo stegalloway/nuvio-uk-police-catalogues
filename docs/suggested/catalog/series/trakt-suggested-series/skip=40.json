@@ -1,19 +1,18 @@
 {
   "metas": [
     {
-      "id": "tt3322312",
+      "id": "tt2017109",
       "type": "series",
-      "name": "Marvel's Daredevil",
-      "poster": "https://image.tmdb.org/t/p/w500/QWbPaDxiB6LW2LjASknzYBvjMj.jpg",
+      "name": "Banshee",
+      "poster": "https://image.tmdb.org/t/p/w500/5nXFiz8Rn8eezVjSTZBd7HmnF1G.jpg",
       "posterShape": "poster",
-      "description": "Lawyer-by-day Matt Murdock uses his heightened senses from being blinded as a young boy to fight crime at night on the streets of Hell’s Kitchen as Daredevil.",
+      "description": "Banshee is an American drama television series set in a small town in Pennsylvania Amish country and features an enigmatic ex-con posing as a murdered sheriff who imposes his own brand of justice while also cooking up plans that serve his own interests.",
       "genres": [
         "Crime",
-        "Drama",
-        "Action & Adventure"
+        "Drama"
       ],
-      "releaseInfo": "2015",
-      "imdb_id": "tt3322312"
+      "releaseInfo": "2013",
+      "imdb_id": "tt2017109"
     },
     {
       "id": "tt6486762",
@@ -31,18 +30,18 @@
       "imdb_id": "tt6486762"
     },
     {
-      "id": "tt37063558",
+      "id": "tt2802850",
       "type": "series",
-      "name": "R.J. Decker",
-      "poster": "https://image.tmdb.org/t/p/w500/iNOXveSqB5tUTmGKxp5flQuQ72f.jpg",
+      "name": "Fargo",
+      "poster": "https://image.tmdb.org/t/p/w500/a3VW6khsyUVKrG0GBCWFG3NzWPX.jpg",
       "posterShape": "poster",
-      "description": "Ex-con photographer RJ Decker becomes a PI in South Florida, solving strange cases with help from his journalist ex, her cop wife, and an enigmatic woman from his past who may help or destroy him.",
+      "description": "A close-knit anthology series dealing with stories involving malice, violence and murder based in and around Minnesota.",
       "genres": [
         "Crime",
-        "Mystery"
+        "Drama"
       ],
-      "releaseInfo": "2026",
-      "imdb_id": "tt37063558"
+      "releaseInfo": "2014",
+      "imdb_id": "tt2802850"
     },
     {
       "id": "tt33043892",
@@ -88,6 +87,48 @@
       "imdb_id": "tt8014982"
     },
     {
+      "id": "tt0460627",
+      "type": "series",
+      "name": "Bones",
+      "poster": "https://image.tmdb.org/t/p/w500/eyTu5c8LniVciRZIOSHTvvkkgJa.jpg",
+      "posterShape": "poster",
+      "description": "Dr. Temperance Brennan and her colleagues at the Jeffersonian's Medico-Legal Lab assist Special Agent Seeley Booth with murder investigations when the remains are so badly decomposed, burned or destroyed that the standard identification methods are useless.",
+      "genres": [
+        "Crime",
+        "Drama"
+      ],
+      "releaseInfo": "2005",
+      "imdb_id": "tt0460627"
+    },
+    {
+      "id": "tt1439741",
+      "type": "series",
+      "name": "Human Target",
+      "poster": "https://image.tmdb.org/t/p/w500/28DQmHuzVetpvq3dcK0snfEXflG.jpg",
+      "posterShape": "poster",
+      "description": "It takes a brave, selfless man to make himself a \"human target\" in order to save the lives of those in danger. Based on the popular DC Comics comic book and graphic novel, Human Target is a full-throttle action drama centered on Christopher Chance, a unique private contractor/security expert/bodyguard hired to protect.",
+      "genres": [
+        "Action & Adventure",
+        "Drama"
+      ],
+      "releaseInfo": "2010",
+      "imdb_id": "tt1439741"
+    },
+    {
+      "id": "tt3340712",
+      "type": "series",
+      "name": "19-2",
+      "poster": "https://image.tmdb.org/t/p/w500/3UVgpebTCmlW8URV1Y7KlN1mWJl.jpg",
+      "posterShape": "poster",
+      "description": "The day-to-day life of two unwilling partners of the Montreal Police Department, Officers Nick Barron and Ben Chartier. These two beat cops patrol the urban sprawl of downtown's 19th district, in cruiser No. 2. 19-2 is about the tensions and bonds that develop between two incompatible men of very different temperaments and life experiences. Over time, Nick and Ben's mistrust and antagonism for each other give way to moments of mutual respect and a wavering chance at a true partnership.",
+      "genres": [
+        "Crime",
+        "Drama"
+      ],
+      "releaseInfo": "2014",
+      "imdb_id": "tt3340712"
+    },
+    {
       "id": "tt6964748",
       "type": "series",
       "name": "Alex Rider",
@@ -100,6 +141,82 @@
       ],
       "releaseInfo": "2020",
       "imdb_id": "tt6964748"
+    },
+    {
+      "id": "tt5743796",
+      "type": "series",
+      "name": "Warrior",
+      "poster": "https://image.tmdb.org/t/p/w500/hR9qPFMI6BoR63XK6BBX5Ueghan.jpg",
+      "posterShape": "poster",
+      "description": "A gritty, action-packed crime drama set during the brutal Tong Wars of San Francisco’s Chinatown in the second half of the 19th century. The series follows Ah Sahm, a martial arts prodigy who immigrates from China to San Francisco under mysterious circumstances, and becomes a hatchet man for one of Chinatown’s most powerful tongs.",
+      "genres": [
+        "Crime",
+        "Drama",
+        "Action & Adventure",
+        "Western"
+      ],
+      "releaseInfo": "2019",
+      "imdb_id": "tt5743796"
+    },
+    {
+      "id": "tt5348176",
+      "type": "series",
+      "name": "Barry",
+      "poster": "https://image.tmdb.org/t/p/w500/j1XpwD11f0BAEI7pX6UdMhUVX2F.jpg",
+      "posterShape": "poster",
+      "description": "A hit man from the Midwest moves to Los Angeles and gets caught up in the city's theatre arts scene.",
+      "genres": [
+        "Comedy",
+        "Crime",
+        "Drama"
+      ],
+      "releaseInfo": "2018",
+      "imdb_id": "tt5348176"
+    },
+    {
+      "id": "tt6794990",
+      "type": "series",
+      "name": "Absentia",
+      "poster": "https://image.tmdb.org/t/p/w500/t3yVaAlmCLBwbqTrKGcWHwuCmkh.jpg",
+      "posterShape": "poster",
+      "description": "A missing FBI agent reappears six years after being declared dead.",
+      "genres": [
+        "Crime",
+        "Drama",
+        "Mystery"
+      ],
+      "releaseInfo": "2017",
+      "imdb_id": "tt6794990"
+    },
+    {
+      "id": "tt0773262",
+      "type": "series",
+      "name": "Dexter",
+      "poster": "https://image.tmdb.org/t/p/w500/i8ORB1biusVy703lGxUi5Rle6zA.jpg",
+      "posterShape": "poster",
+      "description": "Dexter Morgan, a blood spatter pattern analyst for the Miami Metro Police also leads a secret life as a serial killer, hunting down criminals who have slipped through the cracks of justice.",
+      "genres": [
+        "Crime",
+        "Drama",
+        "Mystery"
+      ],
+      "releaseInfo": "2006",
+      "imdb_id": "tt0773262"
+    },
+    {
+      "id": "tt0364845",
+      "type": "series",
+      "name": "NCIS",
+      "poster": "https://image.tmdb.org/t/p/w500/y4fGncqELtnvRQuwSpuH8LncZqU.jpg",
+      "posterShape": "poster",
+      "description": "From murder and espionage to terrorism and stolen submarines, a team of special agents investigates any crime that has any connection to Navy and Marine Corps personnel, regardless of rank or position.",
+      "genres": [
+        "Crime",
+        "Drama",
+        "Action & Adventure"
+      ],
+      "releaseInfo": "2003",
+      "imdb_id": "tt0364845"
     },
     {
       "id": "tt35707374",
@@ -116,176 +233,63 @@
       "imdb_id": "tt35707374"
     },
     {
-      "id": "tt5675620",
+      "id": "tt5722298",
       "type": "series",
-      "name": "Marvel's The Punisher",
-      "poster": "https://image.tmdb.org/t/p/w500/tM6xqRKXoloH9UchaJEyyRE9O1w.jpg",
+      "name": "Private Eyes",
+      "poster": "https://image.tmdb.org/t/p/w500/yPt9IuY2D8g6Lpwh8O8wCDixzt9.jpg",
       "posterShape": "poster",
-      "description": "A former Marine out to punish the criminals responsible for his family's murder finds himself ensnared in a military conspiracy.",
+      "description": "Ex-pro hockey player Matt Shade irrevocably changes his life when he teams up with fierce P.I. Angie Everett to form an unlikely investigative powerhouse.",
       "genres": [
-        "Action & Adventure",
         "Crime",
-        "Drama"
+        "Drama",
+        "Comedy"
       ],
-      "releaseInfo": "2017",
-      "imdb_id": "tt5675620"
+      "releaseInfo": "2016",
+      "imdb_id": "tt5722298"
     },
     {
-      "id": "tt32267726",
+      "id": "tt3647998",
       "type": "series",
-      "name": "The Girlfriend",
-      "poster": "https://image.tmdb.org/t/p/w500/ktrp3tdZ5IQpFux4nLy8z70bt3n.jpg",
+      "name": "Taboo",
+      "poster": "https://image.tmdb.org/t/p/w500/om1wVOuEtwH3krHutIWO9sJzkS5.jpg",
       "posterShape": "poster",
-      "description": "Laura has it all: a glittering career, a loving husband, and her precious son, Daniel. But her perfect life unravels when Daniel brings home Cherry, a girlfriend who changes everything. After a tense introduction, Laura becomes convinced Cherry is hiding something. Is she a manipulative social climber, or is Laura just paranoid? The truth is a matter of perspective.",
+      "description": "Adventurer James Keziah Delaney returns to London from Africa in 1814 along with fourteen stolen diamonds to seek vengeance after the death of his father.",
       "genres": [
         "Drama",
+        "Mystery"
+      ],
+      "releaseInfo": "2017",
+      "imdb_id": "tt3647998"
+    },
+    {
+      "id": "tt0368479",
+      "type": "series",
+      "name": "Cold Case",
+      "poster": "https://image.tmdb.org/t/p/w500/5dmiNE8UdAqIyjjwZZWsjMhhV0b.jpg",
+      "posterShape": "poster",
+      "description": "The Philadelphia homicide squad's lone female detective finds her calling when she is assigned cases that have never been solved. Detective Lilly Rush combines her natural instincts with the updated technology available today to bring about justice for all the victims she can.",
+      "genres": [
+        "Crime",
+        "Drama",
+        "Mystery"
+      ],
+      "releaseInfo": "2003",
+      "imdb_id": "tt0368479"
+    },
+    {
+      "id": "tt8332798",
+      "type": "series",
+      "name": "Long Bright River",
+      "poster": "https://image.tmdb.org/t/p/w500/tQHOmmDXtDSsmXn55GcdtSOLMAc.jpg",
+      "posterShape": "poster",
+      "description": "A police officer patrols a Philadelphia neighborhood hard-hit by the opioid crisis. When a series of murders begins in the neighborhood, Mickey realizes that her personal history might be related to the case.",
+      "genres": [
+        "Drama",
+        "Crime",
         "Mystery"
       ],
       "releaseInfo": "2025",
-      "imdb_id": "tt32267726"
-    },
-    {
-      "id": "tt11110622",
-      "type": "series",
-      "name": "White House Farm",
-      "poster": "https://image.tmdb.org/t/p/w500/xviAtCeJXRDxl4ClzIo1qyBhTLc.jpg",
-      "posterShape": "poster",
-      "description": "Factual drama based on the notorious White House Farm murders, and the ensuing police investigation and court case.",
-      "genres": [
-        "Crime",
-        "Drama"
-      ],
-      "releaseInfo": "2020",
-      "imdb_id": "tt11110622"
-    },
-    {
-      "id": "tt0429087",
-      "type": "series",
-      "name": "Shantaram",
-      "poster": "https://image.tmdb.org/t/p/w500/6FZCmmAdszkEFLAoibEuJPDhW40.jpg",
-      "posterShape": "poster",
-      "description": "Escaped convict Lin Ford flees to the teeming streets of 1980s Bombay, looking to disappear. Working as a medic for the city's poor and neglected, Lin finds unexpected love, connection, and courage on the long road to redemption.",
-      "genres": [
-        "Crime",
-        "Drama",
-        "Action & Adventure"
-      ],
-      "releaseInfo": "2022",
-      "imdb_id": "tt0429087"
-    },
-    {
-      "id": "tt2017109",
-      "type": "series",
-      "name": "Banshee",
-      "poster": "https://image.tmdb.org/t/p/w500/5nXFiz8Rn8eezVjSTZBd7HmnF1G.jpg",
-      "posterShape": "poster",
-      "description": "Banshee is an American drama television series set in a small town in Pennsylvania Amish country and features an enigmatic ex-con posing as a murdered sheriff who imposes his own brand of justice while also cooking up plans that serve his own interests.",
-      "genres": [
-        "Crime",
-        "Drama"
-      ],
-      "releaseInfo": "2013",
-      "imdb_id": "tt2017109"
-    },
-    {
-      "id": "tt17491088",
-      "type": "series",
-      "name": "The Diplomat",
-      "poster": "https://image.tmdb.org/t/p/w500/cUy0ZYme43lop08nOtbQLWL0dX.jpg",
-      "posterShape": "poster",
-      "description": "Amid an international crisis, a US diplomat contends with her high-profile job as ambassador to the UK and her strained marriage to a political star.",
-      "genres": [
-        "Drama",
-        "War & Politics"
-      ],
-      "releaseInfo": "2023",
-      "imdb_id": "tt17491088"
-    },
-    {
-      "id": "tt2393813",
-      "type": "series",
-      "name": "Graceland",
-      "poster": "https://image.tmdb.org/t/p/w500/oX3Hp4snTJH1chqnC8La0MkJJlZ.jpg",
-      "posterShape": "poster",
-      "description": "In Southern California, a beachfront property was seized and turned into a residence for undercover cops. They are all top agents of the DEA, FBI, and Customs and they are living in this house unofficially known as \"Graceland\". Coming of a new graduating at the top of his class, FBI rookie, Mike Warren, could make the life of a legendary FBI agent Paul Briggs and the others, more complicated or it could reveal the truth. It is based upon actual events.",
-      "genres": [
-        "Crime",
-        "Drama",
-        "Action & Adventure"
-      ],
-      "releaseInfo": "2013",
-      "imdb_id": "tt2393813"
-    },
-    {
-      "id": "tt0460627",
-      "type": "series",
-      "name": "Bones",
-      "poster": "https://image.tmdb.org/t/p/w500/eyTu5c8LniVciRZIOSHTvvkkgJa.jpg",
-      "posterShape": "poster",
-      "description": "Dr. Temperance Brennan and her colleagues at the Jeffersonian's Medico-Legal Lab assist Special Agent Seeley Booth with murder investigations when the remains are so badly decomposed, burned or destroyed that the standard identification methods are useless.",
-      "genres": [
-        "Crime",
-        "Drama"
-      ],
-      "releaseInfo": "2005",
-      "imdb_id": "tt0460627"
-    },
-    {
-      "id": "tt7491982",
-      "type": "series",
-      "name": "FBI",
-      "poster": "https://image.tmdb.org/t/p/w500/br3xWBUu7W0dXsMev0XXVvoMxuE.jpg",
-      "posterShape": "poster",
-      "description": "The New York office of the FBI brings to bear all their talents, intellect and technical expertise on major cases in order to keep their city and the country safe.",
-      "genres": [
-        "Crime",
-        "Action & Adventure",
-        "Drama"
-      ],
-      "releaseInfo": "2018",
-      "imdb_id": "tt7491982"
-    },
-    {
-      "id": "tt2802850",
-      "type": "series",
-      "name": "Fargo",
-      "poster": "https://image.tmdb.org/t/p/w500/a3VW6khsyUVKrG0GBCWFG3NzWPX.jpg",
-      "posterShape": "poster",
-      "description": "A close-knit anthology series dealing with stories involving malice, violence and murder based in and around Minnesota.",
-      "genres": [
-        "Crime",
-        "Drama"
-      ],
-      "releaseInfo": "2014",
-      "imdb_id": "tt2802850"
-    },
-    {
-      "id": "tt32252772",
-      "type": "series",
-      "name": "Dexter: Original Sin",
-      "poster": "https://image.tmdb.org/t/p/w500/jmbtI8hhNkw5Hpksr34x3gCCmjS.jpg",
-      "posterShape": "poster",
-      "description": "In 1991 Miami, Dexter Morgan transitions from student to avenging serial killer. When his bloodthirsty urges can't be ignored any longer, Dexter must learn to channel his inner darkness. With the guidance of his father, Harry, he adopts a Code designed to help him find and kill people who deserve to be eliminated from society without getting on law enforcements' radar. This is a particular challenge for young Dexter as he begins a forensics internship at the Miami Metro Police Department.",
-      "genres": [
-        "Crime",
-        "Drama",
-        "Mystery"
-      ],
-      "releaseInfo": "2024",
-      "imdb_id": "tt32252772"
-    },
-    {
-      "id": "tt0118437",
-      "type": "series",
-      "name": "The Practice",
-      "poster": "https://image.tmdb.org/t/p/w500/7OKZSUIWhjFP0F2s478zTrAYwDB.jpg",
-      "posterShape": "poster",
-      "description": "A provocative legal drama focused on young associates at a bare-bones Boston firm and their scrappy boss, Bobby Donnell. The show's forte is its storylines about “people who walk a moral tightrope.”",
-      "genres": [
-        "Drama"
-      ],
-      "releaseInfo": "1997",
-      "imdb_id": "tt0118437"
+      "imdb_id": "tt8332798"
     }
   ]
 }

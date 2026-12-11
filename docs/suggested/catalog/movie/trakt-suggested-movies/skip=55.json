@@ -1,78 +1,63 @@
 {
   "metas": [
     {
-      "id": "tt7286456",
+      "id": "tt12758060",
       "type": "movie",
-      "name": "Joker",
-      "poster": "https://image.tmdb.org/t/p/w500/udDclJoHjfjb8Ekgsd4FDteOkCU.jpg",
+      "name": "Tetris",
+      "poster": "https://image.tmdb.org/t/p/w500/4F2QwCOYHJJjecSvdOjStuVLkpu.jpg",
       "posterShape": "poster",
-      "description": "During the 1980s, a failed stand-up comedian is driven insane and turns to a life of crime and chaos in Gotham City while becoming an infamous psychopathic crime figure.",
+      "description": "In 1988, American video game salesman Henk Rogers discovers the video game Tetris. When he sets out to bring the game to the world, he enters a dangerous web of lies and corruption behind the Iron Curtain.",
       "genres": [
-        "Crime",
         "Thriller",
-        "Drama"
-      ],
-      "releaseInfo": "2019",
-      "imdb_id": "tt7286456"
-    },
-    {
-      "id": "tt15398776",
-      "type": "movie",
-      "name": "Oppenheimer",
-      "poster": "https://image.tmdb.org/t/p/w500/8Gxv8gSFCU0XGDykEGv7zR1n2ua.jpg",
-      "posterShape": "poster",
-      "description": "The story of J. Robert Oppenheimer's role in the development of the atomic bomb during World War II.",
-      "genres": [
-        "Drama",
         "History",
-        "War"
+        "Drama"
       ],
       "releaseInfo": "2023",
-      "imdb_id": "tt15398776"
+      "imdb_id": "tt12758060"
     },
     {
-      "id": "tt12593682",
+      "id": "tt8579674",
       "type": "movie",
-      "name": "Bullet Train",
-      "poster": "https://image.tmdb.org/t/p/w500/j8szC8OgrejDQjjMKSVXyaAjw3V.jpg",
+      "name": "1917",
+      "poster": "https://image.tmdb.org/t/p/w500/iZf0KyrE25z1sage4SYFLCCrMi9.jpg",
       "posterShape": "poster",
-      "description": "Unlucky assassin Ladybug is determined to do his job peacefully after one too many gigs gone off the rails. Fate, however, may have other plans, as Ladybug's latest mission puts him on a collision course with lethal adversaries from around the globe—all with connected, yet conflicting, objectives—on the world's fastest train.",
+      "description": "At the height of the First World War, two young British soldiers must cross enemy territory and deliver a message that will stop a deadly attack on hundreds of soldiers.",
       "genres": [
-        "Action",
-        "Comedy",
-        "Thriller"
+        "War",
+        "Drama",
+        "History"
       ],
-      "releaseInfo": "2022",
-      "imdb_id": "tt12593682"
+      "releaseInfo": "2019",
+      "imdb_id": "tt8579674"
     },
     {
-      "id": "tt8936646",
+      "id": "tt5726616",
       "type": "movie",
-      "name": "Extraction",
-      "poster": "https://image.tmdb.org/t/p/w500/nygOUcBKPHFTbxsYRFZVePqgPK6.jpg",
+      "name": "Call Me by Your Name",
+      "poster": "https://image.tmdb.org/t/p/w500/gXiE0WveDnT0n5J4sW9TMxXF4oT.jpg",
       "posterShape": "poster",
-      "description": "A hardened gun-for-hire's latest mission becomes a soul-searching race to survive when he's sent into Bangladesh to rescue a drug lord's kidnapped son.",
+      "description": "In the summer of 1983, a 17-year-old Elio spends his days in his family's villa in Italy. One day Oliver, a graduate student, arrives to assist Elio's father, a professor of Greco-Roman culture. Soon, Elio and Oliver discover a summer that will alter their lives forever.",
       "genres": [
-        "Action",
-        "Thriller"
-      ],
-      "releaseInfo": "2020",
-      "imdb_id": "tt8936646"
-    },
-    {
-      "id": "tt0203119",
-      "type": "movie",
-      "name": "Sexy Beast",
-      "poster": "https://image.tmdb.org/t/p/w500/xTfCZTzhgHNAR1pf5D49WH4buI5.jpg",
-      "posterShape": "poster",
-      "description": "Ex-safecracker Gal Dove has served his time behind bars and is blissfully retired to a Spanish villa paradise with a wife he adores. The idyll is shattered by the arrival of his nemesis Don Logan, intent on persuading Gal to return to London for one last big job.",
-      "genres": [
-        "Crime",
-        "Thriller",
+        "Romance",
         "Drama"
       ],
-      "releaseInfo": "2001",
-      "imdb_id": "tt0203119"
+      "releaseInfo": "2017",
+      "imdb_id": "tt5726616"
+    },
+    {
+      "id": "tt33296751",
+      "type": "movie",
+      "name": "Tuner",
+      "poster": "https://image.tmdb.org/t/p/w500/5OvA3i9wZs5jHu0DCrfmXlzAM67.jpg",
+      "posterShape": "poster",
+      "description": "A gifted piano tuner's meticulous skills for tuning pianos lead him to discover an unexpected aptitude for cracking safes, turning his life upside down.",
+      "genres": [
+        "Crime",
+        "Romance",
+        "Music"
+      ],
+      "releaseInfo": "2026",
+      "imdb_id": "tt33296751"
     }
   ]
 }
