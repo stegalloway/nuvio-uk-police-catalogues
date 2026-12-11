@@ -729,6 +729,52 @@ def merge_histories(public: Mapping[str, Any], snapshot: Mapping[str, Any]) -> d
     return merged
 
 
+def load_not_mine(path: Path, username: str) -> set[str]:
+    """IMDb IDs of titles someone else watched on this account (config/trakt-not-mine.json)."""
+    try:
+        data = json.loads(path.read_text(encoding="utf-8-sig"))
+    except (OSError, ValueError) as error:
+        raise RefreshError("The not-mine title list is missing or invalid") from error
+    entries = data.get(username, []) if isinstance(data, dict) else None
+    if not isinstance(entries, list) or any(not isinstance(e, dict) or not str(e.get("imdb", "")).startswith("tt")
+                                            for e in entries):
+        raise RefreshError("The not-mine title list is invalid")
+    return {e["imdb"] for e in entries}
+
+
+def drop_not_mine(histories: Mapping[str, Any], imdb_ids: set[str]) -> tuple[dict[str, Any], int]:
+    """Leave other people's viewing out of the taste profile, and hide it from the suggestions.
+
+    The titles leave watched, ratings, history and watchlist, and join the Not Interested
+    input, which keeps them out of the rows (and adds the mild dislike that list carries).
+    """
+    def media(row: Mapping) -> tuple[str | None, Mapping]:
+        for kind in ("movie", "show"):
+            if isinstance(row.get(kind), dict):
+                return kind, row[kind]
+        return None, {}
+
+    def mine(row: Mapping) -> bool:
+        return (media(row)[1].get("ids") or {}).get("imdb") not in imdb_ids
+
+    out = dict(histories)
+    removed: dict[str, dict] = {}
+    for name in ("watched_movies", "watched_shows", "rated_movies", "rated_shows",
+                 "watched_episode_history", "watchlist"):
+        rows = histories.get(name)
+        if isinstance(rows, list):
+            for row in rows:
+                if not mine(row):
+                    kind, item = media(row)
+                    removed.setdefault(item["ids"]["imdb"], {"type": kind, kind: item, "listed_at": None})
+            out[name] = [row for row in rows if mine(row)]
+    dismissed = list(histories.get("dismissed") or [])
+    listed = {(media(row)[1].get("ids") or {}).get("imdb") for row in dismissed}
+    dismissed += [row for imdb, row in removed.items() if imdb not in listed]
+    out["dismissed"] = dismissed
+    return out, len(removed)
+
+
 def capped_sources(histories: Mapping[str, Any]) -> list[str]:
     """Public lists holding exactly Trakt's public cap: probably truncated."""
     return [name for name in (*INPUT_FILES, "watchlist")
@@ -982,6 +1028,8 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("--trakt-snapshot-dir", type=Path,
                         help="Folder of the tablet's full Trakt export, merged over the capped public reads")
     parser.add_argument("--trakt-snapshot-max-age-hours", type=float, default=48)
+    parser.add_argument("--not-mine", type=Path,
+                        help="JSON of titles someone else watched on the account, per Trakt username")
     parser.add_argument("--validate-only", action="store_true")
     args = parser.parse_args(argv)
     failures = SourceFailures()
@@ -1041,6 +1089,10 @@ def main(argv: list[str] | None = None) -> int:
                              f"{snapshot['_age_hours']:.1f} h")
         else:
             snapshot_note = "not used"
+        if args.not_mine:
+            histories, dropped = drop_not_mine(histories, load_not_mine(args.not_mine, username))
+            snapshot_note += f", not mine {dropped}"
+        if snapshot is None:
             if capped and in_actions:
                 print("::warning title=Trakt public reads look capped::" + ", ".join(capped) +
                       " hold exactly " + str(PUBLIC_CAP) + " items; older history is invisible without a snapshot")

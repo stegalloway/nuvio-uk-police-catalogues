@@ -16,7 +16,7 @@ import urllib.error
 from trakt_suggested_runtime.publisher import (
     CATALOGUES, INPUT_FILES, SNAPSHOT_FILES, JsonHttpClient, JsonResponse, MdbListClient, MissingSource, RefreshError,
     SourceError, SourceFailures, TmdbClient, TraktClient, atomic_json, capped_sources,
-    load_trakt_snapshot, merge_histories,
+    load_trakt_snapshot, merge_histories, drop_not_mine, load_not_mine,
     generate_and_publish, listed_titles, load_history_snapshots, main, manifest,
     pagination_offsets, publish_result, read_page, validate_output,
     write_catalog_pages,
@@ -922,6 +922,28 @@ class TraktSnapshotContracts(unittest.TestCase):
         self.assertEqual(merged["loved"], [{"x": 1}])
         self.assertEqual(merged["watchlist"], [])
         self.assertIn("watched_movies", capped_sources(public))
+
+    def test_other_peoples_viewing_leaves_the_profile_and_the_rows(self):
+        kid = {"title": "Kid", "ids": {"trakt": 9, "imdb": "tt9", "tmdb": 99}}
+        mine = {"title": "Mine", "ids": {"trakt": 8, "imdb": "tt8", "tmdb": 88}}
+        histories = {"watched_movies": [{"plays": 1, "movie": kid}, {"plays": 1, "movie": mine}],
+                     "watched_shows": [], "rated_movies": [{"rating": 10, "type": "movie", "movie": kid}],
+                     "rated_shows": [], "watched_episode_history": [], "watchlist": None,
+                     "dismissed": [{"type": "movie", "movie": mine}]}
+        out, dropped = drop_not_mine(histories, {"tt9"})
+        self.assertEqual(dropped, 1)
+        self.assertEqual([r["movie"]["title"] for r in out["watched_movies"]], ["Mine"])
+        self.assertEqual(out["rated_movies"], [])
+        self.assertEqual([r["movie"]["ids"]["imdb"] for r in out["dismissed"]], ["tt8", "tt9"])
+        self.assertIsNone(out["watchlist"])
+        with tempfile.TemporaryDirectory() as tmp:
+            path = Path(tmp) / "not-mine.json"
+            path.write_text(json.dumps({"someone": [{"imdb": "tt9", "title": "Kid"}]}), encoding="utf-8")
+            self.assertEqual(load_not_mine(path, "someone"), {"tt9"})
+            self.assertEqual(load_not_mine(path, "else"), set())
+            path.write_text(json.dumps({"someone": [{"title": "no id"}]}), encoding="utf-8")
+            with self.assertRaises(RefreshError):
+                load_not_mine(path, "someone")
 
     def test_stale_or_broken_snapshot_stops_the_refresh(self):
         with tempfile.TemporaryDirectory() as tmp:
