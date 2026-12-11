@@ -1,81 +1,6 @@
 {
   "metas": [
     {
-      "id": "tt4572514",
-      "type": "movie",
-      "name": "Patriots Day",
-      "poster": "https://image.tmdb.org/t/p/w500/mIDxsJTrOC7NhgOo3GziiHyKfsQ.jpg",
-      "posterShape": "poster",
-      "description": "In the aftermath of an unspeakable act of terror, Police Sergeant Tommy Saunders joins courageous survivors, first responders and investigators in a race against the clock to hunt down the Boston Marathon bombers before they strike again.",
-      "genres": [
-        "Action",
-        "Crime",
-        "Drama",
-        "History",
-        "Thriller"
-      ],
-      "releaseInfo": "2016",
-      "imdb_id": "tt4572514"
-    },
-    {
-      "id": "tt1392214",
-      "type": "movie",
-      "name": "Prisoners",
-      "poster": "https://image.tmdb.org/t/p/w500/uhviyknTT5cEQXbn6vWIqfM4vGm.jpg",
-      "posterShape": "poster",
-      "description": "After his six-year-old daughter is abducted, a desperate father takes justice into his own hands when he loses faith in the detective leading the investigation, setting both men on a collision course as the search descends into obsession and moral compromise.",
-      "genres": [
-        "Drama",
-        "Thriller",
-        "Crime"
-      ],
-      "releaseInfo": "2013",
-      "imdb_id": "tt1392214"
-    },
-    {
-      "id": "tt3682448",
-      "type": "movie",
-      "name": "Bridge of Spies",
-      "poster": "https://image.tmdb.org/t/p/w500/fmOOjHAQzxr0c1sfcY4qkiSRBH6.jpg",
-      "posterShape": "poster",
-      "description": "During the Cold War, the Soviet Union captures U.S. pilot Francis Gary Powers after shooting down his U-2 spy plane. Sentenced to 10 years in prison, Powers' only hope is New York lawyer James Donovan, recruited by a CIA operative to negotiate his release. Donovan boards a plane to Berlin, hoping to win the young man's freedom through a prisoner exchange. If all goes well, the Russians would get Rudolf Abel, the convicted spy who Donovan defended in court.",
-      "genres": [
-        "Thriller",
-        "Drama"
-      ],
-      "releaseInfo": "2015",
-      "imdb_id": "tt3682448"
-    },
-    {
-      "id": "tt3315342",
-      "type": "movie",
-      "name": "Logan",
-      "poster": "https://image.tmdb.org/t/p/w500/fnbjcRDYn6YviCcePDnGdyAkYsB.jpg",
-      "posterShape": "poster",
-      "description": "In the near future, a weary Logan cares for an ailing Professor X in a hideout on the Mexican border. But Logan's attempts to hide from the world and his legacy are upended when a young mutant arrives, pursued by dark forces.",
-      "genres": [
-        "Action",
-        "Drama",
-        "Science Fiction"
-      ],
-      "releaseInfo": "2017",
-      "imdb_id": "tt3315342"
-    },
-    {
-      "id": "tt0209144",
-      "type": "movie",
-      "name": "Memento",
-      "poster": "https://image.tmdb.org/t/p/w500/nzlv62aC0octS5AklAiWpXLX9Z0.jpg",
-      "posterShape": "poster",
-      "description": "Leonard Shelby is tracking down the man who raped and murdered his wife. The difficulty of locating his wife's killer, however, is compounded by the fact that he suffers from a rare, untreatable form of short-term memory loss. Although he can recall details of life before his accident, Leonard cannot remember what happened fifteen minutes ago, where he's going, or why.",
-      "genres": [
-        "Mystery",
-        "Thriller"
-      ],
-      "releaseInfo": "2000",
-      "imdb_id": "tt0209144"
-    },
-    {
       "id": "tt3799694",
       "type": "movie",
       "name": "The Nice Guys",
@@ -89,6 +14,94 @@
       ],
       "releaseInfo": "2016",
       "imdb_id": "tt3799694"
+    },
+    {
+      "id": "tt0381061",
+      "type": "movie",
+      "name": "Casino Royale",
+      "poster": "https://image.tmdb.org/t/p/w500/lMrxYKKhd4lqRzwUHAy5gcx9PSO.jpg",
+      "posterShape": "poster",
+      "description": "Le Chiffre, a banker to the world's terrorists, is scheduled to participate in a high-stakes poker game in Montenegro, where he intends to use his winnings to establish his financial grip on the terrorist market. M sends Bond—on his maiden mission as a 00 Agent—to attend this game and prevent Le Chiffre from winning. With the help of Vesper Lynd and Felix Leiter, Bond enters the most important poker game in his already dangerous career.",
+      "genres": [
+        "Adventure",
+        "Action",
+        "Thriller"
+      ],
+      "releaseInfo": "2006",
+      "imdb_id": "tt0381061"
+    },
+    {
+      "id": "tt1074638",
+      "type": "movie",
+      "name": "Skyfall",
+      "poster": "https://image.tmdb.org/t/p/w500/d0IVecFQvsGdSbnMAHqiYsNYaJT.jpg",
+      "posterShape": "poster",
+      "description": "When Bond's latest assignment goes gravely wrong, agents around the world are exposed and MI6 headquarters is attacked. While M faces challenges to her authority and position from Gareth Mallory, the new Chairman of the Intelligence and Security Committee, it's up to Bond, aided only by field agent Eve, to locate the mastermind behind the attack.",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Thriller"
+      ],
+      "releaseInfo": "2012",
+      "imdb_id": "tt1074638"
+    },
+    {
+      "id": "tt4916630",
+      "type": "movie",
+      "name": "Just Mercy",
+      "poster": "https://image.tmdb.org/t/p/w500/2bDZl3PzFLFWe4gaFUQnnaslqT3.jpg",
+      "posterShape": "poster",
+      "description": "The powerful true story of Harvard-educated lawyer Bryan Stevenson, who goes to Alabama to defend the disenfranchised and wrongly condemned — including Walter McMillian, a man sentenced to death despite evidence proving his innocence. Bryan fights tirelessly for Walter with the system stacked against them.",
+      "genres": [
+        "Drama",
+        "Crime",
+        "History"
+      ],
+      "releaseInfo": "2019",
+      "imdb_id": "tt4916630"
+    },
+    {
+      "id": "tt8236336",
+      "type": "movie",
+      "name": "The Report",
+      "poster": "https://image.tmdb.org/t/p/w500/sG5NI6TMNR9ftOdTIXmG0hrBYSY.jpg",
+      "posterShape": "poster",
+      "description": "The story of Daniel Jones, lead investigator for the US Senate’s sweeping study into the CIA's Detention and Interrogation Program, which was found to be brutal, immoral and ineffective. With the truth at stake, Jones battled tirelessly to make public what many in power sought to keep hidden.",
+      "genres": [
+        "Drama"
+      ],
+      "releaseInfo": "2019",
+      "imdb_id": "tt8236336"
+    },
+    {
+      "id": "tt2872718",
+      "type": "movie",
+      "name": "Nightcrawler",
+      "poster": "https://image.tmdb.org/t/p/w500/j9HrX8f7GbZQm1BrBiR40uFQZSb.jpg",
+      "posterShape": "poster",
+      "description": "When Lou Bloom, desperate for work, muscles into the world of L.A. crime journalism, he blurs the line between observer and participant to become the star of his own story. Aiding him in his effort is Nina, a TV-news veteran.",
+      "genres": [
+        "Crime",
+        "Drama",
+        "Thriller"
+      ],
+      "releaseInfo": "2014",
+      "imdb_id": "tt2872718"
+    },
+    {
+      "id": "tt1130884",
+      "type": "movie",
+      "name": "Shutter Island",
+      "poster": "https://image.tmdb.org/t/p/w500/nrmXQ0zcZUL8jFLrakWc90IR8z9.jpg",
+      "posterShape": "poster",
+      "description": "World War II soldier-turned-U.S. Marshal Teddy Daniels investigates the disappearance of a patient from a hospital for the criminally insane, but his efforts are compromised by troubling visions and a mysterious doctor.",
+      "genres": [
+        "Drama",
+        "Thriller",
+        "Mystery"
+      ],
+      "releaseInfo": "2010",
+      "imdb_id": "tt1130884"
     },
     {
       "id": "tt7131622",
@@ -106,199 +119,181 @@
       "imdb_id": "tt7131622"
     },
     {
-      "id": "tt0181689",
+      "id": "tt0209144",
       "type": "movie",
-      "name": "Minority Report",
-      "poster": "https://image.tmdb.org/t/p/w500/qtgFcnwh9dAFLocsDk2ySDVS8UF.jpg",
+      "name": "Memento",
+      "poster": "https://image.tmdb.org/t/p/w500/nzlv62aC0octS5AklAiWpXLX9Z0.jpg",
       "posterShape": "poster",
-      "description": "John Anderton is a top 'Precrime' cop in the late-21st century, when technology can predict crimes before they're committed. But Anderton becomes the quarry when another investigator targets him for a murder charge.",
+      "description": "Leonard Shelby is tracking down the man who raped and murdered his wife. The difficulty of locating his wife's killer, however, is compounded by the fact that he suffers from a rare, untreatable form of short-term memory loss. Although he can recall details of life before his accident, Leonard cannot remember what happened fifteen minutes ago, where he's going, or why.",
       "genres": [
-        "Science Fiction",
-        "Action",
+        "Mystery",
         "Thriller"
-      ],
-      "releaseInfo": "2002",
-      "imdb_id": "tt0181689"
-    },
-    {
-      "id": "tt0320661",
-      "type": "movie",
-      "name": "Kingdom of Heaven",
-      "poster": "https://image.tmdb.org/t/p/w500/2NaFdWy9hkM35vZB1hkqsnTcms8.jpg",
-      "posterShape": "poster",
-      "description": "After his wife dies, a blacksmith named Balian is thrust into royalty, political intrigue and bloody holy wars during the Crusades.",
-      "genres": [
-        "Drama",
-        "Action",
-        "Adventure",
-        "History",
-        "War"
-      ],
-      "releaseInfo": "2005",
-      "imdb_id": "tt0320661"
-    },
-    {
-      "id": "tt0993846",
-      "type": "movie",
-      "name": "The Wolf of Wall Street",
-      "poster": "https://image.tmdb.org/t/p/w500/kW9LmvYHAaS9iA0tHmZVq8hQYoq.jpg",
-      "posterShape": "poster",
-      "description": "A New York stockbroker refuses to cooperate in a large securities fraud case involving corruption on Wall Street, corporate banking world and mob infiltration. Based on Jordan Belfort's autobiography.",
-      "genres": [
-        "Crime",
-        "Drama",
-        "Comedy"
-      ],
-      "releaseInfo": "2013",
-      "imdb_id": "tt0993846"
-    },
-    {
-      "id": "tt9603212",
-      "type": "movie",
-      "name": "Mission: Impossible - Dead Reckoning Part One",
-      "poster": "https://image.tmdb.org/t/p/w500/NNxYkU70HPurnNCSiCjYAmacwm.jpg",
-      "posterShape": "poster",
-      "description": "Ethan Hunt and his IMF team embark on their most dangerous mission yet: To track down a terrifying new weapon that threatens all of humanity before it falls into the wrong hands. With control of the future and the world's fate at stake and dark forces from Ethan's past closing in, a deadly race around the globe begins. Confronted by a mysterious, all-powerful enemy, Ethan must consider that nothing can matter more than his mission—not even the lives of those he cares about most.",
-      "genres": [
-        "Action",
-        "Adventure",
-        "Thriller"
-      ],
-      "releaseInfo": "2023",
-      "imdb_id": "tt9603212"
-    },
-    {
-      "id": "tt33764258",
-      "type": "movie",
-      "name": "The Odyssey",
-      "poster": "https://image.tmdb.org/t/p/w500/5rhTDKUhPYvpdQIijFIs5VoWsON.jpg",
-      "posterShape": "poster",
-      "description": "Odysseus, the legendary King of Ithaca, embarks on a long and perilous journey home following the Trojan War. Throughout his voyage, he is forced to confront the whims of gods, mythological monsters, and trials that stretch both his cunning and his humanity to the breaking point.",
-      "genres": [
-        "Adventure",
-        "Action",
-        "Fantasy"
-      ],
-      "releaseInfo": "2026",
-      "imdb_id": "tt33764258"
-    },
-    {
-      "id": "tt0780504",
-      "type": "movie",
-      "name": "Drive",
-      "poster": "https://image.tmdb.org/t/p/w500/602vevIURmpDfzbnv5Ubi6wIkQm.jpg",
-      "posterShape": "poster",
-      "description": "A skilled Hollywood stuntman moonlights as a getaway driver for criminals while maintaining an icy exterior. He gradually warms up to his neighbor Irene and her young son, Benicio. When Irene's husband is released from prison, he enlists the stuntman's help in a million-dollar heist that goes horribly wrong, putting their lives in danger.",
-      "genres": [
-        "Drama",
-        "Thriller",
-        "Crime"
-      ],
-      "releaseInfo": "2011",
-      "imdb_id": "tt0780504"
-    },
-    {
-      "id": "tt1670345",
-      "type": "movie",
-      "name": "Now You See Me",
-      "poster": "https://image.tmdb.org/t/p/w500/tWsNYbrqy1p1w6K9zRk0mSchztT.jpg",
-      "posterShape": "poster",
-      "description": "An FBI agent and an Interpol detective track a team of illusionists who pull off bank heists during their performances and reward their audiences with the money.",
-      "genres": [
-        "Thriller",
-        "Crime"
-      ],
-      "releaseInfo": "2013",
-      "imdb_id": "tt1670345"
-    },
-    {
-      "id": "tt3748528",
-      "type": "movie",
-      "name": "Rogue One: A Star Wars Story",
-      "poster": "https://image.tmdb.org/t/p/w500/1zoZ0e2q34FUnT7xuEnGazBFrbL.jpg",
-      "posterShape": "poster",
-      "description": "A rogue band of resistance fighters unite for a mission to steal the Death Star plans and bring a new hope to the galaxy.",
-      "genres": [
-        "Action",
-        "Adventure",
-        "Science Fiction"
-      ],
-      "releaseInfo": "2016",
-      "imdb_id": "tt3748528"
-    },
-    {
-      "id": "tt0454848",
-      "type": "movie",
-      "name": "Inside Man",
-      "poster": "https://image.tmdb.org/t/p/w500/ffMUgkDZICNiyaws1Jkv8qG8uFW.jpg",
-      "posterShape": "poster",
-      "description": "When an armed, masked gang enter a Manhattan bank, lock the doors and take hostages, the detective assigned to effect their release enters negotiations preoccupied with corruption charges he is facing.",
-      "genres": [
-        "Crime",
-        "Drama",
-        "Thriller"
-      ],
-      "releaseInfo": "2006",
-      "imdb_id": "tt0454848"
-    },
-    {
-      "id": "tt0181865",
-      "type": "movie",
-      "name": "Traffic",
-      "poster": "https://image.tmdb.org/t/p/w500/jbccmnqE4oAPI67bApgt2JiRPz8.jpg",
-      "posterShape": "poster",
-      "description": "An exploration of the United States of America's war on drugs from multiple perspectives. For the new head of the Office of National Drug Control Policy, the war becomes personal when he discovers his well-educated daughter is abusing cocaine within their comfortable suburban home. In Mexico, a flawed, but noble policeman agrees to testify against a powerful general in league with a cartel, and in San Diego, a drug kingpin's sheltered trophy wife must learn her husband's ruthless business after he is arrested, endangering her luxurious lifestyle.",
-      "genres": [
-        "Thriller",
-        "Drama",
-        "Crime"
       ],
       "releaseInfo": "2000",
-      "imdb_id": "tt0181865"
+      "imdb_id": "tt0209144"
     },
     {
-      "id": "tt4209788",
+      "id": "tt36413910",
       "type": "movie",
-      "name": "Molly's Game",
-      "poster": "https://image.tmdb.org/t/p/w500/zrGQwKNmAz5awZI2V1k5M4eTTTN.jpg",
+      "name": "The Mosquito Bowl",
+      "poster": "https://image.tmdb.org/t/p/w500/wf5oOf7Em9bBoXniXiXvnGtZ6qs.jpg",
       "posterShape": "poster",
-      "description": "Molly Bloom, a young skier and former Olympic hopeful becomes a successful entrepreneur (and a target of an FBI investigation) when she establishes a high-stakes, international poker game.",
+      "description": "In the aftermath of Pearl Harbor, four college football stars enlist in the US Marines, discovering the strength of brotherhood and the cost of war.",
       "genres": [
-        "Drama",
-        "Crime"
+        "War",
+        "Drama"
       ],
-      "releaseInfo": "2017",
-      "imdb_id": "tt4209788"
+      "releaseInfo": "2026",
+      "imdb_id": "tt36413910"
     },
     {
-      "id": "tt2488496",
+      "id": "tt1392190",
       "type": "movie",
-      "name": "Star Wars: The Force Awakens",
-      "poster": "https://image.tmdb.org/t/p/w500/wqnLdwVXoBjKibFRR5U3y0aDUhs.jpg",
+      "name": "Mad Max: Fury Road",
+      "poster": "https://image.tmdb.org/t/p/w500/ulcAi4dKpAjHwYGS08vNyx9H6I9.jpg",
       "posterShape": "poster",
-      "description": "Thirty years after defeating the Galactic Empire, Han Solo and his allies face a new threat from the evil Kylo Ren and his army of Stormtroopers.",
+      "description": "An apocalyptic story set in the furthest reaches of our planet, in a stark desert landscape where humanity is broken, and most everyone is crazed fighting for the necessities of life. Within this world exist two rebels on the run who just might be able to restore order.",
       "genres": [
-        "Adventure",
         "Action",
+        "Adventure",
         "Science Fiction"
       ],
       "releaseInfo": "2015",
-      "imdb_id": "tt2488496"
+      "imdb_id": "tt1392190"
     },
     {
-      "id": "tt1302006",
+      "id": "tt2267998",
       "type": "movie",
-      "name": "The Irishman",
-      "poster": "https://image.tmdb.org/t/p/w500/mbm8k3GFhXS0ROd9AD1gqYbIFbM.jpg",
+      "name": "Gone Girl",
+      "poster": "https://image.tmdb.org/t/p/w500/ts996lKsxvjkO2yiYG0ht4qAicO.jpg",
       "posterShape": "poster",
-      "description": "Pennsylvania, 1956. Frank Sheeran, a war veteran of Irish origin who works as a truck driver, accidentally meets mobster Russell Bufalino. Once Frank becomes his trusted man, Bufalino sends him to Chicago with the task of helping Jimmy Hoffa, a powerful union leader related to organized crime, with whom Frank will maintain a close friendship for nearly twenty years.",
+      "description": "With his wife's disappearance having become the focus of an intense media circus, a man sees the spotlight turned on him when it's suspected that he may not be innocent.",
+      "genres": [
+        "Mystery",
+        "Thriller",
+        "Drama"
+      ],
+      "releaseInfo": "2014",
+      "imdb_id": "tt2267998"
+    },
+    {
+      "id": "tt7280898",
+      "type": "movie",
+      "name": "22 July",
+      "poster": "https://image.tmdb.org/t/p/w500/8RZjeZ69UDLkaFQVKcslciP6MOr.jpg",
+      "posterShape": "poster",
+      "description": "On 22 July 2011, neo-Nazi terrorist Anders Behring Breivik murdered 77 young people attending a Labour Party Youth Camp on Utøya Island outside of Oslo. This three-part story focuses on the survivors, the political leadership of Norway, and the lawyers involved.",
       "genres": [
         "Crime",
         "Drama",
-        "History"
+        "History",
+        "Thriller"
+      ],
+      "releaseInfo": "2018",
+      "imdb_id": "tt7280898"
+    },
+    {
+      "id": "tt6924650",
+      "type": "movie",
+      "name": "Midway",
+      "poster": "https://image.tmdb.org/t/p/w500/hj8pyoNnynGeJTAbl7jcLZO8Uhx.jpg",
+      "posterShape": "poster",
+      "description": "The story of the Battle of Midway, and the leaders and soldiers who used their instincts, fortitude and bravery to overcome massive odds.",
+      "genres": [
+        "War",
+        "History",
+        "Action"
       ],
       "releaseInfo": "2019",
-      "imdb_id": "tt1302006"
+      "imdb_id": "tt6924650"
+    },
+    {
+      "id": "tt1212450",
+      "type": "movie",
+      "name": "Lawless",
+      "poster": "https://image.tmdb.org/t/p/w500/Ahtzwts22ayviD3LEVslfL4nRWB.jpg",
+      "posterShape": "poster",
+      "description": "In 1931, the Bondurant brothers of Franklin County, Virginia, run a multipurpose backwoods establishment that hides their true business — bootlegging. Middle brother Forrest is the brain of the operation; older Howard is the brawn, and younger Jack, the lookout. Though the local police have taken bribes and left the brothers alone, a violent war erupts when a sadistic lawman from Chicago arrives and tries to shut down the Bondurants operation.",
+      "genres": [
+        "Crime",
+        "Drama",
+        "Western"
+      ],
+      "releaseInfo": "2012",
+      "imdb_id": "tt1212450"
+    },
+    {
+      "id": "tt7888964",
+      "type": "movie",
+      "name": "Nobody",
+      "poster": "https://image.tmdb.org/t/p/w500/oBgWY00bEFeZ9N25wWVyuQddbAo.jpg",
+      "posterShape": "poster",
+      "description": "Hutch Mansell, a suburban dad, overlooked husband, nothing neighbor — a \"nobody.\" When two thieves break into his home one night, Hutch's unknown long-simmering rage is ignited and propels him on a brutal path that will uncover dark secrets he fought to leave behind.",
+      "genres": [
+        "Action",
+        "Thriller"
+      ],
+      "releaseInfo": "2021",
+      "imdb_id": "tt7888964"
+    },
+    {
+      "id": "tt0208092",
+      "type": "movie",
+      "name": "Snatch",
+      "poster": "https://image.tmdb.org/t/p/w500/kIBMvdZ3qLUycHLbT6IFs7UtaCq.jpg",
+      "posterShape": "poster",
+      "description": "Unscrupulous boxing promoters, violent bookies, a Russian gangster, incompetent amateur robbers, and supposedly Jewish jewellers fight to track down a priceless stolen diamond.",
+      "genres": [
+        "Crime",
+        "Comedy"
+      ],
+      "releaseInfo": "2000",
+      "imdb_id": "tt0208092"
+    },
+    {
+      "id": "tt6334354",
+      "type": "movie",
+      "name": "The Suicide Squad",
+      "poster": "https://image.tmdb.org/t/p/w500/q61qEyssk2ku3okWICKArlAdhBn.jpg",
+      "posterShape": "poster",
+      "description": "Supervillains Harley Quinn, Bloodsport, Peacemaker and a collection of nutty cons at Belle Reve prison join the super-secret, super-shady Task Force X as they are dropped off at the remote, enemy-infused island of Corto Maltese.",
+      "genres": [
+        "Action",
+        "Comedy",
+        "Adventure"
+      ],
+      "releaseInfo": "2021",
+      "imdb_id": "tt6334354"
+    },
+    {
+      "id": "tt1197624",
+      "type": "movie",
+      "name": "Law Abiding Citizen",
+      "poster": "https://image.tmdb.org/t/p/w500/fcEXcip7v0O1ndV4VUdFqJSqbOg.jpg",
+      "posterShape": "poster",
+      "description": "A frustrated man decides to take justice into his own hands after a plea bargain sets one of his family's killers free. He targets not only the killer but also the district attorney and others involved in the deal.",
+      "genres": [
+        "Drama",
+        "Crime",
+        "Thriller"
+      ],
+      "releaseInfo": "2009",
+      "imdb_id": "tt1197624"
+    },
+    {
+      "id": "tt17024450",
+      "type": "movie",
+      "name": "The Equalizer 3",
+      "poster": "https://image.tmdb.org/t/p/w500/b0Ej6fnXAP8fK75hlyi2jKqdhHz.jpg",
+      "posterShape": "poster",
+      "description": "Robert McCall finds himself at home in Southern Italy but he discovers his friends are under the control of local crime bosses. As events turn deadly, McCall knows what he has to do: become his friends' protector by taking on the mafia.",
+      "genres": [
+        "Action",
+        "Thriller",
+        "Crime"
+      ],
+      "releaseInfo": "2023",
+      "imdb_id": "tt17024450"
     }
   ]
 }
