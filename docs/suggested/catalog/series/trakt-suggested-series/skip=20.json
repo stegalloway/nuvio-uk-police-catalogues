@@ -248,20 +248,6 @@
       "imdb_id": "tt5853176"
     },
     {
-      "id": "tt2802850",
-      "type": "series",
-      "name": "Fargo",
-      "poster": "https://image.tmdb.org/t/p/w500/a3VW6khsyUVKrG0GBCWFG3NzWPX.jpg",
-      "posterShape": "poster",
-      "description": "A close-knit anthology series dealing with stories involving malice, violence and murder based in and around Minnesota.",
-      "genres": [
-        "Crime",
-        "Drama"
-      ],
-      "releaseInfo": "2014",
-      "imdb_id": "tt2802850"
-    },
-    {
       "id": "tt33043892",
       "type": "series",
       "name": "Dexter: Resurrection",
@@ -289,6 +275,20 @@
       ],
       "releaseInfo": "2020",
       "imdb_id": "tt10327830"
+    },
+    {
+      "id": "tt32268630",
+      "type": "series",
+      "name": "Sheriff Country",
+      "poster": "https://image.tmdb.org/t/p/w500/hBrbAYp4SGMkNYZGPeFhEd0xW7Z.jpg",
+      "posterShape": "poster",
+      "description": "Mickey Fox investigates criminal activity and patrols the streets of small-town Edgewater while contending with her ex-con father and a mysterious incident involving her wayward daughter.",
+      "genres": [
+        "Drama",
+        "Crime"
+      ],
+      "releaseInfo": "2025",
+      "imdb_id": "tt32268630"
     }
   ]
 }
