@@ -52,6 +52,11 @@ jobs:
           path: .tmdb-list-cache
           key: tmdb-lists-${{ github.run_id }}
           restore-keys: tmdb-lists-
+      - name: Fetch the tablet's full Trakt export
+        # Trakt's public reads stop at the newest 25 items; the Home Assistant
+        # tablet exports the full history here hourly at :45. A failed clone or a
+        # stale export fails the run and keeps the last good catalogue.
+        run: git clone --depth 1 https://github.com/stegalloway/trakt-snapshot "$RUNNER_TEMP/trakt-snapshot"
       - name: Generate both rows from fresh Trakt history
         env:
           TRAKT_USERNAME: ${{ secrets.TRAKT_USERNAME || vars.TRAKT_USERNAME }}
@@ -61,7 +66,7 @@ jobs:
           MDBLIST_API_KEY: ${{ secrets.MDBLIST_API_KEY }}
         run: |
           mkdir -p .mdblist-cache .tmdb-list-cache
-          python -m trakt_suggested_runtime --cache-dir "$RUNNER_TEMP/trakt-suggested-tmdb" --timeout-minutes 25 --mdblist-cache .mdblist-cache/answers.json --tmdb-list-cache .tmdb-list-cache
+          python -m trakt_suggested_runtime --cache-dir "$RUNNER_TEMP/trakt-suggested-tmdb" --timeout-minutes 25 --mdblist-cache .mdblist-cache/answers.json --tmdb-list-cache .tmdb-list-cache --trakt-snapshot-dir "$RUNNER_TEMP/trakt-snapshot/snapshot"
       - name: Keep the Rotten Tomatoes answers for the next run
         if: always() && hashFiles('.mdblist-cache/answers.json') != ''
         uses: actions/cache/save@v6

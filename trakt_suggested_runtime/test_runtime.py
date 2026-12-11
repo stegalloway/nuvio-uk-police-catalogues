@@ -14,8 +14,9 @@ from unittest.mock import patch
 import urllib.error
 
 from trakt_suggested_runtime.publisher import (
-    CATALOGUES, INPUT_FILES, JsonHttpClient, JsonResponse, MdbListClient, MissingSource, RefreshError,
-    SourceError, SourceFailures, TmdbClient, TraktClient, atomic_json,
+    CATALOGUES, INPUT_FILES, SNAPSHOT_FILES, JsonHttpClient, JsonResponse, MdbListClient, MissingSource, RefreshError,
+    SourceError, SourceFailures, TmdbClient, TraktClient, atomic_json, capped_sources,
+    load_trakt_snapshot, merge_histories,
     generate_and_publish, listed_titles, load_history_snapshots, main, manifest,
     pagination_offsets, publish_result, read_page, validate_output,
     write_catalog_pages,
@@ -878,6 +879,63 @@ class DeletedTitleContracts(unittest.TestCase):
                 self.assertEqual(client("series", 1)["tomatometer"], 91.)
                 self.assertIsNone(client("series", 2))
                 self.assertEqual(client.cache, old)
+
+
+class TraktSnapshotContracts(unittest.TestCase):
+    """The tablet's full Trakt export fills in what the capped public reads hide."""
+    NOW = datetime(2026, 12, 11, 21, 0, tzinfo=timezone.utc)
+
+    @staticmethod
+    def movie(n, when="2026-12-01T00:00:00.000Z"):
+        return {"plays": 1, "last_watched_at": when, "movie": {"title": "M" + str(n), "ids": {"trakt": n}}}
+
+    @staticmethod
+    def play(n, when="2026-12-01T00:00:00.000Z"):
+        return {"id": n, "watched_at": when, "type": "episode",
+                "episode": {"season": 1, "number": n}, "show": {"title": "S", "ids": {"trakt": 7}}}
+
+    def write_snapshot(self, folder, checked_at="2026-12-11T20:45:00Z", **overrides):
+        data = {"watched_movies": [self.movie(n) for n in range(1, 41)], "watched_shows": [],
+                "rated_movies": [], "rated_shows": [], "watched_episode_history": [self.play(n) for n in range(1, 31)],
+                "watchlist": []}
+        data.update(overrides)
+        for name, filename in SNAPSHOT_FILES.items():
+            atomic_json(folder / filename, {"generated_at": checked_at, "endpoint": "/sync/x",
+                                            "count": len(data[name]), "items": data[name]})
+        atomic_json(folder / "manifest.json", {"checked_at": checked_at})
+
+    def test_snapshot_fills_in_what_the_capped_public_reads_hide(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            folder = Path(tmp)
+            self.write_snapshot(folder)
+            snapshot = load_trakt_snapshot(folder, self.NOW)
+        public = {"watched_movies": [self.movie(n, "2026-12-11T20:50:00.000Z") for n in range(30, 55)],
+                  "watched_shows": [], "rated_movies": [], "rated_shows": [],
+                  "watched_episode_history": [self.play(n) for n in range(20, 45)], "watchlist": None,
+                  "loved": [{"x": 1}]}
+        merged = merge_histories(public, snapshot)
+        self.assertEqual(len(merged["watched_movies"]), 54)  # 1-54, no duplicates
+        self.assertEqual(len(merged["watched_episode_history"]), 44)
+        # A title in both keeps the public (newer) row; untouched lists pass through.
+        row = next(r for r in merged["watched_movies"] if r["movie"]["ids"]["trakt"] == 35)
+        self.assertEqual(row["last_watched_at"], "2026-12-11T20:50:00.000Z")
+        self.assertEqual(merged["loved"], [{"x": 1}])
+        self.assertEqual(merged["watchlist"], [])
+        self.assertIn("watched_movies", capped_sources(public))
+
+    def test_stale_or_broken_snapshot_stops_the_refresh(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            folder = Path(tmp)
+            self.write_snapshot(folder, checked_at="2026-12-09T12:00:00Z")
+            with self.assertRaisesRegex(RefreshError, "stale"):
+                load_trakt_snapshot(folder, self.NOW)
+            self.write_snapshot(folder)
+            atomic_json(folder / "watchlist.json", {"count": 3, "items": []})
+            with self.assertRaisesRegex(RefreshError, "stated count"):
+                load_trakt_snapshot(folder, self.NOW)
+            (folder / "manifest.json").unlink()
+            with self.assertRaisesRegex(RefreshError, "manifest"):
+                load_trakt_snapshot(folder, self.NOW)
 
 
 if __name__ == "__main__":

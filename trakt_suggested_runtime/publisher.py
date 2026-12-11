@@ -657,6 +657,84 @@ def load_history_snapshots(folder: Path) -> dict[str, list[dict]]:
     return result
 
 
+# Full Trakt data exported by the Home Assistant tablet with its own login
+# (stegalloway/trakt-snapshot, snapshot/). Trakt caps public reads at the newest
+# 25 items, so without it the engine saw only a fraction of the history (found
+# 11 Dec 2026). Each file is {"generated_at", "endpoint", "count", "items"}.
+SNAPSHOT_FILES = {
+    "watched_movies": "watched_movies.json",
+    "watched_shows": "watched_shows.json",
+    "rated_movies": "ratings_movies.json",
+    "rated_shows": "ratings_shows.json",
+    "watched_episode_history": "history_episodes.json",
+    "watchlist": "watchlist.json",
+}
+PUBLIC_CAP = 25
+
+
+def load_trakt_snapshot(folder: Path, now: datetime, max_age_hours: float = 48) -> dict[str, Any]:
+    """The tablet's full Trakt export; any missing, inconsistent or stale part fails the refresh."""
+    try:
+        manifest_data = json.loads((folder / "manifest.json").read_text(encoding="utf-8-sig"))
+    except (OSError, ValueError) as error:
+        raise RefreshError("The Trakt snapshot manifest is missing or invalid") from error
+    checked = utc_datetime(str(manifest_data.get("checked_at", ""))) if isinstance(manifest_data, dict) else None
+    if checked is None:
+        raise RefreshError("The Trakt snapshot manifest has no checked_at time")
+    age_hours = (now - checked).total_seconds() / 3600
+    if age_hours > max_age_hours:
+        raise RefreshError(f"The Trakt snapshot is stale ({age_hours:.0f} h old); the tablet export has stopped")
+    result: dict[str, Any] = {}
+    for name, filename in SNAPSHOT_FILES.items():
+        try:
+            raw = json.loads((folder / filename).read_text(encoding="utf-8-sig"))
+        except (OSError, ValueError) as error:
+            raise RefreshError("A Trakt snapshot file is missing or invalid: " + filename) from error
+        items = raw.get("items") if isinstance(raw, dict) else None
+        if not isinstance(items, list) or any(not isinstance(item, dict) for item in items):
+            raise RefreshError("A Trakt snapshot file is missing or invalid: " + filename)
+        if raw.get("count") != len(items):
+            raise RefreshError("A Trakt snapshot file does not hold its stated count: " + filename)
+        result[name] = items
+    result["_age_hours"] = age_hours
+    return result
+
+
+def _media_key(row: Mapping, kinds: tuple[str, ...]) -> tuple | None:
+    kind = row.get("type") if row.get("type") in kinds else next((k for k in kinds if isinstance(row.get(k), dict)), None)
+    media = row.get(kind) if kind else None
+    ids = media.get("ids") if isinstance(media, dict) else None
+    trakt_id = ids.get("trakt") if isinstance(ids, dict) else None
+    return (kind, trakt_id) if trakt_id is not None else None
+
+
+def merge_histories(public: Mapping[str, Any], snapshot: Mapping[str, Any]) -> dict[str, Any]:
+    """Public reads (newest, but capped) win for anything they hold; the snapshot fills the rest."""
+    def union(name: str, key: Callable[[Mapping], Any], newest: str | None) -> list[dict]:
+        live = public.get(name)
+        rows = list(live) if isinstance(live, list) else []
+        seen = {key(row) for row in rows} - {None}
+        rows += [row for row in snapshot[name] if key(row) is None or key(row) not in seen]
+        if newest:
+            rows.sort(key=lambda row: str(row.get(newest) or ""), reverse=True)
+        return rows
+
+    merged = dict(public)
+    merged["watched_movies"] = union("watched_movies", lambda r: _media_key(r, ("movie",)), "last_watched_at")
+    merged["watched_shows"] = union("watched_shows", lambda r: _media_key(r, ("show",)), "last_watched_at")
+    merged["rated_movies"] = union("rated_movies", lambda r: _media_key(r, ("movie",)), "rated_at")
+    merged["rated_shows"] = union("rated_shows", lambda r: _media_key(r, ("show",)), "rated_at")
+    merged["watched_episode_history"] = union("watched_episode_history", lambda r: r.get("id"), "watched_at")
+    merged["watchlist"] = union("watchlist", lambda r: _media_key(r, ("movie", "show", "season", "episode")), None)
+    return merged
+
+
+def capped_sources(histories: Mapping[str, Any]) -> list[str]:
+    """Public lists holding exactly Trakt's public cap: probably truncated."""
+    return [name for name in (*INPUT_FILES, "watchlist")
+            if isinstance(histories.get(name), list) and len(histories[name]) == PUBLIC_CAP]
+
+
 def pagination_offsets(existing_pages: Path | None, total: int) -> set[int]:
     offsets = set(range(0, max(60, total + 2 * PAGE_SIZE), PAGE_SIZE))
     offsets.add(total)
@@ -901,6 +979,9 @@ def main(argv: list[str] | None = None) -> int:
                         help="Optional private folder of TMDB list answers kept between runs; never committed")
     parser.add_argument("--mdblist-cache", type=Path,
                         help="Optional private MDBList answer cache, kept between runs; never committed")
+    parser.add_argument("--trakt-snapshot-dir", type=Path,
+                        help="Folder of the tablet's full Trakt export, merged over the capped public reads")
+    parser.add_argument("--trakt-snapshot-max-age-hours", type=float, default=48)
     parser.add_argument("--validate-only", action="store_true")
     args = parser.parse_args(argv)
     failures = SourceFailures()
@@ -921,7 +1002,7 @@ def main(argv: list[str] | None = None) -> int:
             raise RefreshError("Required API configuration is missing")
         public_root = public_tree_root(args.output)
         for private_path in (args.cache_dir, args.history_dir, args.private_diagnostics, args.mdblist_cache,
-                             args.tmdb_list_cache):
+                             args.tmdb_list_cache, args.trakt_snapshot_dir):
             if private_path and (private_path.resolve() == public_root or
                                  public_root in private_path.resolve().parents):
                 raise RefreshError("Private files cannot be stored in public output")
@@ -945,8 +1026,24 @@ def main(argv: list[str] | None = None) -> int:
         mdblist = (MdbListClient(JsonHttpClient("https://api.mdblist.com", {}, "mdblist", rt_failures,
                                                 extra_query={"apikey": mdblist_key}, deadline=deadline, attempts=2),
                                  args.mdblist_cache) if mdblist_key else None)
+        run_started = datetime.now(timezone.utc)
+        # Read the export first: a stale or broken one stops the run before any Trakt or TMDB call.
+        snapshot = (load_trakt_snapshot(args.trakt_snapshot_dir, run_started, args.trakt_snapshot_max_age_hours)
+                    if args.trakt_snapshot_dir else None)
         histories = (load_history_snapshots(args.history_dir) if args.history_dir
                      else trakt.histories(username, dismiss_list, loved_list=loved_list))
+        capped = capped_sources(histories)
+        if snapshot is not None:
+            histories = merge_histories(histories, snapshot)
+            snapshot_note = ("shows " + str(len(histories["watched_shows"])) + ", movies " +
+                             str(len(histories["watched_movies"])) + ", plays " +
+                             str(len(histories["watched_episode_history"])) + ", age " +
+                             f"{snapshot['_age_hours']:.1f} h")
+        else:
+            snapshot_note = "not used"
+            if capped and in_actions:
+                print("::warning title=Trakt public reads look capped::" + ", ".join(capped) +
+                      " hold exactly " + str(PUBLIC_CAP) + " items; older history is invisible without a snapshot")
         try:
             counts = generate_and_publish(
                 histories, tmdb, trakt.seasons, args.output, failures=failures,
@@ -969,12 +1066,14 @@ def main(argv: list[str] | None = None) -> int:
                        else "not used")
         tmdb_lists = dict(tmdb.list_outcomes) if args.tmdb_list_cache else "not kept"
         gone = {"tmdb": len(tmdb.missing.titles), "trakt": len(trakt.missing.titles)}
-        print(json.dumps({"published": True, "counts": counts, "not_interested": not_interested,
+        print(json.dumps({"published": True, "counts": counts, "trakt_snapshot": snapshot_note,
+                          "not_interested": not_interested,
                           "loved": loved_count, "rotten_tomatoes": rotten_tomatoes, "tmdb_lists": tmdb_lists,
                           "titles_gone": gone}))
         if in_actions:
             print("::notice title=Trakt Suggested published::series " + str(counts.get("series")) +
                   ", movie " + str(counts.get("movie")) + ", upcoming " + str(counts.get("upcoming")) +
+                  ", trakt snapshot " + snapshot_note +
                   ", not interested " + str(not_interested) + listed_titles(dismissed) +
                   ", loved " + str(loved_count) + ", rotten tomatoes " +
                   (", ".join(k + " " + str(v) for k, v in rotten_tomatoes.items() if k != "errors")
