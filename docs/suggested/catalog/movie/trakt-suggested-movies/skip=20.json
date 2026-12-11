@@ -267,6 +267,20 @@
       "imdb_id": "tt7526136"
     },
     {
+      "id": "tt0240772",
+      "type": "movie",
+      "name": "Ocean's Eleven",
+      "poster": "https://image.tmdb.org/t/p/w500/hQQCdZrsHtZyR6NbKH2YyCqd2fR.jpg",
+      "posterShape": "poster",
+      "description": "Less than 24 hours into his parole, charismatic thief Danny Ocean is already rolling out his next plan: In one night, Danny's hand-picked crew of specialists will attempt to steal more than $150 million from three Las Vegas casinos. But to score the cash, Danny risks his chances of reconciling with ex-wife, Tess.",
+      "genres": [
+        "Thriller",
+        "Crime"
+      ],
+      "releaseInfo": "2001",
+      "imdb_id": "tt0240772"
+    },
+    {
       "id": "tt0328107",
       "type": "movie",
       "name": "Man on Fire",
@@ -280,20 +294,6 @@
       ],
       "releaseInfo": "2004",
       "imdb_id": "tt0328107"
-    },
-    {
-      "id": "tt0240772",
-      "type": "movie",
-      "name": "Ocean's Eleven",
-      "poster": "https://image.tmdb.org/t/p/w500/hQQCdZrsHtZyR6NbKH2YyCqd2fR.jpg",
-      "posterShape": "poster",
-      "description": "Less than 24 hours into his parole, charismatic thief Danny Ocean is already rolling out his next plan: In one night, Danny's hand-picked crew of specialists will attempt to steal more than $150 million from three Las Vegas casinos. But to score the cash, Danny risks his chances of reconciling with ex-wife, Tess.",
-      "genres": [
-        "Thriller",
-        "Crime"
-      ],
-      "releaseInfo": "2001",
-      "imdb_id": "tt0240772"
     }
   ]
 }

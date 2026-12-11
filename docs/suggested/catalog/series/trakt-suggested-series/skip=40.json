@@ -190,21 +190,6 @@
       "imdb_id": "tt26576161"
     },
     {
-      "id": "tt24053860",
-      "type": "series",
-      "name": "The Day of the Jackal",
-      "poster": "https://image.tmdb.org/t/p/w500/tYLecM3WSEjlkKhkGiH5G68Dprm.jpg",
-      "posterShape": "poster",
-      "description": "An unrivalled and highly elusive lone assassin, the Jackal, makes his living carrying out hits for the highest fee. But following his latest kill, he meets his match in a tenacious British intelligence officer who starts to track down the Jackal in a thrilling cat-and-mouse chase across Europe, leaving destruction in its wake.",
-      "genres": [
-        "Drama",
-        "Action & Adventure",
-        "Mystery"
-      ],
-      "releaseInfo": "2024",
-      "imdb_id": "tt24053860"
-    },
-    {
       "id": "tt4258440",
       "type": "series",
       "name": "River",
@@ -218,6 +203,21 @@
       ],
       "releaseInfo": "2015",
       "imdb_id": "tt4258440"
+    },
+    {
+      "id": "tt24053860",
+      "type": "series",
+      "name": "The Day of the Jackal",
+      "poster": "https://image.tmdb.org/t/p/w500/tYLecM3WSEjlkKhkGiH5G68Dprm.jpg",
+      "posterShape": "poster",
+      "description": "An unrivalled and highly elusive lone assassin, the Jackal, makes his living carrying out hits for the highest fee. But following his latest kill, he meets his match in a tenacious British intelligence officer who starts to track down the Jackal in a thrilling cat-and-mouse chase across Europe, leaving destruction in its wake.",
+      "genres": [
+        "Drama",
+        "Action & Adventure",
+        "Mystery"
+      ],
+      "releaseInfo": "2024",
+      "imdb_id": "tt24053860"
     },
     {
       "id": "tt37972251",
