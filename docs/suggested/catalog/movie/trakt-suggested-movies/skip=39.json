@@ -1,6 +1,21 @@
 {
   "metas": [
     {
+      "id": "tt33764258",
+      "type": "movie",
+      "name": "The Odyssey",
+      "poster": "https://image.tmdb.org/t/p/w500/5rhTDKUhPYvpdQIijFIs5VoWsON.jpg",
+      "posterShape": "poster",
+      "description": "Odysseus, the legendary King of Ithaca, embarks on a long and perilous journey home following the Trojan War. Throughout his voyage, he is forced to confront the whims of gods, mythological monsters, and trials that stretch both his cunning and his humanity to the breaking point.",
+      "genres": [
+        "Adventure",
+        "Action",
+        "Fantasy"
+      ],
+      "releaseInfo": "2026",
+      "imdb_id": "tt33764258"
+    },
+    {
       "id": "tt7526136",
       "type": "movie",
       "name": "Heart of the Beast",
@@ -225,6 +240,21 @@
       "imdb_id": "tt0945513"
     },
     {
+      "id": "tt0325980",
+      "type": "movie",
+      "name": "Pirates of the Caribbean: The Curse of the Black Pearl",
+      "poster": "https://image.tmdb.org/t/p/w500/poHwCZeWzJCShH7tOjg8RIoyjcw.jpg",
+      "posterShape": "poster",
+      "description": "Captain Jack Sparrow's idyllic pirate life capsizes after the cursed Captain Barbossa steals his ship, the Black Pearl, and attacks the town of Port Royal. Blacksmith Will Turner reluctantly teams with pirate Jack to rescue the governor's daughter Elizabeth Swann, only to uncover a terrifying curse that turns Barbossa’s crew into the undead.",
+      "genres": [
+        "Adventure",
+        "Fantasy",
+        "Action"
+      ],
+      "releaseInfo": "2003",
+      "imdb_id": "tt0325980"
+    },
+    {
       "id": "tt8579674",
       "type": "movie",
       "name": "1917",
@@ -267,35 +297,6 @@
       ],
       "releaseInfo": "2017",
       "imdb_id": "tt5726616"
-    },
-    {
-      "id": "tt12731980",
-      "type": "movie",
-      "name": "Old Henry",
-      "poster": "https://image.tmdb.org/t/p/w500/eE1SL0QoDsvAMqQly56IkRtlN1W.jpg",
-      "posterShape": "poster",
-      "description": "A widowed farmer and his son warily take in a mysterious, injured man with a satchel of cash. When a posse of men claiming to be the law come for the money, the farmer must decide who to trust. Defending a siege of his homestead, the farmer reveals a talent for gun-slinging that surprises everyone calling his true identity into question.",
-      "genres": [
-        "Western",
-        "Drama"
-      ],
-      "releaseInfo": "2021",
-      "imdb_id": "tt12731980"
-    },
-    {
-      "id": "tt31349844",
-      "type": "movie",
-      "name": "Runner",
-      "poster": "https://image.tmdb.org/t/p/w500/vJk2TW1QZAmBiD7oj9ZF9EPTYY1.jpg",
-      "posterShape": "poster",
-      "description": "A former soldier is thrown into a brutal race against time when a critical medical delivery makes him and his unlikely partner the targets of a ruthless cartel. As the mission spirals into a deadly manhunt, every detour, delay, and bullet pushes them closer to failure. With betrayal closing in from every side, they must survive the chase and deliver their cargo to save the life of a little girl.",
-      "genres": [
-        "Action",
-        "Comedy",
-        "Thriller"
-      ],
-      "releaseInfo": "2026",
-      "imdb_id": "tt31349844"
     }
   ]
 }
