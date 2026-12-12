@@ -1030,7 +1030,9 @@ class SteProfile:
     # score (Tomatometer, or Metacritic when Rotten Tomatoes has none) is at
     # least rt_single_vote_minimum; with less, or none, the film stays out.
     # 80 until 11 December 2026, then 75 to fill the films row (Greyhound 77).
-    rt_single_vote_kinds = frozenset({"movie"})
+    # Series too from 12 December 2026: 29 of 56 one-vote shows passed, bringing
+    # back MINDHUNTER and Mare of Easttown; procedurals such as Hawaii Five-0 66 fail.
+    rt_single_vote_kinds = frozenset({"movie", "series"})
     rt_single_vote_minimum = 75.
     # Films looked up on Rotten Tomatoes, and an optional floor: with it, a film
     # stays only when it was looked up and neither known score (critics,
