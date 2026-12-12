@@ -1,6 +1,22 @@
 {
   "metas": [
     {
+      "id": "tt5164196",
+      "type": "series",
+      "name": "Lethal Weapon",
+      "poster": "https://image.tmdb.org/t/p/w500/grGOtTZ0OfNQoWnNtdJOiY1LB8e.jpg",
+      "posterShape": "poster",
+      "description": "A slightly unhinged former Navy SEAL lands a job as a police officer in Los Angeles where he's partnered with a veteran detective trying to keep maintain a low stress level in his life.",
+      "genres": [
+        "Action & Adventure",
+        "Crime",
+        "Drama",
+        "Comedy"
+      ],
+      "releaseInfo": "2016",
+      "imdb_id": "tt5164196"
+    },
+    {
       "id": "tt8550800",
       "type": "series",
       "name": "The Outsider",
@@ -273,21 +289,6 @@
       ],
       "releaseInfo": "2006",
       "imdb_id": "tt0773262"
-    },
-    {
-      "id": "tt0106028",
-      "type": "series",
-      "name": "Homicide: Life on the Street",
-      "poster": "https://image.tmdb.org/t/p/w500/nb5310xlFjx5r9TnpKoaOTQsAlP.jpg",
-      "posterShape": "poster",
-      "description": "An American police procedural chronicling the work of a fictional version of the Baltimore Police Department's Homicide Unit.",
-      "genres": [
-        "Mystery",
-        "Drama",
-        "Crime"
-      ],
-      "releaseInfo": "1993",
-      "imdb_id": "tt0106028"
     }
   ]
 }
