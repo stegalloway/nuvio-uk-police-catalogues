@@ -99,21 +99,6 @@
       "imdb_id": "tt20198774"
     },
     {
-      "id": "tt4459134",
-      "type": "movie",
-      "name": "Frank and Penelope",
-      "poster": "https://image.tmdb.org/t/p/w500/5NpXoAi3nEQkEgLO09nmotPfyNa.jpg",
-      "posterShape": "poster",
-      "description": "A tale of love and violence when a man on his emotional last legs finds a savior seductively dancing in a run-down strip club. And a life most certainly headed off a cliff suddenly becomes redirected - as everything is now worth dying for.",
-      "genres": [
-        "Thriller",
-        "Horror",
-        "Crime"
-      ],
-      "releaseInfo": "2022",
-      "imdb_id": "tt4459134"
-    },
-    {
       "id": "tt24807110",
       "type": "movie",
       "name": "Don't Move",
@@ -168,20 +153,6 @@
       "imdb_id": "tt13345606"
     },
     {
-      "id": "tt27444133",
-      "type": "movie",
-      "name": "Shades of Desire",
-      "poster": "https://image.tmdb.org/t/p/w500/3E3TAy3fSksFDJ4TS6maL9xNEgU.jpg",
-      "posterShape": "poster",
-      "description": "After her twin sister Aubrey goes missing, Jennifer uncovers the scandalous, secret double-life that Aubrey leads - and that has put both of them in danger.",
-      "genres": [
-        "Horror",
-        "Thriller"
-      ],
-      "releaseInfo": "2023",
-      "imdb_id": "tt27444133"
-    },
-    {
       "id": "tt34793095",
       "type": "movie",
       "name": "Play Dead",
@@ -221,20 +192,6 @@
       ],
       "releaseInfo": "2021",
       "imdb_id": "tt10515988"
-    },
-    {
-      "id": "tt6483422",
-      "type": "movie",
-      "name": "They Reach",
-      "poster": "https://image.tmdb.org/t/p/w500/wX1t2sPKN2JGzp0rcg4sVx8fyid.jpg",
-      "posterShape": "poster",
-      "description": "In 1979, a young girl stumbles upon a possessed tape player. She unknowingly unleashes a demonic entity that haunts her family while slowly dragging the small town of Clarkston to Hell.",
-      "genres": [
-        "Adventure",
-        "Horror"
-      ],
-      "releaseInfo": "2020",
-      "imdb_id": "tt6483422"
     },
     {
       "id": "tt32358390",
@@ -277,6 +234,50 @@
       ],
       "releaseInfo": "1973",
       "imdb_id": "tt0070047"
+    },
+    {
+      "id": "tt35672862",
+      "type": "movie",
+      "name": "Hokum",
+      "poster": "https://image.tmdb.org/t/p/w500/idEGlREYvuCHaw7ZcWSzMO0KIc9.jpg",
+      "posterShape": "poster",
+      "description": "When novelist Ohm Bauman retreats to a remote inn to scatter his parents' ashes, he is consumed by tales of a witch haunting the honeymoon suite. Disturbing visions and a shocking disappearance forces him to confront dark corners of his past.",
+      "genres": [
+        "Horror",
+        "Thriller"
+      ],
+      "releaseInfo": "2026",
+      "imdb_id": "tt35672862"
+    },
+    {
+      "id": "tt27564844",
+      "type": "movie",
+      "name": "Iron Lung",
+      "poster": "https://image.tmdb.org/t/p/w500/sIwakdbMGS1krtgendTWpxTY9Hw.jpg",
+      "posterShape": "poster",
+      "description": "In a post-apocalyptic future where an event known as \"The Quiet Rapture\" caused all known stars and habitable planets in the universe to disappear, a convict is sent to search an ocean of blood discovered on a desolate moon, using a small submarine nicknamed the \"Iron Lung\".",
+      "genres": [
+        "Horror",
+        "Mystery",
+        "Science Fiction"
+      ],
+      "releaseInfo": "2026",
+      "imdb_id": "tt27564844"
+    },
+    {
+      "id": "tt8036976",
+      "type": "movie",
+      "name": "Send Help",
+      "poster": "https://image.tmdb.org/t/p/w500/zbJWVHOtj3ljBzWgL1P8pxP03Up.jpg",
+      "posterShape": "poster",
+      "description": "Two colleagues become stranded on a deserted island, the only survivors of a plane crash. On the island, they must overcome past grievances and work together to survive, but ultimately, it's a battle of wills and wits to make it out alive.",
+      "genres": [
+        "Horror",
+        "Thriller",
+        "Comedy"
+      ],
+      "releaseInfo": "2026",
+      "imdb_id": "tt8036976"
     }
   ]
 }

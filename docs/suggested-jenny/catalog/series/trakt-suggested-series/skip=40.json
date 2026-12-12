@@ -1,21 +1,6 @@
 {
   "metas": [
     {
-      "id": "tt9148598",
-      "type": "series",
-      "name": "McMillion$",
-      "poster": "https://image.tmdb.org/t/p/w500/xyUciqZC5hGYJqefmbGbTy5fxYh.jpg",
-      "posterShape": "poster",
-      "description": "A detailed account of the McDonald's Monopoly game scam during the 1990s as told by the participants in the case, including the prizewinners and the FBI agents who caught the security officer who orchestrated the entire scheme.",
-      "genres": [
-        "Documentary",
-        "Crime",
-        "Drama"
-      ],
-      "releaseInfo": "2020",
-      "imdb_id": "tt9148598"
-    },
-    {
       "id": "tt23330464",
       "type": "series",
       "name": "Stolen Youth: Inside the Cult at Sarah Lawrence",
@@ -280,6 +265,20 @@
       ],
       "releaseInfo": "2022",
       "imdb_id": "tt13365348"
+    },
+    {
+      "id": "tt11041332",
+      "type": "series",
+      "name": "Yellowjackets",
+      "poster": "https://image.tmdb.org/t/p/w500/fW8ZDhrle0t6gQ0FSrIMWqVhbMl.jpg",
+      "posterShape": "poster",
+      "description": "This equal parts survival epic, psychological horror story and coming-of-age drama tells the saga of a team of wildly talented high school girls soccer players who become the (un)lucky survivors of a plane crash deep in the remote northern wilderness. The series chronicles their descent from a complicated but thriving team to savage clans, while also tracking the lives they’ve attempted to piece back together nearly 25 years later.",
+      "genres": [
+        "Drama",
+        "Mystery"
+      ],
+      "releaseInfo": "2021",
+      "imdb_id": "tt11041332"
     }
   ]
 }
