@@ -107,6 +107,19 @@
       "imdb_id": "tt11242218"
     },
     {
+      "id": "tt22898462",
+      "type": "movie",
+      "name": "The Conjuring: Last Rites",
+      "poster": "https://image.tmdb.org/t/p/w500/byWgphT74ClOVa8EOGzYDkl8DVL.jpg",
+      "posterShape": "poster",
+      "description": "Paranormal investigators Ed and Lorraine Warren take on one last terrifying case involving mysterious entities they must confront.",
+      "genres": [
+        "Horror"
+      ],
+      "releaseInfo": "2025",
+      "imdb_id": "tt22898462"
+    },
+    {
       "id": "tt10374610",
       "type": "movie",
       "name": "The Long Walk",
@@ -120,19 +133,6 @@
       ],
       "releaseInfo": "2025",
       "imdb_id": "tt10374610"
-    },
-    {
-      "id": "tt22898462",
-      "type": "movie",
-      "name": "The Conjuring: Last Rites",
-      "poster": "https://image.tmdb.org/t/p/w500/byWgphT74ClOVa8EOGzYDkl8DVL.jpg",
-      "posterShape": "poster",
-      "description": "Paranormal investigators Ed and Lorraine Warren take on one last terrifying case involving mysterious entities they must confront.",
-      "genres": [
-        "Horror"
-      ],
-      "releaseInfo": "2025",
-      "imdb_id": "tt22898462"
     },
     {
       "id": "tt3515878",
@@ -244,20 +244,6 @@
       "imdb_id": "tt13778486"
     },
     {
-      "id": "tt32268156",
-      "type": "movie",
-      "name": "The Last House",
-      "poster": "https://image.tmdb.org/t/p/w500/4EP1qTvFc4qoVNLKeXJn452XoqD.jpg",
-      "posterShape": "poster",
-      "description": "A family suddenly sealed inside their home must work together to survive against dwindling resources and the ominous threat keeping them trapped.",
-      "genres": [
-        "Horror",
-        "Science Fiction"
-      ],
-      "releaseInfo": "2026",
-      "imdb_id": "tt32268156"
-    },
-    {
       "id": "tt32329539",
       "type": "movie",
       "name": "Crawlers",
@@ -270,6 +256,20 @@
       ],
       "releaseInfo": "2026",
       "imdb_id": "tt32329539"
+    },
+    {
+      "id": "tt32268156",
+      "type": "movie",
+      "name": "The Last House",
+      "poster": "https://image.tmdb.org/t/p/w500/4EP1qTvFc4qoVNLKeXJn452XoqD.jpg",
+      "posterShape": "poster",
+      "description": "A family suddenly sealed inside their home must work together to survive against dwindling resources and the ominous threat keeping them trapped.",
+      "genres": [
+        "Horror",
+        "Science Fiction"
+      ],
+      "releaseInfo": "2026",
+      "imdb_id": "tt32268156"
     }
   ]
 }
