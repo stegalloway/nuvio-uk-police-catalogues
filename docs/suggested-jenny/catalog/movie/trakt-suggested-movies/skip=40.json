@@ -209,20 +209,6 @@
       "imdb_id": "tt39143902"
     },
     {
-      "id": "tt10515988",
-      "type": "movie",
-      "name": "Paranormal Activity: Next of Kin",
-      "poster": "https://image.tmdb.org/t/p/w500/wRy3SwJFE55iL2bfKqECzP2qyrd.jpg",
-      "posterShape": "poster",
-      "description": "Margot is a documentary filmmaker looking to meet her long-lost mother and extended family in a secluded Amish community. She and her film crew soon realize the family that welcomes them into their home might be hiding a sinister secret.",
-      "genres": [
-        "Horror",
-        "Mystery"
-      ],
-      "releaseInfo": "2021",
-      "imdb_id": "tt10515988"
-    },
-    {
       "id": "tt6483422",
       "type": "movie",
       "name": "They Reach",
@@ -235,6 +221,20 @@
       ],
       "releaseInfo": "2020",
       "imdb_id": "tt6483422"
+    },
+    {
+      "id": "tt10515988",
+      "type": "movie",
+      "name": "Paranormal Activity: Next of Kin",
+      "poster": "https://image.tmdb.org/t/p/w500/wRy3SwJFE55iL2bfKqECzP2qyrd.jpg",
+      "posterShape": "poster",
+      "description": "Margot is a documentary filmmaker looking to meet her long-lost mother and extended family in a secluded Amish community. She and her film crew soon realize the family that welcomes them into their home might be hiding a sinister secret.",
+      "genres": [
+        "Horror",
+        "Mystery"
+      ],
+      "releaseInfo": "2021",
+      "imdb_id": "tt10515988"
     },
     {
       "id": "tt32358390",
@@ -252,6 +252,19 @@
       "imdb_id": "tt32358390"
     },
     {
+      "id": "tt0070047",
+      "type": "movie",
+      "name": "The Exorcist",
+      "poster": "https://image.tmdb.org/t/p/w500/5x0CeVHJI8tcDx8tUUwYHQSNILq.jpg",
+      "posterShape": "poster",
+      "description": "When a demonic entity possesses a young girl, her mother seeks the help of two Catholic priests to save her life.",
+      "genres": [
+        "Horror"
+      ],
+      "releaseInfo": "1973",
+      "imdb_id": "tt0070047"
+    },
+    {
       "id": "tt15474916",
       "type": "movie",
       "name": "Smile",
@@ -264,19 +277,6 @@
       ],
       "releaseInfo": "2022",
       "imdb_id": "tt15474916"
-    },
-    {
-      "id": "tt0070047",
-      "type": "movie",
-      "name": "The Exorcist",
-      "poster": "https://image.tmdb.org/t/p/w500/5x0CeVHJI8tcDx8tUUwYHQSNILq.jpg",
-      "posterShape": "poster",
-      "description": "When a demonic entity possesses a young girl, her mother seeks the help of two Catholic priests to save her life.",
-      "genres": [
-        "Horror"
-      ],
-      "releaseInfo": "1973",
-      "imdb_id": "tt0070047"
     }
   ]
 }
